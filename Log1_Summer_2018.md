@@ -1,0 +1,94 @@
+*Table of contents* 
+
+**August 2018**
+
+[Aug.19]()
+[Aug.21]()
+[Aug.22]()
+
+# Aug.19
+
+meeting with PLB
+
+## ENA biomes
+
+align EBI ENA biome terms to ENVO biomes. Pier had been asked to do this by ENA people, this would provide semantic refference to the large and unprocessed ENA genomic dataholdings which would be made accessable to the planet microbe tools. It could also be used later on as a rich source of material to do machiene learning over. bonnie says yes  
+
+## CAMI
+
+Could dockerize [CAMI](https://data.cami-challenge.org/) and get it to run on our infrustructure.
+
+## Data
+
+Don't waste to much time getting the data cleaned up if CAMERA is too bad, I think it'd be better to leave it be and restart clean. Perhaps get some undergrad interns to help with the annotation task if necessary. My thoughts would be to just make sure that the HOT, TARA, OSD, BAT ... + a couple more standard datasets of interest ...  are ontologized and integrated.
+
+## OWL
+
+pier suggests I read up on the expressivity of owl to better understand what it can represent. I guess to better search ontology knolwedge graphs.
+
+## Discover environments
+
+Use data holdings to machine learn over create new putative environment classifications. Create new envo nodes which may be new unknown environments. Use stats over lots of genomes see if there are reccurent patterns which are not explained by/cluster into known environments, but are perhaps uncaracterized micronieches or something of the sort (uncharacterized envrionments in a human term).
+
+## Observatory data
+
+Observatories to potentially draw data in from: National Ecological Observatory Network [(NEON)](https://www.neonscience.org/), [ARGO](http://www.argo.ucsd.edu/), have a feature in planetmicrobe where we could connect genomic data to sensor data, ask is there any sensor data that is in the same spatiotemporal pocket as this genomic sampling of interest.
+
+## Glomacon
+
+Initative Pier is involved in, following building after 2018 ISME. Omics observatory network. A new MIxS field was made for observatory ID, in an ontology to link. Help to cross compare observatory omics data. Justifies an ecological foundation to doing machine learning on omics data. For example compare the same ecosystem across space or time by having standardized the using the same techniques to do the analysis on. Run a pipline in 2019 and be able to rerun the same thing in 2029 to cross compare potential changes due to global warming. Pier will add me to the google group.
+
+[Bremen 2018 meeting notes](https://www.atlantos-h2020.eu/events/workshop-on-enhancing-omics-observation/)
+
+
+
+# Aug.21
+
+## Meeting Bonnie, ALyse
+
+C-DEBI deep dark ocean samples hydrothermal vent, sludge different environments.
+
+bring together HOT, bermuda (BAT), C-DEBI (usc), C-MORE, BCODMO (woods hole) housing cruise/phsiochem ocean chem datasets)
+
+bring in other Earthcube datasets geological ocean chem,
+
+
+ontologize the metadata
+
+MM-ETSP only in imicrobe  **look this up**
+
+help Matt B to add ontology to his submission tool.
+
+ontology for the informatics tools
+
+
+## meeting blue-genes, with everyone
+
+restructure schema for our data backend.
+
+[D2L portal for courses](https://d2l.arizona.edu/d2l/loginh/)
+
+
+# Aug.22 
+
+Pier added me to the [Global Omics Observatory Network (GLOMICON)](https://www.atlantos-h2020.eu/events/workshop-on-enhancing-omics-observation/)
+
+A group for discussions around the Global Omics Observatory Network (GLOMICON).Workshop on enhancing interoperability & coordination of long-term omics observations (Bremen, 21.-23. Feb. 2018)
+
+Pier also sent me the list of EBI biomes, seems pretty reasonable only 491, and I'm sure most are in ENVO.
+
+[Mandatory TA training for my RAship](https://mx.technolutions.net/mpss/c/BAE/jM0HAA/t.2k1/Ouqz496FRZKw6xKcS377NQ/h3/LwgEZ0C4WJ6WP1tBi0-2FXqONUjINtBaiMD3ifDXBZf-2F86GZwWYdwc988EOBkVMbG4xd2YWOPnfh3wbMDowl55aQ-3D-3D)
+
+Bonnie sent me a link to the lab [basecamp page](https://3.basecamp.com/3861925/)
+
+
+Question for Pier, I presume these will be Biome classes I am to be creating for ENA ebi?s
+
+
+## meeting blue-genes2
+
+integrate with pegasus /other cyberinf projects.
+
+A collab lady was doing NLP ontology for abstracts
+
+My job harmonize the metadata with EBI.
