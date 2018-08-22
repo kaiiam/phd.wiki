@@ -94,3 +94,22 @@ integrate with pegasus /other cyberinf projects.
 A collab lady was doing NLP ontology for abstracts
 
 My job harmonize the metadata with EBI.
+
+Checked out metadata for various projects, available in the folder [metadata_planet_microbe_projects](https://github.com/kaiiam/phd/tree/master/projects/metadata_planet_microbe_projects)
+
+I was checking the accession numbers which are provided in the Tara pangaea metadata page. The accession numbers weren't simply search-able in their search bar, hence perhaps there is more to accessing them. So I checked out their page on [Downloading read and analysis data](https://www.ebi.ac.uk/ena/browse/read-download)
+
+try:
+
+```
+ftp://ftp.sra.ebi.ac.uk/vol1/<submission accession prefix>/<submission accession>
+
+where <submission accession prefix> contains the first 6 letters and numbers of the SRA Submission accession.
+```
+
+trying it with the first tara accession: *ERS1313951* 
+
+ftp://ftp.sra.ebi.ac.uk/vol1/ERS131/ERS1313951
+
+Didn't work perhaps I need permission or something to traverse the file structure. 
+
