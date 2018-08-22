@@ -2,9 +2,9 @@
 
 **August 2018**
 
-[Aug.19]()
-[Aug.21]()
-[Aug.22]()
+[Aug.19](https://github.com/kaiiam/phd/wiki/summer_2018_log#aug19)
+[Aug.21](https://github.com/kaiiam/phd/wiki/summer_2018_log#aug21)
+[Aug.22](https://github.com/kaiiam/phd/wiki/summer_2018_log#aug22)
 
 # Aug.19
 
