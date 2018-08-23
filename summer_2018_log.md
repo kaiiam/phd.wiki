@@ -8,6 +8,8 @@
 
 [Aug.22](https://github.com/kaiiam/phd/wiki/summer_2018_log#aug22)
 
+[Aug.23](https://github.com/kaiiam/phd/wiki/summer_2018_log#aug23)
+
 # Aug.19
 
 meeting with PLB
@@ -113,3 +115,7 @@ ftp://ftp.sra.ebi.ac.uk/vol1/ERS131/ERS1313951
 
 Didn't work perhaps I need permission or something to traverse the file structure. 
 
+
+# Aug.23
+
+From the Fierer-et-al.-2007-total-microbial-diversity1 paper I was thinking is it possible to do richness and evenness comparisions of functional genes not just OTUs? Could we ask a question of our future large dataholdings such as "what are the richness and evenness of ... some defined set of housekeeping or common functional genes ... across different environment types. Has this been done? Something to think about. 
