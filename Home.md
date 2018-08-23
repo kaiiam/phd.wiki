@@ -1,5 +1,5 @@
-Welcome to the phd wiki!
+Welcome to the wiki page for Kai Blumberg's PhD. 
 
-Track my progress via my log pages which serve as a digital logbook. 
+You can track my progress via my log pages which serve as a digital logbook. 
 
-current: [summer_2018_log](https://github.com/kaiiam/phd/wiki/summer_2018_log)
+current: [fall_2018_log](https://github.com/kaiiam/phd/wiki/fall_2018_log)
