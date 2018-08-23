@@ -118,4 +118,4 @@ Didn't work perhaps I need permission or something to traverse the file structur
 
 # Aug.23
 
-From the Fierer-et-al.-2007-total-microbial-diversity1 paper I was thinking is it possible to do richness and evenness comparisions of functional genes not just OTUs? Could we ask a question of our future large dataholdings such as "what are the richness and evenness of ... some defined set of housekeeping or common functional genes ... across different environment types. Has this been done? Something to think about. 
+From the Fierer-et-al.-2007-total-microbial-diversity1 paper I was thinking is it possible to do richness and evenness comparisions of functional genes not just OTUs? Could we ask a question of our future large dataholdings such as "what are the richness and evenness of ... some defined set of housekeeping or common functional genes ... across different environment types. Has this been done? Something to think about. Maybe also the richness and evenness of the "hypothetical environment classes" I'd try to discover via machine learning. 
