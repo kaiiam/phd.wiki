@@ -10,7 +10,7 @@
 
 [Aug.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug23)
 
-[Aug.24](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug24)
+[Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug24)
 
 # Aug.19
 
@@ -124,6 +124,6 @@ From the Fierer-et-al.-2007-total-microbial-diversity1 paper I was thinking is i
 
 Could we somehow Seperate out bacterial and viral genomic material from the metagenomes? 
 
-# Aug.24
+# Aug.31
 
 From Alyse [link to her spreadsheet for cleaning the CAMERA metadata](https://lite.framacalc.org/attributes_cleaning)
