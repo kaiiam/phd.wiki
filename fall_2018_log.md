@@ -10,7 +10,7 @@
 
 [Aug.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug23)
 
-[Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug24)
+[Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug31)
 
 # Aug.19
 
