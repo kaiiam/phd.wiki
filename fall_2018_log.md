@@ -2,14 +2,15 @@
 
 **August 2018**
 
-[Aug.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug19)
-[Aug.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug21)
-[Aug.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug22)
-[Aug.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug23)
-[Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug31)
+[Aug.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug19),
+[Aug.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug21),
+[Aug.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug22),
+[Aug.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug23),
+[Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug31),
 
 **September 2018**
-[Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10)
+
+[Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10),
 
 # Aug.19
 
