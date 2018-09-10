@@ -3,14 +3,13 @@
 **August 2018**
 
 [Aug.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug19)
-
 [Aug.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug21)
-
 [Aug.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug22)
-
 [Aug.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug23)
-
 [Aug.31](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug31)
+
+**September 2018**
+[Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10)
 
 # Aug.19
 
@@ -127,3 +126,9 @@ Could we somehow Seperate out bacterial and viral genomic material from the meta
 # Aug.31
 
 From Alyse [link to her spreadsheet for cleaning the CAMERA metadata](https://lite.framacalc.org/attributes_cleaning)
+
+# Sep.10
+
+Previously get Dr. Clayton T. Morrison to agree to be on my committee. Have a first draft of the ENA ontology project sketched out, will include shortly. 
+
+Met John H. Hartman and Illyoung Choi, collaborators of ours, they suggested to read the [HULK paper](https://www.biorxiv.org/content/early/2018/09/04/408070) like MASH for kmer hashing. Perhaps they can help with the ENA ontology project. 
