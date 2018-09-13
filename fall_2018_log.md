@@ -11,6 +11,7 @@
 **September 2018**
 
 [Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10),
+[Sep.13](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep13),
 
 # Aug.19
 
@@ -133,3 +134,9 @@ From Alyse [link to her spreadsheet for cleaning the CAMERA metadata](https://li
 Previously get Dr. Clayton T. Morrison to agree to be on my committee. Have a first draft of the ENA ontology project sketched out, will include shortly. 
 
 Met John H. Hartman and Illyoung Choi, collaborators of ours, they suggested to read the [HULK paper](https://www.biorxiv.org/content/early/2018/09/04/408070) like MASH for kmer hashing. Perhaps they can help with the ENA ontology project. This paper makes use of the [CAMI (Critical Assessment of Metagenome Interpretation)](https://www.psc.edu/bridges/user-guide/data-collections) dataset which Pier had suggested we incorporate into imicrobe. 
+
+# Sep.13
+
+I'm presenting for the Sep 27th lab meeting. 
+
+There is major interest in adopting interest in adopting [schema.org](http://schema.org/) across EarthCube, ESIP, RDA and the data facilities across NSF, NOAA and NASA. From Elisha. 
