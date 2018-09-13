@@ -140,3 +140,5 @@ Met John H. Hartman and Illyoung Choi, collaborators of ours, they suggested to 
 I'm presenting for the Sep 27th lab meeting. 
 
 There is major interest in adopting interest in adopting [schema.org](http://schema.org/) across EarthCube, ESIP, RDA and the data facilities across NSF, NOAA and NASA. From Elisha. 
+
+Can print out my health insurance in 5-7 business days from https://www.aetnastudenthealth.com/
