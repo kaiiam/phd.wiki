@@ -148,3 +148,43 @@ Can print out my health insurance in 5-7 business days from https://www.aetnastu
 # Sep.17
 
 Marine Microbial Eukaryote Transcriptome Sequencing Project (MMETSP) Project is as name implies about transcriptomes of euk phytoplantkon. Phylogeny semantics could be an interesting addition later, set it up to ask questions like, what metabolic processes differentiate Prasinophyceae from Bacillariophyceae, that sort of thing, using the NCBITaxon ontology terms. This is a cool idea for later perhaps.  
+
+For the GOS data, I looked at a couple random samples, they contain links to sra_bioproject and sra_biosample, the latter has the MIMS (minimum information about a metagenomic sequence). So we'd probably need to extract the MIMS/MIxS data from link drawn from the sra_biosample field. This may be the case for other samples as well, not that the metadata is super informative if it gives us something such as for sample [GOS Sample S0135](https://www.imicrobe.us/#/samples/6024)
+
+```
+environment biome	ocean_biome
+environment feature	ocean
+environment material	water 
+```
+This plays to the ENA_EBI_BIOMES_ML idea where we'd ideally want to reclassify at a deeper hierarchical level than ocean biome. To be fair the current biomes hierarchy isn't as well developed as the environmental feature hierarchy. I think Pier was uncertain which ENVO hierarchy in which the genomic data would/should cluster. Do we go with biome, environmental feature or environmental material? (Probably not environmental material). An excellent project such as OSD has fields for all three. TARA only has environmental feature which links to ENVO terms. I think this may remain an open question how to deal with this. Philosophically speaking you could describe the environmental feature annotations as an **environmental system determined by** X environmental feature. May or may not be necessary. 
+
+As for the creation of the ENA_EBI_BIOMES_ML biome terms, We should also consider if the biomes heirarchy is the correct one in which to place this, as there is an open question about ENVO:[biome](http://purl.obolibrary.org/obo/ENVO_00000428) over if organisms labeled in a biome are asserted to have evolved/adapted to that biome. The comment read:
+
+```
+There has been some concern raised (see
+        Issue #143) about the usefulness of the assertion that
+        organisms have evolved within a given biome. They may have
+        evolved adaptations elsewhere and demonstrating one or the
+        other is often not feasible. Consider relabelling to
+        "environmental system determined by an ecological
+        community" or similar.
+```
+Thus I think this ought to be addressed before I start doing all the EBI "biome" terms under the biome hierarchy. Bringing this back to the other data sets if it's been more common (e.g. TARA) to label samples by environmental feature, should we setup the future ML classifier to work in that environmental feature space? Or do we map those to **environmental system determined by** X environmental feature terms. I'll have to see what Pier thinks about all this. Pragmatist Kai want's 1 hierarchy by which to classify genomic material but he understands the philosophy behind having multiple, it just can confuse people trying to annotate/set up new experiments. 
+
+As for the first round of metatdata to ontologize for planet microbe:
+
+**BATS_CTD**: Use basically all of 
+
+**BATS_bottle**: only use what's overlapped with in others. 
+
+**BATS_pigments**: chl a and b for now. 
+
+**TARA**: most of it, minus first 7 columns. Could probably for now skip some of the sensor data things like angular scattering coefficient etc. 
+
+**OSD**: Take nearly all good model. 
+
+**GOS**: take things which overlapped with others. 
+
+*MM-ETSP**: take things which overlapped with others. 
+
+I can't access C-DEBI on imicrobe yet. Alse didn't include it yet, so I'll consider this a later todo, probably not adding much interms of new metadata. 
