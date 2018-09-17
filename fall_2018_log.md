@@ -12,6 +12,7 @@
 
 [Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10),
 [Sep.13](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep13),
+[Sep.17](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep17),
 
 # Aug.19
 
@@ -142,3 +143,7 @@ I'm presenting for the Sep 27th lab meeting.
 There is major interest in adopting interest in adopting [schema.org](http://schema.org/) across EarthCube, ESIP, RDA and the data facilities across NSF, NOAA and NASA. From Elisha. 
 
 Can print out my health insurance in 5-7 business days from https://www.aetnastudenthealth.com/
+
+
+# Sep.17
+
