@@ -171,7 +171,11 @@ There has been some concern raised (see
 ```
 Thus I think this ought to be addressed before I start doing all the EBI "biome" terms under the biome hierarchy. Bringing this back to the other data sets if it's been more common (e.g. TARA) to label samples by environmental feature, should we setup the future ML classifier to work in that environmental feature space? Or do we map those to **environmental system determined by** X environmental feature terms. I'll have to see what Pier thinks about all this. Pragmatist Kai want's 1 hierarchy by which to classify genomic material but he understands the philosophy behind having multiple, it just can confuse people trying to annotate/set up new experiments. 
 
-As for the first round of metatdata to ontologize for planet microbe:
+As for the first round of metatdata to ontologize for planet microbe here is a first pass of what to start with:
+
+**HOT_CTD**: only use what's overlapped with in others. 
+
+**HOT_Niskin**:  only use what's overlapped with in others, make sure we get at least some of the dissolved organic and inorganic terms DOC DON ...
 
 **BATS_CTD**: Use basically all of 
 
