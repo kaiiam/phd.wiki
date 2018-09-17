@@ -187,4 +187,4 @@ As for the first round of metatdata to ontologize for planet microbe:
 
 *MM-ETSP**: take things which overlapped with others. 
 
-I can't access C-DEBI on imicrobe yet. Alse didn't include it yet, so I'll consider this a later todo, probably not adding much interms of new metadata. 
+I can't access C-DEBI on imicrobe yet. Alse didn't include it yet, so I'll consider this a later TODO, probably not adding much in terms of new metadata. 
