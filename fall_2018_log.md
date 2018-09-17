@@ -147,3 +147,4 @@ Can print out my health insurance in 5-7 business days from https://www.aetnastu
 
 # Sep.17
 
+Marine Microbial Eukaryote Transcriptome Sequencing Project (MMETSP) Project is as name implies about transcriptomes of euk phytoplantkon. Phylogeny semantics could be an interesting addition later, set it up to ask questions like, what metabolic processes differentiate Prasinophyceae from Bacillariophyceae, that sort of thing, using the NCBITaxon ontology terms. This is a cool idea for later perhaps.  
