@@ -185,7 +185,7 @@ As for the first round of metatdata to ontologize for planet microbe here is a f
 
 **TARA_Env_context**: most of it, minus first 7 columns. Could probably for now skip some of the sensor data things like angular scattering coefficient etc. 
 
-**TARA_Methodological_context**: not as useful but it does link to ENA. There are a bunch of datasets in the these Registry of all samples from the Tara Oceans Expedition (2009-2013) https://doi.org/10.1594/PANGAEA.875582 collection, I can't determine if useful or not because not all of these link to ENA. I think that some of these were generated afterward using models. 
+**TARA_Methodological_context**: not as useful but it does link to ENA, and it may have some info in the Environment (Material). Additionally, there are a bunch of datasets in the these Registry of all samples from the [Tara Oceans Expedition collection (2009-2013)](https://doi.org/10.1594/PANGAEA.875582). I can't determine if useful or not because not all of these link to ENA. I think that some of these were generated afterward using models. 
 
 **OSD**: Take nearly all good model. 
 
