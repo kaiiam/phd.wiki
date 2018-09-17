@@ -183,7 +183,9 @@ As for the first round of metatdata to ontologize for planet microbe here is a f
 
 **BATS_pigments**: chl a and b for now. 
 
-**TARA**: most of it, minus first 7 columns. Could probably for now skip some of the sensor data things like angular scattering coefficient etc. 
+**TARA_Env_context**: most of it, minus first 7 columns. Could probably for now skip some of the sensor data things like angular scattering coefficient etc. 
+
+**TARA_Methodological_context**: not as useful but it does link to ENA. There are a bunch of datasets in the these Registry of all samples from the Tara Oceans Expedition (2009-2013) https://doi.org/10.1594/PANGAEA.875582 collection, I can't determine if useful or not because not all of these link to ENA. I think that some of these were generated afterward using models. 
 
 **OSD**: Take nearly all good model. 
 
@@ -192,3 +194,7 @@ As for the first round of metatdata to ontologize for planet microbe here is a f
 *MM-ETSP**: take things which overlapped with others. 
 
 I can't access C-DEBI on imicrobe yet. Alse didn't include it yet, so I'll consider this a later TODO, probably not adding much in terms of new metadata. 
+
+**Note** not all the TARA EBI accession numbers links to files at ENA!!!!
+
+also check out the [ocean omics page](http://www.oceanomics.eu/) and the [Ocean Gene Atlas](http://tara-oceans.mio.osupytheas.fr/ocean-gene-atlas/)
