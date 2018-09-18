@@ -13,6 +13,7 @@
 [Sep.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep10),
 [Sep.13](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep13),
 [Sep.17](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep17),
+[Sep.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep18),
 
 # Aug.19
 
@@ -198,3 +199,29 @@ I can't access C-DEBI on imicrobe yet. Alse didn't include it yet, so I'll consi
 **Note** not all the TARA EBI accession numbers links to files at ENA!!!!
 
 also check out the [ocean omics page](http://www.oceanomics.eu/) and the [Ocean Gene Atlas](http://tara-oceans.mio.osupytheas.fr/ocean-gene-atlas/)
+
+# Sep.18
+
+Weekly PM Meeting 
+
+bonnie's Grants say:
+
+Repo science data in one place. 
+
+Stc science tech center
+
+C-debi data's structure should theoretically be like hot
+
+A next step is to integrate the Sea view data set from earth cube project (cherry on top) integrated with other types of data to link to. Bring this in with the 4d plus I could check out other terms to ontologize.
+
+BATS messed up BCODMO submission and is messed up so put this on lower priority 
+
+RNR seminar: Have draft of intro for the semantics talk for RNR for next Tuesday.  
+
+From Dr. Saleska:
+
+A History of the Ecosystem Concept in Ecology: More than the Sum of the Parts 
+
+Francis evans -> idea about ecology being the taxonomy of ecosystems 
+
+eugene odum Fundamentals of Ecology. 
