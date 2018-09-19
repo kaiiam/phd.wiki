@@ -14,6 +14,7 @@
 [Sep.13](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep13),
 [Sep.17](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep17),
 [Sep.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep18),
+[Sep.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep19),
 
 # Aug.19
 
@@ -225,3 +226,12 @@ A History of the Ecosystem Concept in Ecology: More than the Sum of the Parts
 Francis evans -> idea about ecology being the taxonomy of ecosystems 
 
 eugene odum Fundamentals of Ecology. 
+
+# Sep.19
+
+For some of the GOS samples eg: https://www.imicrobe.us/#/samples/588 there are 2 chlorophyll fields with different values. I'm guessing that it's chl a and b, but I'm not sure and we should look into this (somehow) before assigning it as such. I've looked over the gos papers: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050077 as well as http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050016 and https://www.ncbi.nlm.nih.gov/pubmed/?term=17504484, but they don't talk about the methods for the chl measurements. We may have to ask someone who actually handled the data for GOS. 
+
+For hot chloropigments is it chl a? check out the [hot protocols page](http://hahana.soest.hawaii.edu/hot/protocols/protocols.html#)
+
+worked on Tara notes. 
+ 
