@@ -242,3 +242,26 @@ worked on Tara notes.
 Note for OSD not all of the samples are collected from Marine systems, there are lakes rivers and estuaries as well. I'm not sure but I'd presume Pier would want that to be reflected in the semantics. Hence I wonder if it'd be better to create classes which are concentrations of x,y,z in saline water (instead of seawater), then in the knowledge graph we could search for the right concentration of xyz in saline water water subclass i.e. seawater. Could this level of detail also be used to help properly reclassify annotation semantics between marine and freshwater samples? For example looking at the salinities of all the "Maine" samples and suggesting outliers for reannotation. This fits in with our ML annotation meta-data suggestion framework. For now instead of a class like "concentration of x in seawater" would it be better to have these types of fields be annotated with a class like "concentration of x in water". Then have another annotation for individual samples with "concentration of x in seawater" (or in freshwater). I think in principle we'd want to importing all of envo (+ other ontologies) as part of our knowledge graph and we could allow users to query for samples based on a nitrate concentration or based on a nitrate in seawater? We'll need to pin this down. 
 
 When looking at a description of [fluorescence](http://www.citclops.eu/fluorescence-/what-is-water-fluorescence) I found a cool Dutch data set/initiative to get crowd sourced water fluorescence data from this initiative called [Citizens’ Observatory for Coast and Ocean Optical Monitoring](http://www.citclops.eu/home) part of the [Marine and Ocean Data Management MARIS](https://www.maris.nl/marine-and-ocean-data-management). They have a mobile application in which I guess people take pictures of water and it determines a fluorescence unit in FU from the photo. It looks like they have a pretty decent dataset of water fluorescence (a common paramater from our planet microbe data). I'd be cool to collaborate see if they'd be willing to let our infrastructure be able to query their database get the data in a common searchable format and maybe connect up some data. Cool idea for the future. 
+
+
+**Fluorescence**
+
+from this [USGS page](https://waterdata.usgs.gov/nwis/annual?referred_module=gw&search_criteria=state_cd&search_criteria=site_tp_cd&submitted_form=introduction) they have data about 3 types of fluorescence measurements  
+
+```
+Colored dissolved organic matter, water, filtered, field, single band excitation, fluorescence emission, ppb QSE
+
+Colored dissolved organic matter (CDOM), water, in situ, fluorometric method, relative fluorescence units (RFU)
+
+Colored dissolved organic matter fluorescence (fDOM), water, in situ, mg/l of carbon  
+```
+
+We have examples of at least two of them. 
+
+TARA Fluorescence is Colored dissolved organic matter short name fCDOM with units ppb (QSE), which would make it the first one from the USGS list. 
+
+BATS_CTD Fluorescence is in units of (RFU) so it must be the USGS CDOM
+
+HOT_CTD FLUOR: This fluorescence is not the same as bat's in RFU's. This is instead some specific fluorescence that was used to measure chloropigment see this [HOT protocol](http://hahana.soest.hawaii.edu/hot/methods/fluor.html) which has a unit of mVOLTS. I'm guessing this was used to help determine the CHLPIG	 Chloropigments (microgram/liter) measurements. 
+
+GOS fluorescence: I have no idea (about any of the GOS metadata) 
