@@ -15,6 +15,7 @@
 [Sep.17](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep17),
 [Sep.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep18),
 [Sep.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep19),
+[Sep.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep21),
 
 # Aug.19
 
@@ -235,3 +236,7 @@ For hot chloropigments is it chl a? check out the [hot protocols page](http://ha
 
 worked on Tara notes. 
  
+
+# Sep.21
+
+Note for OSD not all of the samples are collected from Marine systems, there are lakes rivers and estuaries as well. I'm not sure but I'd presume Pier would want that to be reflected in the semantics. Hence I wonder if it'd be better to create classes which are concentrations of x,y,z in saline water (instead of seawater), then in the knowledge graph we could search for the right concentration of xyz in saline water water subclass i.e. seawater. Could this level of detail also be used to help properly reclassify annotation semantics between marine and freshwater samples? For example looking at the salinities of all the "Maine" samples and suggesting outliers for reannotation. This fits in with our ML annotation meta-data suggestion framework. For now instead of a class like "concentration of x in seawater" would it be better to have these types of fields be annotated with a class like "concentration of x in water". Then have another annotation for individual samples with "concentration of x in seawater" (or in freshwater). I think in principle we'd want to importing all of envo (+ other ontologies) as part of our knowledge graph and we could allow users to query for samples based on a nitrate concentration or based on a nitrate in seawater? We'll need to pin this down. 
