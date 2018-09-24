@@ -22,6 +22,18 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ### alkalinity of seawater
 
+### concentration of bacteria in seawater
+
+[Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2)
+
+### concentration of prochlorococcus in seawater
+
+[Prochlorococcus](http://purl.obolibrary.org/obo/NCBITaxon_1218)
+
+### concentration of synechococcus in seawater
+
+[Synechococcus](http://purl.obolibrary.org/obo/NCBITaxon_1129)
+
 ### salinity of water
 
 ### salinity of seawater
