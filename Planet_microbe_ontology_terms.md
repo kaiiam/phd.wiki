@@ -35,15 +35,10 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 
 ## CLASSES to AUTOGENERATE:
 
-**classes of/in water**
+### acidity of water
+//use http://purl.obolibrary.org/obo/PATO_0001842 to make it do it like: acidity of soil : http://purl.obolibrary.org/obo/ENVO_09200010
 
-### temperature of seawater
-
-//subclass of http://purl.obolibrary.org/obo/ENVO_09200014
-
-### concentration of oxygen in water 
-
-// get axiom purls from my msc datastore
+### acidity of seawater
 
 ### concentration of ammonium in water
 
@@ -51,52 +46,52 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 
 ### concentration of chlorophyll a in water
 
-### conductivity of water 
-
-//use the template from the purl: http://purl.obolibrary.org/obo/ENVO_09200016 conductivity of soil
-
-### depth of water
-
-### concentration of nitrate in water
-
-### concentration of nitrite in water
-
-### concentration of phosphate in water
-
-### concentration of silicate in water
-
-### acidity of water
- use http://purl.obolibrary.org/obo/PATO_0001842 to make it do it like: acidity of soil : http://purl.obolibrary.org/obo/ENVO_09200010
-
-### pressure of water
-no example in our set but could be useful later
-
-**classes of/in seawater**
-
-### concentration of oxygen in seawater 
-
 ### concentration of chlorophyll a in seawater
 
 ### concentration of chlorophyll b in seawater
 
-### conductivity of seawater
-
-### depth of seawater
-
-### acidity of seawater
+### concentration of nitrate in water
 
 ### concentration of nitrate in seawater
 
+### concentration of nitrite in water
+
 ### concentration of nitrite in seawater
+
+### concentration of nitrous oxide in seawater
+
+### concentration of oxygen in water 
+// get axiom purls from my msc datastore
+
+### concentration of oxygen in seawater 
+
+### concentration of phosphate in water
 
 ### concentration of phosphate in seawater
 
+### concentration of silicate in water
+
 ### concentration of silicate in seawater
 
-### concentration of nitrous oxide in seawater
+
+### conductivity of water 
+
+//use the template from the purl: http://purl.obolibrary.org/obo/ENVO_09200016 conductivity of soil
+
+### conductivity of seawater
+
+
+### depth of water
+
+### depth of seawater
+
 
 ### fluorescence of seawater
 //use this purl for fluorescence http://purl.obolibrary.org/obo/PATO_0000018 and structure the term similarly to conductivity of soil http://purl.obolibrary.org/obo/ENVO_09200016
 
+### pressure of water
+//no example in our set but could be useful later
+
 ### pressure of seawater
 
+### temperature of seawater
