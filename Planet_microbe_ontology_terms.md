@@ -92,7 +92,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of guanosine triphosphate in seawater
-['Guanosine 5'-triphosphate']
+['Guanosine 5'-triphosphate'](http://purl.obolibrary.org/obo/CHEBI_15996)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of hydrogen peroxide in seawater
