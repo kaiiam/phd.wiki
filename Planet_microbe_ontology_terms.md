@@ -67,6 +67,38 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['chlorophyll b'](http://purl.obolibrary.org/obo/CHEBI_27888)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of chlorophyllide a in seawater
+['chlorophyllide a'](http://purl.obolibrary.org/obo/CHEBI_16900)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of peridinin in seawater 
+['peridinin'](http://purl.obolibrary.org/obo/CHEBI_44882)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of carotene in seawater  
+['carotene'](http://purl.obolibrary.org/obo/CHEBI_23042)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of divinyl chlorophyll a in seawater  
+['divinyl chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_73113)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of fucoxanthin in seawater
+['fucoxanthin'](http://purl.obolibrary.org/obo/CHEBI_5186)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of adenosine triphosphate in seawater
+['Adenosine 5'-triphosphate'](http://purl.obolibrary.org/obo/CHEBI_15422)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of guanosine triphosphate in seawater
+['Guanosine 5'-triphosphate']
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of hydrogen peroxide in seawater
+['hydrogen peroxide']
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
 ### concentration of nitrate in water
 ['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
