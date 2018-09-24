@@ -13,6 +13,9 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 [dbxref1](https://en.wikipedia.org/wiki/Salt_(chemistry)), [dbxref2](https://en.wikipedia.org/wiki/Salinity),
 
+
+### alkalinity
+
 # ENVO:
 
 
@@ -80,6 +83,8 @@ no example in our set but could be useful later
 
 ### depth of seawater
 
+### acidity of seawater
+
 ### concentration of nitrate in seawater
 
 ### concentration of nitrite in seawater
@@ -87,6 +92,8 @@ no example in our set but could be useful later
 ### concentration of phosphate in seawater
 
 ### concentration of silicate in seawater
+
+### concentration of nitrous oxide in seawater
 
 ### fluorescence of seawater
 //use this purl for fluorescence http://purl.obolibrary.org/obo/PATO_0000018 and structure the term similarly to conductivity of soil http://purl.obolibrary.org/obo/ENVO_09200016
