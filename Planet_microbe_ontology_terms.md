@@ -5,6 +5,9 @@ Wiki Page for the management and creation of new OBO ontology terms by which to 
 
 # PATO:
 
+### alkalinity
+
+
 ### salinity
 ```
 An osmolarity quality inhering in a bearer by virtue of the bearer's amount of solute, composed primarily of dissolved ionic compounds, per liter of solution.
@@ -14,14 +17,11 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 [dbxref1](https://en.wikipedia.org/wiki/Salt_(chemistry)), [dbxref2](https://en.wikipedia.org/wiki/Salinity),
 
 
-### alkalinity
-
-
 # ENVO:
 
 ### acidity of water
-[acidity](http://purl.obolibrary.org/obo/PATO_0001842) 
-[water](http://purl.obolibrary.org/obo/ENVO_00002006)
+['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 //make it do it like: [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
 
@@ -30,8 +30,12 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### alkalinity of water
+['alkalinity'](no purl yet)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### alkalinity of seawater
+['alkalinity'](no purl yet)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 **concentration of** classes
 
@@ -47,8 +51,8 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of bacteria in seawater
-
-[Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2)
+['Bacteria'](http://purl.obolibrary.org/obo/NCBITaxon_2)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of chlorophyll a in water
 ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230)
@@ -99,7 +103,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of prochlorococcus in seawater
-[Prochlorococcus](http://purl.obolibrary.org/obo/NCBITaxon_1218)
+['Prochlorococcus'](http://purl.obolibrary.org/obo/NCBITaxon_1218)
 
 ### concentration of silicate in water
 ['silicate(4-)'](http://purl.obolibrary.org/obo/CHEBI_29241)
@@ -110,8 +114,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of synechococcus in seawater
-[Synechococcus](http://purl.obolibrary.org/obo/NCBITaxon_1129)
-
+['Synechococcus'](http://purl.obolibrary.org/obo/NCBITaxon_1129)
 
 **end concentration of classes pattern**
 
@@ -122,26 +125,42 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### conductivity of water 
+['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 //use the template from the purl: http://purl.obolibrary.org/obo/ENVO_09200016 conductivity of soil
 
 ### conductivity of seawater
-
+['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### depth of water
+['depth'](http://purl.obolibrary.org/obo/PATO_0001595)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### depth of seawater
-
+['depth'](http://purl.obolibrary.org/obo/PATO_0001595)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### fluorescence of seawater
-//use this purl for fluorescence http://purl.obolibrary.org/obo/PATO_0000018 and structure the term similarly to conductivity of soil http://purl.obolibrary.org/obo/ENVO_09200016
+['fluorescence'](http://purl.obolibrary.org/obo/PATO_0000018)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+//structure the term similarly to [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016)
 
 ### pressure of water
+['pressure'](http://purl.obolibrary.org/obo/PATO_0001025)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
 //no example in our set but could be useful later
 
 ### pressure of seawater
+['pressure'](http://purl.obolibrary.org/obo/PATO_0001025)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### salinity of water
+['salinity'](no purl yet)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### salinity of seawater
 ```
@@ -149,5 +168,6 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 ```
 [salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)))) 
 
-
 ### temperature of seawater
+['temperature'](http://purl.obolibrary.org/obo/PATO_0000146)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
