@@ -21,9 +21,63 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 ```
 [salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)))) 
 
+### salinity of water
 
-### concentration of dissolved oxygen in seawater 
-    
-['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ([dissolved](http://purl.obolibrary.org/obo/PATO_0001986) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some ([dioxygen](http://purl.obolibrary.org/obo/CHEBI_15379) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149))))))
 
-//Check this axiom to make sure it's right.
+### concentration of nitrate and nitrate in seawater
+
+synonym nox
+
+
+**CLASSES to AUTOGENERATE:**
+
+** classes of/in water **
+
+### temperature of seawater
+
+//subclass of http://purl.obolibrary.org/obo/ENVO_09200014
+
+### concentration of oxygen in water 
+
+**DON'T NEED TO DO THE DISSOLVED IN The axioms just keep it simpler get axiom purls from my msc datastore
+
+### concentration of ammonium in water
+
+### concentration of ammonium in seawater
+
+### concentration of chlorophyll a in water
+
+### conductivity of water 
+
+//use the template from the purl: http://purl.obolibrary.org/obo/ENVO_09200016 conductivity of soil
+
+### depth of water
+
+### concentration of nitrate in water
+
+### concentration of nitrite in water
+
+### concentration of phosphate in water
+
+### concentration of silicate in water
+
+### acidity of water
+ use http://purl.obolibrary.org/obo/PATO_0001842 to make it do it like: acidity of soil : http://purl.obolibrary.org/obo/ENVO_09200010
+
+** classes of/in seawater **
+
+### concentration of oxygen in seawater 
+
+### concentration of chlorophyll a in seawater
+
+### conductivity of seawater
+
+### depth of seawater
+
+### concentration of nitrate in seawater
+
+### concentration of nitrite in seawater
+
+### concentration of phosphate in seawater
+
+### concentration of silicate in seawater
