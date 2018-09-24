@@ -96,7 +96,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of hydrogen peroxide in seawater
-['hydrogen peroxide']
+['hydrogen peroxide'](http://purl.obolibrary.org/obo/CHEBI_16240)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of nitrate in water
