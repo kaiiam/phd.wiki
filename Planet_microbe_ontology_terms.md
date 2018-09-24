@@ -42,13 +42,14 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (X and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some Y))) 
 
 ### concentration of ammonium in water
-//doesn't show up in our data sets but we'll create it to be thorough  
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of ammonium in seawater
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+//doesn't show up in our data sets but we'll create it to be thorough  
 
 ### concentration of bacteria in seawater
 ['Bacteria'](http://purl.obolibrary.org/obo/NCBITaxon_2)
