@@ -18,6 +18,9 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 # ENVO:
 
+### alkalinity of water
+
+### alkalinity of seawater
 
 ### salinity of water
 
