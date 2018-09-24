@@ -3,7 +3,7 @@ Wiki Page for the management and creation of new OBO ontology terms by which to 
 # First Round of Terms to Create:
 
 
-## PATO:
+# PATO:
 
 ### salinity
 ```
@@ -13,7 +13,10 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 [dbxref1](https://en.wikipedia.org/wiki/Salt_(chemistry)), [dbxref2](https://en.wikipedia.org/wiki/Salinity),
 
-## ENVO:
+# ENVO:
+
+
+### salinity of water
 
 ### salinity of seawater
 ```
@@ -21,17 +24,15 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 ```
 [salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)))) 
 
-### salinity of water
+
+### concentration of nitrate and nitrite in seawater
+
+//synonym NOX
 
 
-### concentration of nitrate and nitrate in seawater
+## CLASSES to AUTOGENERATE:
 
-synonym nox
-
-
-**CLASSES to AUTOGENERATE:**
-
-** classes of/in water **
+**classes of/in water**
 
 ### temperature of seawater
 
@@ -39,7 +40,7 @@ synonym nox
 
 ### concentration of oxygen in water 
 
-**DON'T NEED TO DO THE DISSOLVED IN The axioms just keep it simpler get axiom purls from my msc datastore
+// get axiom purls from my msc datastore
 
 ### concentration of ammonium in water
 
@@ -64,11 +65,16 @@ synonym nox
 ### acidity of water
  use http://purl.obolibrary.org/obo/PATO_0001842 to make it do it like: acidity of soil : http://purl.obolibrary.org/obo/ENVO_09200010
 
-** classes of/in seawater **
+### pressure of water
+no example in our set but could be useful later
+
+**classes of/in seawater**
 
 ### concentration of oxygen in seawater 
 
 ### concentration of chlorophyll a in seawater
+
+### concentration of chlorophyll b in seawater
 
 ### conductivity of seawater
 
@@ -81,3 +87,9 @@ synonym nox
 ### concentration of phosphate in seawater
 
 ### concentration of silicate in seawater
+
+### fluorescence of seawater
+//use this purl for fluorescence http://purl.obolibrary.org/obo/PATO_0000018 and structure the term similarly to conductivity of soil http://purl.obolibrary.org/obo/ENVO_09200016
+
+### pressure of seawater
+
