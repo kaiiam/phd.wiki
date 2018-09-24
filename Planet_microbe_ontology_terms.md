@@ -16,39 +16,8 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ### alkalinity
 
+
 # ENVO:
-
-### alkalinity of water
-
-### alkalinity of seawater
-
-### concentration of bacteria in seawater
-
-[Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2)
-
-### concentration of prochlorococcus in seawater
-
-[Prochlorococcus](http://purl.obolibrary.org/obo/NCBITaxon_1218)
-
-### concentration of synechococcus in seawater
-
-[Synechococcus](http://purl.obolibrary.org/obo/NCBITaxon_1129)
-
-### salinity of water
-
-### salinity of seawater
-```
-A salinity quality inhering in seawater by virtue of that seawater's amount of salt content per volume.
-```
-[salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)))) 
-
-
-### concentration of nitrate and nitrite in seawater
-
-//synonym NOX
-
-
-## CLASSES to AUTOGENERATE:
 
 ### acidity of water
 [acidity](http://purl.obolibrary.org/obo/PATO_0001842) 
@@ -60,6 +29,10 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 ['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### alkalinity of water
+
+### alkalinity of seawater
+
 **concentration of** classes
 
 ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (X and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some Y))) 
@@ -69,40 +42,84 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-
 ### concentration of ammonium in seawater
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of bacteria in seawater
+
+[Bacteria](http://purl.obolibrary.org/obo/NCBITaxon_2)
+
 ### concentration of chlorophyll a in water
+['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of chlorophyll a in seawater
+['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of chlorophyll b in seawater
+['chlorophyll b'](http://purl.obolibrary.org/obo/CHEBI_27888)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of nitrate in water
+['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of nitrate in seawater
+['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of nitrite in water
+['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of nitrite in seawater
+['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of nitrous oxide in seawater
+['nitrous oxide'](http://purl.obolibrary.org/obo/CHEBI_17045)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of oxygen in water 
-// get axiom purls from my msc datastore
+['dioxygen'](http://purl.obolibrary.org/obo/CHEBI_15379)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of oxygen in seawater 
+['dioxygen'](http://purl.obolibrary.org/obo/CHEBI_15379)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### concentration of phosphate in water
+['phosphate'](http://purl.obolibrary.org/obo/CHEBI_26020)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of phosphate in seawater
+['phosphate'](http://purl.obolibrary.org/obo/CHEBI_26020)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of prochlorococcus in seawater
+[Prochlorococcus](http://purl.obolibrary.org/obo/NCBITaxon_1218)
 
 ### concentration of silicate in water
+['silicate(4-)'](http://purl.obolibrary.org/obo/CHEBI_29241)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of silicate in seawater
+['silicate(4-)'](http://purl.obolibrary.org/obo/CHEBI_29241)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of synechococcus in seawater
+[Synechococcus](http://purl.obolibrary.org/obo/NCBITaxon_1129)
+
+
+**end concentration of classes pattern**
+
+### concentration of nitrate and nitrite in seawater
+//synonym NOX
+['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
+['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 ### conductivity of water 
 
@@ -123,5 +140,14 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 //no example in our set but could be useful later
 
 ### pressure of seawater
+
+### salinity of water
+
+### salinity of seawater
+```
+A salinity quality inhering in seawater by virtue of that seawater's amount of salt content per volume.
+```
+[salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)))) 
+
 
 ### temperature of seawater
