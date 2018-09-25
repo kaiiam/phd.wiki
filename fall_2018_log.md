@@ -283,3 +283,5 @@ Bonnie/me meeting: 1 should do my comprehensive exams fall next year or latest J
 The [MM-ETSP](https://omictools.com/mmetsp-tool) dataset could be a really neat example of something PM can ontologize/make FAIR/linked to tools such as RNA seq. Could be part of my first publication. Bonnie and I could write up an exec summary to ontologize the MM-ETSP dataset, if the MMETSP lead would be will to support with funding.  
 
 Bonnie tentatively agreed to my 3rd paper unit being the tool to leverage GO to compare differences between omics samples, having it be a tool we host on PM.  
+
+To comply with INSDC reporting of sample location by country can use the [Mapping owl file for countries in the GAZ gazateer ](https://github.com/GenEpiO/genepio/blob/master/imports/gaz_insdc_mapping.owl) this could be useful for some of our PM projects with country code info. 
