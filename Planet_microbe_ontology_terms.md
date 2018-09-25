@@ -189,11 +189,13 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-//use the template from the purl: http://purl.obolibrary.org/obo/ENVO_09200016 conductivity of soil
+//use the class [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016) as template 
 
 ### conductivity of seawater
 ['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+//use the class [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016) as template 
 
 ### depth of water
 ['depth'](http://purl.obolibrary.org/obo/PATO_0001595)
