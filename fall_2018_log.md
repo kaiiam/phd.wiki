@@ -17,6 +17,7 @@
 [Sep.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep19),
 [Sep.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep21),
 [Sep.24](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep24),
+[Sep.25](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep25),
 
 # Aug.19
 
@@ -272,3 +273,11 @@ GOS fluorescence: I have no idea (about any of the GOS metadata)
 [Git hub issue for Pier and I to work on the ENA EBI biome terms:](https://github.com/EnvironmentOntology)/envo/issues/440
 
 Worked on [PM metadata sheet](https://docs.google.com/spreadsheets/d/1Ku7x8fudmX_bhv7dBgZuhFpHdHjH73Vg6ZjQWMP-j9A/edit#gid=1749738721) as well as [PM ontology terms](https://github.com/kaiiam/phd/wiki/Planet_microbe_ontology_terms)
+
+# Sep.25
+
+[PM meeting notes here](https://3.basecamp.com/3861925/buckets/5190807/messages/1322083895)
+
+Bonnie/me meeting: 1 should do my comprehensive exams fall next year or latest January 2020. I should have an initial PM related publication (or at least draft) by then to leverage for the comps exam (to direct the questions toward my work and expertise and away from other things I may not know). 
+
+The [MM-ETSP](https://omictools.com/mmetsp-tool) dataset could be a really neat example of something PM can ontologize/make FAIR/linked to tools such as RNA seq. Could be part of my first publication. Bonnie and I could write up an exec summary to ontologize the MM-ETSP dataset, if the MMETSP lead would be will to support with funding.  
