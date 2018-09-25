@@ -175,6 +175,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ### concentration of synechococcus in seawater
 ['Synechococcus'](http://purl.obolibrary.org/obo/NCBITaxon_1129)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
 **end concentration of classes pattern**
 
