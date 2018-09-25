@@ -99,6 +99,19 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['hydrogen peroxide'](http://purl.obolibrary.org/obo/CHEBI_16240)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of lutein in seawater
+['lutein'](http://purl.obolibrary.org/obo/CHEBI_28838)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of violaxanthin in seawater
+['violaxanthin'](http://purl.obolibrary.org/obo/CHEBI_27295)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of zeaxanthin in seawater
+['zeaxanthin'](http://purl.obolibrary.org/obo/CHEBI_27547)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+
 ### concentration of nitrate in water
 ['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
