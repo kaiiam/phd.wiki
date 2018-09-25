@@ -16,6 +16,7 @@
 [Sep.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep18),
 [Sep.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep19),
 [Sep.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep21),
+[Sep.24](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep24),
 
 # Aug.19
 
@@ -265,3 +266,9 @@ BATS_CTD Fluorescence is in units of (RFU) so it must be the USGS CDOM
 HOT_CTD FLUOR: This fluorescence is not the same as bat's in RFU's. This is instead some specific fluorescence that was used to measure chloropigment see this [HOT protocol](http://hahana.soest.hawaii.edu/hot/methods/fluor.html) which has a unit of mVOLTS. I'm guessing this was used to help determine the CHLPIG	 Chloropigments (microgram/liter) measurements. 
 
 GOS fluorescence: I have no idea (about any of the GOS metadata) 
+
+# Sep.24
+
+[Git hub issue for Pier and I to work on the ENA EBI biome terms:](https://github.com/EnvironmentOntology)/envo/issues/440
+
+Worked on [PM metadata sheet](https://docs.google.com/spreadsheets/d/1Ku7x8fudmX_bhv7dBgZuhFpHdHjH73Vg6ZjQWMP-j9A/edit#gid=1749738721) as well as [PM ontology terms](https://github.com/kaiiam/phd/wiki/Planet_microbe_ontology_terms)
