@@ -7,6 +7,8 @@ Wiki Page for the management and creation of new OBO ontology terms by which to 
 
 ### alkalinity
 
+### turbidity
+//subclass of ['opacity'](http://purl.obolibrary.org/obo/PATO_0000957)
 
 ### salinity
 ```
@@ -250,4 +252,8 @@ A salinity quality inhering in seawater by virtue of that seawater's amount of s
 
 ### temperature of seawater
 ['temperature'](http://purl.obolibrary.org/obo/PATO_0000146)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### turbidity of seawater
+['turbidity'](no purl yet)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
