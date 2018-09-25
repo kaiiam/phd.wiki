@@ -71,6 +71,11 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['chlorophyllide a'](http://purl.obolibrary.org/obo/CHEBI_16900)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of alloxanthine in seawater 
+['alloxanthine'](http://purl.obolibrary.org/obo/CHEBI_28315)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+
 ### concentration of peridinin in seawater 
 ['peridinin'](http://purl.obolibrary.org/obo/CHEBI_44882)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
@@ -78,6 +83,15 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ### concentration of carotene in seawater  
 ['carotene'](http://purl.obolibrary.org/obo/CHEBI_23042)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of alpha-carotene in seawater  
+['alpha-carotene'](http://purl.obolibrary.org/obo/CHEBI_28425)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### concentration of beta-carotene in seawater  
+['beta-carotene'](http://purl.obolibrary.org/obo/CHEBI_17579)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
 
 ### concentration of divinyl chlorophyll a in seawater  
 ['divinyl chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_73113)
