@@ -71,6 +71,11 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['chlorophyllide a'](http://purl.obolibrary.org/obo/CHEBI_16900)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### concentration of bacteriochlorophyll a in seawater
+['bacteriochlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_30033)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+
 ### concentration of alloxanthine in seawater 
 ['alloxanthine'](http://purl.obolibrary.org/obo/CHEBI_28315)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
@@ -96,6 +101,18 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ### concentration of divinyl chlorophyll a in seawater  
 ['divinyl chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_73113)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+
+### concentration of divinyl chlorophyll b in seawater
+['divinyl chlorophyll b'](http://purl.obolibrary.org/obo/CHEBI_73115)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+
+
+### concentration of neoxanthin in seawater  
+['neoxanthin'](http://purl.obolibrary.org/obo/CHEBI_25501)
+['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
 
 ### concentration of fucoxanthin in seawater
 ['fucoxanthin'](http://purl.obolibrary.org/obo/CHEBI_5186)
