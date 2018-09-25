@@ -281,3 +281,5 @@ Worked on [PM metadata sheet](https://docs.google.com/spreadsheets/d/1Ku7x8fudmX
 Bonnie/me meeting: 1 should do my comprehensive exams fall next year or latest January 2020. I should have an initial PM related publication (or at least draft) by then to leverage for the comps exam (to direct the questions toward my work and expertise and away from other things I may not know). 
 
 The [MM-ETSP](https://omictools.com/mmetsp-tool) dataset could be a really neat example of something PM can ontologize/make FAIR/linked to tools such as RNA seq. Could be part of my first publication. Bonnie and I could write up an exec summary to ontologize the MM-ETSP dataset, if the MMETSP lead would be will to support with funding.  
+
+Bonnie tentatively agreed to my 3rd paper unit being the tool to leverage GO to compare differences between omics samples, having it be a tool we host on PM.  
