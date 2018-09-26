@@ -270,7 +270,7 @@ GOS fluorescence: I have no idea (about any of the GOS metadata)
 
 # Sep.24
 
-[Git hub issue for Pier and I to work on the ENA EBI biome terms:](https://github.com/EnvironmentOntology)/envo/issues/440
+[Git hub issue for Pier and I to work on the ENA EBI biome terms:](https://github.com/EnvironmentOntology/envo/issues/440)
 
 Worked on [PM metadata sheet](https://docs.google.com/spreadsheets/d/1Ku7x8fudmX_bhv7dBgZuhFpHdHjH73Vg6ZjQWMP-j9A/edit#gid=1749738721) as well as [PM ontology terms](https://github.com/kaiiam/phd/wiki/Planet_microbe_ontology_terms)
 
