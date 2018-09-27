@@ -18,6 +18,7 @@
 [Sep.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep21),
 [Sep.24](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep24),
 [Sep.25](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep25),
+[Sep.27](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep27),
 
 # Aug.19
 
@@ -285,3 +286,15 @@ The [MM-ETSP](https://omictools.com/mmetsp-tool) dataset could be a really neat 
 Bonnie tentatively agreed to my 3rd paper unit being the tool to leverage GO to compare differences between omics samples, having it be a tool we host on PM.  
 
 To comply with INSDC reporting of sample location by country can use the [Mapping owl file for countries in the GAZ gazateer ](https://github.com/GenEpiO/genepio/blob/master/imports/gaz_insdc_mapping.owl) this could be useful for some of our PM projects with country code info. 
+
+# Sep.27
+
+Presentation seemed to have gone well didn't get a ton of feedback. 
+
+Meeting with Alise after: 
+
+For OMEGA-C, first implementation wouldn't involve the ENVO graph searching/ linked data. It would just be user inputted fasta's + the user defined annotations (doesn't even need to be PURLS could just be strings). Then we'd have a local GO to parse to make sure we do the PFAM2GO annotation correctly, as in we only map 1 PFAM annotation to one of each of the main GO term hierarchies (BP, MF, CC). Having a brief look at the [pfam2go](http://www.geneontology.org/external2go/pfam2go) page we noticed that the same PFAM ID PF00032 links to 3 GO terms: [oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0016491), [electron transfer activity](http://purl.obolibrary.org/obo/GO_0009055) and [membrane](http://purl.obolibrary.org/obo/GO_0016020). The first two are in a subclass-superclass relationship within the MF hierarchy. For my tool we would only want a PFAM term to map to a single term from one of the 3 GO hierarchies and we want it to be the deepest most term. In this example we'd want [electron transfer activity](http://purl.obolibrary.org/obo/GO_0009055) but not [oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0016491) for the MF hierarchy (in addition to [membrane](http://purl.obolibrary.org/obo/GO_0016020) for the CC hierarchy. We don't want to be double counting terms when doing the PFAM2GO mapping because that would make everything wrong. Hence I'll have to write a new script to properly parse the [pfam2go](http://www.geneontology.org/external2go/pfam2go) page making sure not to double count and to map to the full purls not just the term_id strings. I could have a local version of GO in house (with regular updates) to query to make sure the mapping isn't double counting. More info about the PFAM2GO mapping on [this blog](https://cmgbiotech.wordpress.com/resources/) and [this paper](https://findit.dtu.dk/en/catalog/2262553153). 
+
+For PM, Alise and I discussed having a knowledge graph in addition to the backend database. The knowledge graph would import ontologies: GO, ENVO, UO (units ontology), etc in addition we could treat it as a Knowledge Representation (KR) schema (A.I knowledge Rep). KR schemas have 2 main components 1) semantics networks, or knowledge graphs often ontologies are used. 2) Frame representations where you encode facts like values about entities in the knolwedge graph. [Useful video (in hindi/english) here](https://www.youtube.com/watch?v=y2HQmvqXON4). In our case we'd encode facts to represent the conversions between units. //Discuss the umol/Kg -> umol/L example. 
+
+Luckily we have FragGeneScan and UProC in imicrobe, so 
