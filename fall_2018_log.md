@@ -297,4 +297,4 @@ For OMEGA-C, first implementation wouldn't involve the ENVO graph searching/ lin
 
 For PM, Alise and I discussed having a knowledge graph in addition to the backend database. The knowledge graph would import ontologies: GO, ENVO, UO (units ontology), etc in addition we could treat it as a Knowledge Representation (KR) schema (A.I knowledge Rep). KR schemas have 2 main components 1) semantics networks, or knowledge graphs often ontologies are used. 2) Frame representations where you encode facts like values about entities in the knolwedge graph. [Useful video (in hindi/english) here](https://www.youtube.com/watch?v=y2HQmvqXON4). In our case we'd encode facts to represent the conversions between units. //Discuss the umol/Kg -> umol/L example. 
 
-Luckily we have FragGeneScan and UProC in imicrobe, so 
+Luckily we have FragGeneScan and UProC in imicrobe, so it shouldn't be that big of a deal to assemble the pipeline to do this. 
