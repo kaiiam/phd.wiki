@@ -19,6 +19,7 @@
 [Sep.24](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep24),
 [Sep.25](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep25),
 [Sep.27](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep27),
+[Sep.28](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep28),
 
 # Aug.19
 
@@ -298,3 +299,13 @@ For OMEGA-C, first implementation wouldn't involve the ENVO graph searching/ lin
 For PM, Alise and I discussed having a knowledge graph in addition to the backend database. The knowledge graph would import ontologies: GO, ENVO, UO (units ontology), etc in addition we could treat it as a Knowledge Representation (KR) schema (A.I knowledge Rep). KR schemas have 2 main components 1) semantics networks, or knowledge graphs often ontologies are used. 2) Frame representations where you encode facts like values about entities in the knolwedge graph. [Useful video (in hindi/english) here](https://www.youtube.com/watch?v=y2HQmvqXON4). In our case we'd encode facts to represent the conversions between units. //Discuss the umol/Kg -> umol/L example. 
 
 Luckily we have FragGeneScan and UProC in imicrobe, so it shouldn't be that big of a deal to assemble the pipeline to do this. 
+
+
+
+# Sep.28
+
+Meeting with Alise
+
+Re-integrating collection metadata with samples. We'd need the labeled depth (what they wrote on a bottle e.g 20 m) vs what's linked to actually collected metadata for example the CTD_depth which was 19.7. If we have sperate semantics for these things, we could help to better integrate them. This aplies for the 4d paramters (plus some others), depth time lat long, (could also have metagenome associated temp values or similar). 
+
+For MMETSP We need to incorporate the fact that the 4D info is about collection source and not in-situ omics. If we handle this properly we'd be ready to incoporate data about other isolates. I.E. metagenomes about prochlorococuss isolated from these coordinatnts. Not a metagenomes of anything from those coors. We'll have to figure out how to handel this and if it goes in the 4D search or not. In future could pull down type collections ATCC metagenomes of NCBI isolates etc. 
