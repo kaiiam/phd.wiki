@@ -316,4 +316,6 @@ For MMETSP We need to incorporate the fact that the 4D info is about collection 
 
 # Oct.01
 
-planet microbe/[EarthCube_Proposal_Narrative](https://docs.google.com/document/d/1aZvMTnPTP9IVo5y-RSIunwh4A_bKpoNG5Ur03PKRMik/edit?ts=5baeba5e#heading=h.2jzcanjm3nxd) grant in google docs
+planet microbe/[EarthCube_Proposal_Narrative](https://docs.google.com/document/d/1aZvMTnPTP9IVo5y-RSIunwh4A_bKpoNG5Ur03PKRMik/edit?ts=5baeba5e#heading=h.2jzcanjm3nxd) grant in google docs.
+
+Made a mini example ...
