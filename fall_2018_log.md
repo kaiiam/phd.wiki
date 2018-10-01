@@ -21,6 +21,10 @@
 [Sep.27](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep27),
 [Sep.28](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep28),
 
+**October 2018**
+
+[Oct.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct01),
+
 # Aug.19
 
 meeting with PLB
@@ -309,3 +313,7 @@ Meeting with Alise
 Re-integrating collection metadata with samples. We'd need the labeled depth (what they wrote on a bottle e.g 20 m) vs what's linked to actually collected metadata for example the CTD_depth which was 19.7. If we have separate semantics for these things, we could help to better integrate them. This applies for the 4d parameters (plus some others), depth time lat long, (could also have metagenome associated temp values or similar). 
 
 For MMETSP We need to incorporate the fact that the 4D info is about collection source and not in-situ omics. If we handle this properly we'd be ready to incorporate data about other isolates. I.E. metagenomes about prochlorococcus isolated from these coordinators. Not metagenomes of anything from those coors. We'll have to figure out how to handle this and if it goes in the 4D search or not. In future could pull down type collections ATCC metagenomes of NCBI isolates etc. 
+
+# Oct.01
+
+planet microbe/[EarthCube_Proposal_Narrative](https://docs.google.com/document/d/1aZvMTnPTP9IVo5y-RSIunwh4A_bKpoNG5Ur03PKRMik/edit?ts=5baeba5e#heading=h.2jzcanjm3nxd) grant in google docs
