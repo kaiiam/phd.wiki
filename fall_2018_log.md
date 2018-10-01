@@ -318,4 +318,6 @@ For MMETSP We need to incorporate the fact that the 4D info is about collection 
 
 planet microbe/[EarthCube_Proposal_Narrative](https://docs.google.com/document/d/1aZvMTnPTP9IVo5y-RSIunwh4A_bKpoNG5Ur03PKRMik/edit?ts=5baeba5e#heading=h.2jzcanjm3nxd) grant in google docs.
 
-Made a mini example ...
+Made a mini example figure of what the knowledge graph for PM could involve / help to deal with [unit standardization here](https://github.com/kaiiam/phd/blob/master/projects/planet_microbe/PM_knowledge_graph_schema/PM_knowledge_graph_schema.pdf)
+
+Also coded up a separate mini example of querying a [knowledge graph using python/sparql here](https://github.com/kaiiam/phd/tree/master/code/knowl_rep_scratch)
