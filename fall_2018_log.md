@@ -321,3 +321,5 @@ planet microbe/[EarthCube_Proposal_Narrative](https://docs.google.com/document/d
 Made a mini example figure of what the knowledge graph for PM could involve / help to deal with [unit standardization here](https://github.com/kaiiam/phd/blob/master/projects/planet_microbe/PM_knowledge_graph_schema/PM_knowledge_graph_schema.pdf)
 
 Also coded up a separate mini example of querying a [knowledge graph using python/sparql here](https://github.com/kaiiam/phd/tree/master/code/knowl_rep_scratch)
+
+For the OMEGA-Compare tool I could maybe use [interPro2Go](https://www.ebi.ac.uk/GOA/InterPro2GO) rather than PFAM2GO, check it out see if it gives more info theoretically it should as pfram is a subset of interPro. 
