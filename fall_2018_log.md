@@ -24,6 +24,7 @@
 **October 2018**
 
 [Oct.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct01),
+[Oct.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct10),
 
 # Aug.19
 
@@ -323,3 +324,7 @@ Made a mini example figure of what the knowledge graph for PM could involve / he
 Also coded up a separate mini example of querying a [knowledge graph using python/sparql here](https://github.com/kaiiam/phd/tree/master/code/knowl_rep_scratch)
 
 For the OMEGA-Compare tool I could maybe use [interPro2Go](https://www.ebi.ac.uk/GOA/InterPro2GO) rather than PFAM2GO, check it out see if it gives more info theoretically it should as pfram is a subset of interPro. 
+
+# Oct.10
+
+For the taxonomy of EBI-metagenomes: Alise suggested I check out [Latent Dirichlet allocation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) a type of [Dirichlet process](https://en.wikipedia.org/wiki/Dirichlet_process) proposed by Andrew Ng and others, were you roughly have doccuments with words that belong to different topics, which get assigned to the doccuments. Similar to [probabilistic latent semantic analysis (pLSA)](https://en.wikipedia.org/wiki/PLSA) but making use of sparse Dirichlet priors (baysian vs frequentest). There is a hierarchical version for making groups among clusters called [Hierarchical Dirichlet process](https://en.wikipedia.org/wiki/Hierarchical_Dirichlet_process) which I can hopefully use. Paper on [Hierarchical Dirichlet Processes here](https://www.tandfonline.com/doi/abs/10.1198/016214506000000302). Where the 
