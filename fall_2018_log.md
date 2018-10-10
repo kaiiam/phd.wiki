@@ -328,3 +328,19 @@ For the OMEGA-Compare tool I could maybe use [interPro2Go](https://www.ebi.ac.uk
 # Oct.10
 
 For the taxonomy of EBI-metagenomes: Alise suggested I check out [Latent Dirichlet allocation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) a type of [Dirichlet process](https://en.wikipedia.org/wiki/Dirichlet_process) proposed by Andrew Ng and others, were you roughly have doccuments with words that belong to different topics, which get assigned to the doccuments. Similar to [probabilistic latent semantic analysis (pLSA)](https://en.wikipedia.org/wiki/PLSA), also similar is [Probabilistic latent semantic analysis](https://en.wikipedia.org/wiki/Probabilistic_latent_semantic_analysis) but making use of sparse Dirichlet priors (baysian vs frequentest). There is a hierarchical version for making groups among clusters called [Hierarchical Dirichlet process](https://en.wikipedia.org/wiki/Hierarchical_Dirichlet_process) which I can hopefully use. Paper on [Hierarchical Dirichlet Processes here](https://www.tandfonline.com/doi/abs/10.1198/016214506000000302). Similar to the [Chinese restaurant process](https://en.wikipedia.org/wiki/Chinese_restaurant_process). I would try to do an Dirichlet Process where the doccuments are metagenomes and the words are kmers and or gene calls/Pfam/GO terms and the topics are the putative ENVO terms. 
+
+meeting with Clay:
+
+embedding: know a work by the company it keeps (context in which word occurred). in NLP it's other words around word. when training to id embedding, looks for words that share common context. Introduce loss function cap differ properties, he works with the NLP group embedding syntactic structure (may be correlated) Learn taxonomies of words with little training. Looking in to hyperbolic embedding, common words in context, when words have taxonomic hierarchy, embedding in to euclidean space is hard separate higher things in tree, but not leaves in tree, instead make space hyperbolic if move in 2 diff directions they get far away from each other fast. Have room further from the root have more room for where things are laid out, depends on having stuff in the intermediate steps. Try to embed into hyperbolic spaces things with taxonomic relationships, end up with tree in hyperbolic space. There are other tree induction algorithms. Ryan on Matts committee has done work on inferring taxonomic reconstruction based on similarities with Bayesian similarities. 
+Topic modeling. Thinking of documents as mix of topics, collection of topics in metagenomes. Dist of words that show up. infrenceh searches for what constitutes a topic. ajust parameters to show how many topics represent the data. 
+
+HDP's additional hierarchal structure, in stats mixture models prob over when some type of thing becomes part of sample, LDA hdp's search over what makes the things in the samples. 
+
+likelyhood funciton of how you expect GO terms to be distributed under some parameters, priors coming from GO. Direct h-clustering model. 
+
+generative model can leave out some data and evaluate with withheld data, can't do with non-generative models. 
+
+GAMS (For Matt's problem): learners competing, one to gen one to detect if it's from the 1st learner or the original data. Competing with each other, gen trying to fool the police, and the police trying to rec if came from generator. GAN trying to prescribe category around boundary 
+
+
+Bayesian non-parametric models (LDA HDA etc), inf dimensional data, algorithms trying to infer allow data to speak for number of categories. Chinese ret process, stickbreaking sea of different processes, all about infinite dimensions, depending on what info available infer certain parameters, dir process building blocks topics of topics (topics being the new envo classes) CH 10 FCML has topic modeling. 
