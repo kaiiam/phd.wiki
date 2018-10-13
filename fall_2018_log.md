@@ -368,6 +368,6 @@ MGYA00147346	4.1	ERS1510281	MGYS00001481	metagenomic		ERR1806504
 ```
 From this we could web scrape with bash file calling wget to get the InterPro files something like:
 
-https://www.ebi.ac.uk/metagenomics/api/v1/analyses/MGYA00147345/file/ERR1806502_FASTA_InterPro.tsv.gz
+``https://www.ebi.ac.uk/metagenomics/api/v1/analyses/MGYA00147345/file/ERR1806502_FASTA_InterPro.tsv.gz``
 
 in order to get all the data for my INFO 521 final project. 
