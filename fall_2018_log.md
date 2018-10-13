@@ -25,6 +25,7 @@
 
 [Oct.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct01),
 [Oct.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct10),
+[Oct.12](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct12),
 
 # Aug.19
 
@@ -344,3 +345,29 @@ GAMS (For Matt's problem): learners competing, one to gen one to detect if it's 
 
 
 Bayesian non-parametric models (LDA HDA etc), inf dimensional data, algorithms trying to infer allow data to speak for number of categories. Chinese ret process, stickbreaking sea of different processes, all about infinite dimensions, depending on what info available infer certain parameters, dir process building blocks topics of topics (topics being the new envo classes) CH 10 FCML has topic modeling. 
+
+
+# Oct.12
+
+searching on the EBI metagenomics page https://www.ebi.ac.uk/metagenomics/
+
+you can apply filters such as pipeline version 4.1, experiment type: metagenomic to get marine biome metagenomes processed with Interpro and taxonomic info. 
+
+Can download a csv table of 'marine biome' labeled metagenomes which would look like:
+
+```
+Analysis	Pipeline version	Sample	MGnify ID	Experiment type	Assembly	ENA run	ENA WGS sequence set
+MGYA00147345	4.1	ERS1510282	MGYS00001481	metagenomic		ERR1806502	
+MGYA00147342	4.1	ERS1510276	MGYS00001481	metagenomic		ERR1806501	
+MGYA00147347	4.1	ERS1510283	MGYS00001481	metagenomic		ERR1806503	
+MGYA00147344	4.1	ERS1510280	MGYS00001481	metagenomic		ERR1806505	
+MGYA00147343	4.1	ERS1510278	MGYS00001481	metagenomic		ERR1806500	
+MGYA00147348	4.1	ERS1510277	MGYS00001481	metagenomic		ERR1806507	
+MGYA00147341	4.1	ERS1510279	MGYS00001481	metagenomic		ERR1806506	
+MGYA00147346	4.1	ERS1510281	MGYS00001481	metagenomic		ERR1806504	
+```
+From this we could web scrape with bash file calling wget to get the InterPro files something like:
+
+https://www.ebi.ac.uk/metagenomics/api/v1/analyses/MGYA00147345/file/ERR1806502_FASTA_InterPro.tsv.gz
+
+in order to get all the data for my INFO 521 final project. 
