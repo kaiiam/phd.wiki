@@ -371,3 +371,5 @@ From this we could web scrape with bash file calling wget to get the InterPro fi
 ``https://www.ebi.ac.uk/metagenomics/api/v1/analyses/MGYA00147345/file/ERR1806502_FASTA_InterPro.tsv.gz``
 
 in order to get all the data for my INFO 521 final project. 
+
+https://radimrehurek.com/gensim/models/hdpmodel.html
