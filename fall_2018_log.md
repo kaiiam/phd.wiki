@@ -27,6 +27,7 @@
 [Oct.10](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct10),
 [Oct.12](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct12),
 [Oct.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct21),
+[Oct.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct22),
 
 # Aug.19
 
@@ -379,3 +380,12 @@ https://radimrehurek.com/gensim/models/hdpmodel.html
 # Oct.21
 
 [Great video series on Bayesian statistics](https://www.youtube.com/watch?v=QEzeLh6L9Tg&list=PLFDbGp5YzjqXQ4oE4w9GVWdiokWB9gEpm&index=24)
+
+# Oct.22
+
+TODO from Bonnie: 
+``
+Kai find out how many credit you can get from grad college for transfer. Find out how many total credits need to be from UA. 
+``
+
+From Elisha: [schema.org expansion paper](https://www.nature.com/articles/sdata201759)
