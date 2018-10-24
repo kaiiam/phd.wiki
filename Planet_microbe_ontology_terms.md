@@ -173,17 +173,15 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 
 **entity_attribute design pattern**
 
-The following use the [entity_attribute.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute.yaml) design pattern, with [entity_attribute.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute.csv) data csv. Which was responsible for the creation of the example class [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010). 
+The following use the [entity_attribute.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute.yaml) design pattern, with [entity_attribute.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute.csv) data csv. Which was responsible for the creation of the example class [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010) or [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016). 
 
 ### acidity of water
 ['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-//make it do it like: [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
 
 ### conductivity of water 
 ['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-//use the class [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016) as template 
 
 ### depth of water
 ['depth'](http://purl.obolibrary.org/obo/PATO_0001595)
@@ -192,7 +190,6 @@ The following use the [entity_attribute.yaml](https://github.com/EnvironmentOnto
 ### fluorescence of water
 ['fluorescence'](http://purl.obolibrary.org/obo/PATO_0000018)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-//structure the term similarly to [conductivity of soil](http://purl.obolibrary.org/obo/ENVO_09200016)
 
 ### pressure of water
 ['pressure'](http://purl.obolibrary.org/obo/PATO_0001025)
