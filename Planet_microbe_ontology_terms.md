@@ -1,7 +1,8 @@
 Wiki Page for the management and creation of new OBO ontology terms by which to annotate planet microbe metadata, as well as aid to standardize the commonly used metadata for the marine microbiology & oceanography communities. 
 
-# First Round of Terms to Create:
+# Terms to Create:
 
+## Manual term creation
 
 # PATO:
 
@@ -21,19 +22,16 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 # ENVO:
 
-### acidity of water
-['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+## Manual term creation
 
-//make it do it like: [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
-
-### acidity of seawater
-['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
+### concentration of nitrate and nitrite in seawater
+//synonym NOX
+['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
+['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
-### alkalinity of water
-['alkalinity'](no purl yet)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+## Automated term creation
 
 **concentration of** classes
 
@@ -158,11 +156,29 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 **end concentration of classes pattern**
 
-### concentration of nitrate and nitrite in seawater
-//synonym NOX
-['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
-['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
+
+Check if the following terms will fit into the same design pattern script. 
+
+
+
+
+
+### acidity of water
+['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+//make it do it like: [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
+
+### acidity of seawater
+['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
+
+### alkalinity of water
+['alkalinity'](no purl yet)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+
+
 
 ### conductivity of water 
 ['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
