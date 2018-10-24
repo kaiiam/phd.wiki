@@ -24,7 +24,7 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ## Manual term creation
 
-### concentration of nitrate and nitrite in seawater
+### concentration of nitrate and nitrite in water
 //synonym NOX
 ['nitrate'](http://purl.obolibrary.org/obo/CHEBI_17632)
 ['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
