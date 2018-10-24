@@ -30,10 +30,23 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 ['nitrite'](http://purl.obolibrary.org/obo/CHEBI_16301)
 ['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
 
+### alkalinity of water
+['alkalinity'](no purl yet)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+### salinity of water
+```
+A salinity quality inhering in water by virtue of that water's amount of salt content per volume.
+```
+[salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)))) 
+
+
 
 ## Automated term creation
 
-Making use of the pattern from the design pattern script [entity_attribute_location.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute_location.yaml) and example data [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv)
+**entity_attribute_location design pattern**
+
+Making use of the pattern from the design pattern script [entity_attribute_location.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute_location.yaml) and data csv [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv)
 
 **concentration of** classes
 
@@ -95,7 +108,6 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ['neoxanthin'](http://purl.obolibrary.org/obo/CHEBI_25501)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-
 ### concentration of fucoxanthin in water
 ['fucoxanthin'](http://purl.obolibrary.org/obo/CHEBI_5186)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
@@ -156,31 +168,14 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ['Synechococcus'](http://purl.obolibrary.org/obo/NCBITaxon_1129)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-**end concentration of classes pattern**
+**entity_attribute design pattern**
 
-
-Check if the following terms will fit into the same design pattern script. 
-
-
-
-
+The following use the [entity_attribute.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute.yaml) design pattern, with [entity_attribute.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute.csv) data csv. Which was responsible for the creation of the example class [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010). 
 
 ### acidity of water
 ['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-
 //make it do it like: [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
-
-### acidity of seawater
-['acidity'](http://purl.obolibrary.org/obo/PATO_0001842) 
-['sea water'](http://purl.obolibrary.org/obo/ENVO_00002149)
-
-### alkalinity of water
-['alkalinity'](no purl yet)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-
-
-
 
 ### conductivity of water 
 ['conductivity'](http://purl.obolibrary.org/obo/PATO_0001585)
@@ -199,16 +194,6 @@ Check if the following terms will fit into the same design pattern script.
 ### pressure of water
 ['pressure'](http://purl.obolibrary.org/obo/PATO_0001025)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-
-### salinity of water
-['salinity'](no purl yet)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
-
-### salinity of water
-```
-A salinity quality inhering in water by virtue of that water's amount of salt content per volume.
-```
-[salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)))) 
 
 ### temperature of water
 ['temperature'](http://purl.obolibrary.org/obo/PATO_0000146)
