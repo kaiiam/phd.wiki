@@ -1,5 +1,8 @@
 Wiki Page for the management and creation of new OBO ontology terms by which to annotate planet microbe metadata, as well as aid to standardize the commonly used metadata for the marine microbiology & oceanography communities. 
 
+Created google spread sheet for the [Automated term creation](https://docs.google.com/spreadsheets/d/1ho9Q8JCHEOFPqNDBYMzY4jebwNa6CkHLzYmvMRy4iCY/edit#gid=0)
+
+
 # Terms to Create:
 
 ## Manual term creation
