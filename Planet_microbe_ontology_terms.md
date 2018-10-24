@@ -33,6 +33,8 @@ An osmolarity quality inhering in a bearer by virtue of the bearer's amount of s
 
 ## Automated term creation
 
+Making use of the pattern from the design pattern script [entity_attribute_location.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute_location.yaml) and example data [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv)
+
 **concentration of** classes
 
 ['concentration of'](http://purl.obolibrary.org/obo/PATO_0000033) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (X and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some Y))) 
