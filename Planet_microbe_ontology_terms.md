@@ -40,6 +40,9 @@ A salinity quality inhering in water by virtue of that water's amount of salt co
 ```
 [salinity](no purl yet) and (['inheres in'](http://purl.obolibrary.org/obo/RO_0000052) some (['salt'](http://purl.obolibrary.org/obo/CHEBI_24866) and (['part of'](http://purl.obolibrary.org/obo/BFO_0000050) some ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)))) 
 
+### turbidity of water
+['turbidity'](no purl yet)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 
 ## Automated term creation
@@ -199,6 +202,3 @@ The following use the [entity_attribute.yaml](https://github.com/EnvironmentOnto
 ['temperature'](http://purl.obolibrary.org/obo/PATO_0000146)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-### turbidity of water
-['turbidity'](no purl yet)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
