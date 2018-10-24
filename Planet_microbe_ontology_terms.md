@@ -195,7 +195,4 @@ The following use the [entity_attribute.yaml](https://github.com/EnvironmentOnto
 ['pressure'](http://purl.obolibrary.org/obo/PATO_0001025)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-### temperature of water
-['temperature'](http://purl.obolibrary.org/obo/PATO_0000146)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
