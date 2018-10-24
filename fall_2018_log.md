@@ -28,6 +28,7 @@
 [Oct.12](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct12),
 [Oct.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct21),
 [Oct.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct22),
+[Oct.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct23),
 
 # Aug.19
 
@@ -389,3 +390,15 @@ Kai find out how many credit you can get from grad college for transfer. Find ou
 ``
 
 From Elisha: [schema.org expansion paper](https://www.nature.com/articles/sdata201759)
+
+
+# Oct.23
+
+The design patterns to auto create the 'concentration of' classes I'll need to make can be found in both the [entity_attribute_location.yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/entity_attribute_location.yaml) as well as the [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv) pages. 
+
+The .yaml script (YAML an easy way to write JSON objects) is run with the csv file, autofilling terms based on the design. I'm wondering exactly how I'd run it also if I should change line 30 from the .yaml script ``text: "The %s of a %s when measured in %s."`` getting rid of the 'a'. As they probably wrote the script with carbon atom (concentration of a carbon atom) in mind. I presume I'd be good to write new .csv scripts and add them to the /src/envo/modules folder. 
+
+
+My remaining question is how do it run it. According to the [Makefile](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/Makefile) you simply ``To make a release, type 'make release' in this directory`` I probably need to have owltools and robot installed hopefully that'll work on my mac I could never get owltools to work on Gouda (insufficient RAM). The make file states ``requirements: Oort (http://code.google.com/p/owltools/wiki/OortIntro)`` My understanding of the code in the make file is that it's going to separate the diffs which I hope means that it won't re-run all the yaml patterns/associated csv files in the patterns and modules folders respectively. But I'm not sure about this so I should consult with Pier before I try running it, if not Chris Mungall. I'd also need to make sure I can install owltools/robot/Oort. In the mean time I could prepare a csv file like the [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv) file, with the relevant 'concentration of' classes for Planet Microbe. Make sure to get the right iri number the next one in my ID range I'll have to track down what that was. I'm in the range between 3000000 and 3001000. Also I'll need to make sure we have all the proper import purls for example for CHEBI in the [imports directory](https://github.com/EnvironmentOntology/envo/tree/master/src/envo/imports)
+
+Later once we establish a design pattern for the EBI biomes, I could write a new yaml script to auto-generate these. 
