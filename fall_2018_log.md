@@ -29,6 +29,7 @@
 [Oct.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct21),
 [Oct.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct22),
 [Oct.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct23),
+[Oct.29](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct29),
 
 # Aug.19
 
@@ -402,3 +403,9 @@ The .yaml script (YAML an easy way to write JSON objects) is run with the csv fi
 My remaining question is how do it run it. According to the [Makefile](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/Makefile) you simply ``To make a release, type 'make release' in this directory`` I probably need to have owltools and robot installed hopefully that'll work on my mac I could never get owltools to work on Gouda (insufficient RAM). The make file states ``requirements: Oort (http://code.google.com/p/owltools/wiki/OortIntro)`` My understanding of the code in the make file is that it's going to separate the diffs which I hope means that it won't re-run all the yaml patterns/associated csv files in the patterns and modules folders respectively. But I'm not sure about this so I should consult with Pier before I try running it, if not Chris Mungall. I'd also need to make sure I can install owltools/robot/Oort. In the mean time I could prepare a csv file like the [entity_attribute_location.csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/entity_attribute_location.csv) file, with the relevant 'concentration of' classes for Planet Microbe. Make sure to get the right iri number the next one in my ID range I'll have to track down what that was. I'm in the range between 3000000 and 3001000. Also I'll need to make sure we have all the proper import purls for example for CHEBI in the [imports directory](https://github.com/EnvironmentOntology/envo/tree/master/src/envo/imports)
 
 Later once we establish a design pattern for the EBI biomes, I could write a new yaml script to auto-generate these. 
+
+# Oct.29
+
+Created a [google doc for the ISTA Project](https://docs.google.com/document/d/1J6SCoiwxTXSvKg5EknuATKjOgYAXvx4UixUEgjr2WJI/edit) with Ken. 
+
+From the [EBI page on interpro2go](https://www.ebi.ac.uk/GOA/InterPro2GO) read this paper Camon et. al. (2005) An evaluation of GO annotation retrieval for BioCreAtIvE and GOA. BMC Bioinformatics 6, about interpro2go. Checkout the [interpro2go mapping file](http://www.geneontology.org/external2go/interpro2go)
