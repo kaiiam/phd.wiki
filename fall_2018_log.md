@@ -409,3 +409,9 @@ Later once we establish a design pattern for the EBI biomes, I could write a new
 Created a [google doc for the ISTA Project](https://docs.google.com/document/d/1J6SCoiwxTXSvKg5EknuATKjOgYAXvx4UixUEgjr2WJI/edit) with Ken. 
 
 From the [EBI page on interpro2go](https://www.ebi.ac.uk/GOA/InterPro2GO) read this paper Camon et. al. (2005) An evaluation of GO annotation retrieval for BioCreAtIvE and GOA. BMC Bioinformatics 6, about interpro2go. Checkout the [interpro2go mapping file](http://www.geneontology.org/external2go/interpro2go)
+
+from pier:  There will be a January ESIP meeting check the ESIPfed.org site for details (I think Washington DC). It will involve people from NASA/NOAA which will be pertinent to EarthCube (which is ESIP related material). Hopefully Bonnie will send me. ESIP will be focusing on schema.org so it's our chance to showcase PM as a scientific schema.org usecase. Email Pier about PM/Schema.org for an introduction email to Adam. 
+
+Also Email pier a link to the EBI-Biomes spreadsheet to be shared with the EBI folks once I make it. 
+
+Pier Also launched an ontology for omics data OMICON, so that should be super useful for the PM metadata. 
