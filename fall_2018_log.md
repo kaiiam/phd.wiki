@@ -30,6 +30,7 @@
 [Oct.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct22),
 [Oct.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct23),
 [Oct.29](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct29),
+[Oct.30](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct30),
 
 # Aug.19
 
