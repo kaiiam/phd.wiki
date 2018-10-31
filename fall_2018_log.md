@@ -415,3 +415,9 @@ from pier:  There will be a January ESIP meeting check the ESIPfed.org site for 
 Also Email pier a link to the EBI-Biomes spreadsheet to be shared with the EBI folks once I make it. 
 
 Pier Also launched an ontology for omics data OMICON, so that should be super useful for the PM metadata. 
+
+
+
+# 
+
+Searching NCBI for things like ``North Pacific Subtropical Gyre`` other name for aloha station, we get 27 records for example one called ``HOT metagenomic time and depth series 2010-2011`` which has many HOT metagenomes. //TODO a crawling exercise to try and find all the publicly submitted HOT data in NCBI. 
