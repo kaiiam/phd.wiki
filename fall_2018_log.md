@@ -32,6 +32,10 @@
 [Oct.29](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct29),
 [Oct.30](https://github.com/kaiiam/phd/wiki/fall_2018_log#oct30),
 
+**November 2018**
+
+[Nov.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov01),
+
 # Aug.19
 
 meeting with PLB
@@ -422,3 +426,7 @@ Pier Also launched an ontology for omics data OMICON, so that should be super us
 # Oct.30
 
 Searching NCBI for things like ``North Pacific Subtropical Gyre`` other name for aloha station, we get 27 records for example one called ``HOT metagenomic time and depth series 2010-2011`` which has many HOT metagenomes. //TODO a crawling exercise to try and find all the publicly submitted HOT data in NCBI. 
+
+# Nov.01
+
+Study these pull requests: https://github.com/EnvironmentOntology/envo/issues/622, https://github.com/INCATools/ontology-development-kit/issues/50 and https://github.com/EnvironmentOntology/envo/pull/623 to understand how Chris et al. are trying to make an Atomic base for a combined obo ontology. 
