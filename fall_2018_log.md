@@ -425,7 +425,7 @@ Pier Also launched an ontology for omics data OMICON, so that should be super us
 
 # Oct.30
 
-Searching NCBI for things like ``North Pacific Subtropical Gyre`` other name for aloha station, we get 27 records for example one called ``HOT metagenomic time and depth series 2010-2011`` which has many HOT metagenomes. //TODO a crawling exercise to try and find all the publicly submitted HOT data in NCBI. 
+Searching NCBI for things like ``North Pacific Subtropical Gyre`` other name for aloha station, we get 27 records for example one called ``HOT metagenomic time and depth series 2010-2011`` which has many HOT metagenomes. //TODO a crawling exercise to try and find all the publicly submitted HOT data in NCBI. //Alise has already done this. 
 
 # Nov.01
 
