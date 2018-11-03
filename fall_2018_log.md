@@ -571,3 +571,55 @@ Marine 1007
       Sediment 15
 
 ```
+
+### low res taxonomy
+
+Analyses with filters: pipeline_version:2.0, biome:Environmental/Aquatic/Marine, experiment_type:metagenomic
+
+```
+Aquatic
+   Marine 1007
+   Freshwater 34 Mot good!
+```
+Analyses with filters: pipeline_version:3.0, experiment_type:metagenomic
+
+```
+Environmental
+   Aquatic
+      Marine 1141
+      Freshwater 264
+
+   Terrestrial
+      Soil 210
+         soil [0-0m] (depth) 84 
+         soil [0-0.1m] (depth) 130
+         soil [0.1-5000m] (depth) 73
+         soil [1-100m] (depth) 50
+         Forest soil 0
+         Desert 0
+         Agricultural 0
+         Contaminated 0
+         Grasslands 0
+         Tropical rainforest 0
+
+Engineered
+   Wastewater 105
+   Food production 147
+   Bioreactor 25
+   Modeled 32
+   rest less
+
+Host-associated
+
+   Human
+      Digestive system 1883
+      Skin 0
+      Reproductive system 0
+      Respiratory system 0 
+      Circulatory system 1
+      milk 0 
+   Mammals
+      Digestive system 956
+```
+
+
