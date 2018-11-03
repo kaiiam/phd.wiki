@@ -559,18 +559,48 @@ I had tried version 2 of the pipeline as photic zone had the most, but trying ve
 Hence I think I will only take results from pipeline 2 as follows: 
 
 ```
-Marine 1007
-   Oceanic 630
-      Photic zone 344
+Marine 1007 -> marine biome
+   Oceanic 630 -> ocean biome 
+      Photic zone 344 -> oceanic pelagic zone biome
       Sediment 26
-   Coastal 7
    Intertidal zone 38
-      Coral reef 17
-      Estuary 16
-   Hydrothermal vents 61
+      Coral reef 17 -> marine coral reef biome
+      Estuary 16 -> estuarine biome
+   Hydrothermal vents 61 -> marine hydrothermal vent biome
       Sediment 15
 
 ```
+
+Alternative idea: 
+
+```
+marine biome -> Marine 1007 
+   ocean biome -> Oceanic 630 (general)
+   marine pelagic biome (no ref)
+      oceanic pelagic zone biome -> Photic zone 344 (general) 
+         oceanic sea surface microlayer biome (top 0.001m) -> Photic zone [0-1]m 85
+         oceanic sea surface biome (not in ENVO)           -> Photic zone [2-20]m 86
+         oceanic epipelagic zone biome surface-(200-250)m -> Oceanic [21-200]m 98
+         oceanic mesopelagic zone biome 200-1000m         -> Oceanic [201-1000]m 53
+         oceanic bathypelagic zone biome 1000-(2500or2700)m -> Oceanic [1001-2500]m 1
+         oceanic abyssopelagic zone biome (2500-2700)-6000m
+         oceanic hadal pelagic zone biome 6000m-10000m
+         oceanic benthopelagic zone biome 100m above the seafloor
+
+   marine benthic biome -> Sediment 26 (use Oceanic sediment as rep)  
+      marine hydrothermal vent biome -> Hydrothermal vents 61 (most are between 1500 and 1550m depth)
+
+      marine reef biome ((no reps)
+         marine coral reef biome -> Coral reef 17
+
+   estuarine biome  -> Estuary 16
+
+   marine littoral zone (not biome but would fit here) -> Intertidal zone 38
+
+
+```
+
+
 
 ### low res taxonomy
 
