@@ -36,6 +36,7 @@
 
 [Nov.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov01),
 [Nov.02](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov02),
+[Nov.07](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov07),
 
 # Aug.19
 
@@ -653,3 +654,8 @@ Host-associated
 ```
 
 
+# Nov.07
+
+Ideas from Matt Bonhoff: open science data framework to convert csv/json into marked up text for our db for the user data input system. 
+
+[grakn](https://grakn.ai/) A knowledge graph which we could potentially use to build our knowledge graph which does the unit inter-conversion/ NOX column imputing. 
