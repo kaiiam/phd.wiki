@@ -47,6 +47,11 @@ A salinity quality inhering in water by virtue of that water's amount of salt co
 ['turbidity'](no purl yet)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
+### concentration of bacteria in water
+This may refer to any microorganism not just bacteria perhaps just prokaryotes but maybe also small eukaryotes double check this. 
+['Bacteria'](http://purl.obolibrary.org/obo/NCBITaxon_2)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
 
 ## Automated term creation
 
@@ -62,9 +67,6 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-### concentration of bacteria in water
-['Bacteria'](http://purl.obolibrary.org/obo/NCBITaxon_2)
-['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
 ### concentration of chlorophyll a in water
 ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230)
