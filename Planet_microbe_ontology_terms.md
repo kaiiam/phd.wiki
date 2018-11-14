@@ -67,7 +67,6 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ['ammonium'](http://purl.obolibrary.org/obo/CHEBI_28938)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
-
 ### concentration of chlorophyll a in water
 ['chlorophyll a'](http://purl.obolibrary.org/obo/CHEBI_18230)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
@@ -175,6 +174,26 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ### concentration of synechococcus in water
 ['Synechococcus'](http://purl.obolibrary.org/obo/NCBITaxon_1129)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+**additional terms not in the original datasets but which may show up in oceanography/microbial ecology measurements: 
+
+### concentration of nitric oxide in water
+[nitric oxide](http://purl.obolibrary.org/obo/CHEBI_16480)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+### concentration of sulfate in water
+[sulfate](http://purl.obolibrary.org/obo/CHEBI_16189)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+### concentration of hydrogen sulfide in water
+[hydrogen sulfide](http://purl.obolibrary.org/obo/CHEBI_16136)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+### concentration of methane in water
+[methane](http://purl.obolibrary.org/obo/CHEBI_16183)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+**add iron and manganese next**
 
 **entity_attribute design pattern**
 
