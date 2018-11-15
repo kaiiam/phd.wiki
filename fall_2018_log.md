@@ -37,6 +37,7 @@
 [Nov.01](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov01),
 [Nov.02](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov02),
 [Nov.07](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov07),
+[Nov.14](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov14),
 
 # Aug.19
 
@@ -679,3 +680,12 @@ marine biome -> Marine 1007 (general)
    estuarine biome  -> Estuary 16
    marine littoral zone (not biome but would fit here if it were) -> Intertidal zone 38
 ```
+
+
+# Nov.14
+
+[Example scikit learn LDA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.LatentDirichletAllocation.html)[and](https://scikit-learn.org/stable/auto_examples/applications/plot_topics_extraction_with_nmf_lda.html#sphx-glr-auto-examples-applications-plot-topics-extraction-with-nmf-lda-py) played with theses
+
+From Clay it would be ok to manual select GO term features which would be biologically relevant equivalent of how human beings decided which words were "stop words" in NLP. 
+
+Try it 3 ways, 1) (semi)manually select subsets from GO, 2) trim the first 3 level of the GO hierarchy, 3) use a scikitlearn feature selection method based on correlating features. 
