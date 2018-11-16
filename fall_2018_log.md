@@ -38,6 +38,7 @@
 [Nov.02](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov02),
 [Nov.07](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov07),
 [Nov.14](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov14),
+[Nov.16](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov16),
 
 # Aug.19
 
@@ -689,3 +690,7 @@ marine biome -> Marine 1007 (general)
 From Clay it would be ok to manual select GO term features which would be biologically relevant equivalent of how human beings decided which words were "stop words" in NLP. 
 
 Try it 3 ways, 1) (semi)manually select subsets from GO, 2) trim the first 3 level of the GO hierarchy, 3) use a scikitlearn feature selection method based on correlating features. 
+
+# Nov.16
+
+[go.owl](http://viewvc.geneontology.org/viewvc/GO-SVN/ontology-releases/2018-11-08/go.owl)
