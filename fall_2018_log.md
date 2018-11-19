@@ -39,6 +39,7 @@
 [Nov.07](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov07),
 [Nov.14](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov14),
 [Nov.16](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov16),
+[Nov.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov19),
 
 # Aug.19
 
@@ -694,3 +695,7 @@ Try it 3 ways, 1) (semi)manually select subsets from GO, 2) trim the first 3 lev
 # Nov.16
 
 [go.owl](http://viewvc.geneontology.org/viewvc/GO-SVN/ontology-releases/2018-11-08/go.owl)
+
+# Nov.19
+
+From Matt B: [Towards a Definition of Knowledge Graphs](http://ceur-ws.org/Vol-1695/paper4.pdf)
