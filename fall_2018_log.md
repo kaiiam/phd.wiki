@@ -40,6 +40,7 @@
 [Nov.14](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov14),
 [Nov.16](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov16),
 [Nov.19](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov19),
+[Nov.20](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov20),
 
 # Aug.19
 
@@ -699,3 +700,12 @@ Try it 3 ways, 1) (semi)manually select subsets from GO, 2) trim the first 3 lev
 # Nov.19
 
 From Matt B: [Towards a Definition of Knowledge Graphs](http://ceur-ws.org/Vol-1695/paper4.pdf)
+
+# Nov.20
+
+[Great resource for R](https://genomicsclass.github.io/book/) including this page on [clustering_and_heatmaps](https://genomicsclass.github.io/book/pages/clustering_and_heatmaps.html)
+
+(another example R heatmap](https://bioramble.wordpress.com/tag/heatmap/)
+
+I can also check out [hierarchical-k-means-clustering](https://www.datanovia.com/en/lessons/hierarchical-k-means-clustering-optimize-clusters/)
+
