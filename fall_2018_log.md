@@ -705,7 +705,7 @@ From Matt B: [Towards a Definition of Knowledge Graphs](http://ceur-ws.org/Vol-1
 
 [Great resource for R](https://genomicsclass.github.io/book/) including this page on [clustering_and_heatmaps](https://genomicsclass.github.io/book/pages/clustering_and_heatmaps.html)
 
-(another example R heatmap](https://bioramble.wordpress.com/tag/heatmap/)
+[another example R heatmap](https://bioramble.wordpress.com/tag/heatmap/)
 
 I can also check out [hierarchical-k-means-clustering](https://www.datanovia.com/en/lessons/hierarchical-k-means-clustering-optimize-clusters/)
 
