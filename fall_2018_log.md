@@ -736,3 +736,15 @@ https://stats.stackexchange.com/questions/195456/how-to-select-a-clustering-meth
 from this [ETH posting about hclust](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html) we have the following: 
 
 > Two different algorithms are found in the literature for Ward clustering. The one used by option "ward.D" (equivalent to the only Ward option "ward" in R versions <= 3.0.3) does not implement Ward's (1963) clustering criterion, whereas option "ward.D2" implements that criterion (Murtagh and Legendre 2014). With the latter, the dissimilarities are squared before cluster updating. Note that agnes(*, method="ward") corresponds to hclust(*, "ward.D2"). 
+
+Link to [Murtagh and Legendre 2014](http://adn.biol.umontreal.ca/~numericalecology/Reprints/Murtagh_Legendre_J_Class_2014.pdf), the same Legendre who is the author of [Numerical Ecology with R](https://www.springer.com/us/book/9781441979766) aka the source. From the paper we have:
+
+> Looking closer at forms of the criterion in (1) and (2) in Section 4.1 –
+and contrasting these forms of the criterion with the input dissimilarities in
+Sections 4.2 (Ward1) and 4.3 (Ward2) leads us to the following observation.
+The Ward2 criterion values are “on a scale of distances” whereas the Ward1
+criterion values are “on a scale of distances squared”. Hence to make direct
+comparisons between the ultrametric distances read off a dendrogram, and
+compare them to the input distances, it is preferable to use the Ward2 form of
+the criterion. Thus, the use of cophenetic correlations can be more directly
+related to the dendrogram produced.
