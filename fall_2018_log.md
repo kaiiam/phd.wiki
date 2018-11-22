@@ -755,3 +755,14 @@ Hence I think I'll use ward.D2, as you need to have squared distances going into
 sions of the function and a warning will indicate that this method does
 not implement Ward’s clustering criterion.
 
+When I do the heatmap with the log_transformed data and cluster by the top 25 GO terms (by most Variance) the first little cluster of 3 terms together we have:
+
+```
+GO_0019281: L-methionine biosynthetic process from homoserine via O-succinyl-L-homoserine and cystathionine
+
+GO_0015655: alanine:sodium symporter activity
+
+GO_0032328: alanine transport
+```
+
+which biologically makes a lot of sense 2 alanine genes plus a closely related methionoine biosynthesis process. 
