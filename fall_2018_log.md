@@ -748,3 +748,10 @@ comparisons between the ultrametric distances read off a dendrogram, and
 compare them to the input distances, it is preferable to use the Ward2 form of
 the criterion. Thus, the use of cophenetic correlations can be more directly
 related to the dendrogram produced.
+
+Hence I think I'll use ward.D2, as you need to have squared distances going into ward1 which I'm not doing, and you can just put regular (non squared) distances into ward2. 
+
+> Ward1 will be kept for back compatibility with previous ver-
+sions of the function and a warning will indicate that this method does
+not implement Ward’s clustering criterion.
+
