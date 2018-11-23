@@ -840,7 +840,7 @@ Looking for more translation related classes from GO:
 
 [RNA binding](http://purl.obolibrary.org/obo/GO_0003723) or it's subclass [translation factor activity, RNA binding](http://purl.obolibrary.org/obo/GO_0008135) not a ton of subclasses but relevant. RNA binding has many other subclasses not all of which are directly involved in translation, however most appear to be. Examples of subclasses include mRNA binding, tRNA binding, rRNA binding each of which having more subclasses+ all relevant to translation. Would be good to add subclasses of [RNA binding](http://purl.obolibrary.org/obo/GO_0003723). There are 174 subclasses of [RNA binding](http://purl.obolibrary.org/obo/GO_0003723). It would make more sense to take only the subclasses for which I know there to be a direct relation to translation/transcription namely: [tRNA binding](http://purl.obolibrary.org/obo/GO_0000049), [mRNA binding](http://purl.obolibrary.org/obo/GO_0003729), [translation factor activity, RNA binding](http://purl.obolibrary.org/obo/GO_0008135), [rRNA binding](http://purl.obolibrary.org/obo/GO_0019843), for these I will include the top level term e.g. mRNA binding in among the list of subclasses. 
 
-[translational elongation](http://purl.obolibrary.org/obo/GO_0006414) not many subclasses skip. 
+[translational elongation](http://purl.obolibrary.org/obo/GO_0006414) not many subclasses, but just add to be comprehensive.  
 
 
 [regulation of translation](http://purl.obolibrary.org/obo/GO_0006417) many subclasses (maybe more eukaryotic specific but still worth trying)
