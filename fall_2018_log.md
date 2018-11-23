@@ -767,6 +767,47 @@ GO_0032328: alanine transport
 
 which biologically makes a lot of sense 2 alanine genes plus a closely related methionoine biosynthesis process. 
 
+can use the [ontobee query page](http://www.ontobee.org/sparql)
+
+with a query such as this to get the labels..
+
+```
+PREFIX obo-term: <http://purl.obolibrary.org/obo/>
+SELECT ?x ?label
+from <http://purl.obolibrary.org/obo/merged/GO>
+WHERE {
+
+?x rdfs:label ?label.
+
+values ?x {obo-term:GO_0046933
+obo-term:GO_0046961
+obo-term:GO_0006426
+obo-term:GO_0006432
+obo-term:GO_0006189
+obo-term:GO_0006537
+obo-term:GO_0009435
+obo-term:GO_0009089
+obo-term:GO_0006614
+obo-term:GO_0006419
+obo-term:GO_0006400
+obo-term:GO_0006526
+obo-term:GO_0006529
+obo-term:GO_0015986
+obo-term:GO_0042626
+obo-term:GO_0009086
+obo-term:GO_0006098
+obo-term:GO_0006546
+obo-term:GO_0008556
+obo-term:GO_0003918
+obo-term:GO_0006096
+obo-term:GO_0006418
+obo-term:GO_0032328
+obo-term:GO_0015655
+obo-term:GO_0019281
+           }
+}
+```
+
 Looking at the top 25 terms + their clusters for the log_norm and TF_norm data, I observe some similar patterns re-occuring, which we could drill down into as GO hierarchies by which to use in feature selection for differentiation/taxonomic clustering of ecosystems. Common themes:
 
 [alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607)
@@ -779,3 +820,4 @@ tRNA aminoacylation, tRNA processing for these do subclases of [tRNA metabolic p
 
 Doing Hclust on [alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607), [ATPase activity](http://purl.obolibrary.org/obo/GO_0016887), [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165), [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399) the graphs are remarkably similar in terms of how the overall clusters look and which biomes go where. Is there some real biological differentiator which seperates them all that way even for these different metabolic/biosynthesis GO hierarchies. 
 
+Doing the alpha-amino acid biosynthetic process as the heat map we have a really clear looking seperation in both the columns and rows the rows don't (at first pass seem to group by amino acid family) but the 3 row clusters look like their consistent with matching expression patterns in the GO term frequency (in the heat map). We'll see what this all means. Perhaps there are certain amino acid groups which really are produced much more than others and that this varies with biome types or we just don't detect them in soil as well which explains why top soil clusters together...
