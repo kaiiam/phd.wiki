@@ -43,6 +43,7 @@
 [Nov.20](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov20),
 [Nov.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov21),
 [Nov.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov22),
+[Nov.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov23),
 
 # Aug.19
 
@@ -821,3 +822,10 @@ tRNA aminoacylation, tRNA processing for these do subclases of [tRNA metabolic p
 Doing Hclust on [alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607), [ATPase activity](http://purl.obolibrary.org/obo/GO_0016887), [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165), [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399) the graphs are remarkably similar in terms of how the overall clusters look and which biomes go where. Is there some real biological differentiator which seperates them all that way even for these different metabolic/biosynthesis GO hierarchies. 
 
 Doing the alpha-amino acid biosynthetic process as the heat map we have a really clear looking seperation in both the columns and rows the rows don't (at first pass seem to group by amino acid family) but the 3 row clusters look like their consistent with matching expression patterns in the GO term frequency (in the heat map). We'll see what this all means. Perhaps there are certain amino acid groups which really are produced much more than others and that this varies with biome types or we just don't detect them in soil as well which explains why top soil clusters together...
+
+
+# Nov.23
+
+Think about the biological reasoning for the previous pass at the problem, which lead to the selection term for the GO hierarchies of [alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607), [ATPase activity](http://purl.obolibrary.org/obo/GO_0016887), [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165), [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399) , I realize all of these things are implicated in (biological) translation (production of proteins). Amino acids make up proteins hence cells making proteins need to make amino acids. Nucleotides are the key constituents of DNA and RNA, and hence are required for to make both, but it would be interesting to check if its about the biosynthesis of RNA specific nucleotides to check if it's specifically about transcription/translation. Biological processes which for prokaryotes occur almost simultaneously. RNA is unstable and quickly broken down hence as soon as it's being transcribed (produced) within a cell ribosomes attach to it and start to translate the messenger RNA (mRNA) into proteins. I'm pretty sure that in prokaryotes this happens as the as the mRNA is being transcribed. Additionally, tRNA metabolic process make sense in the context of translation as tRNA molecules are what help to bring amino acid molecules to the ribosome/mRNA complex to complete translation into proteins. Finally ATPase activity makes sense, as ATPase (adenosine triphosphatase) are a class of enzymes that catalyze the decomposition of ATP into ADP which helps liberate energy which is used to drive other chemical reactions. Many cellular processes including translation (and the liteney of it's sub processes) require ATP, though it is not specific to just translation.
+
+I see subclasses of Aminoacyl tRNA synthetases, which are enzymes that catalyze the bonding between specific tRNAs and the amino acids during translation. The story emerges!
