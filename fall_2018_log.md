@@ -766,3 +766,13 @@ GO_0032328: alanine transport
 ```
 
 which biologically makes a lot of sense 2 alanine genes plus a closely related methionoine biosynthesis process. 
+
+Looking at the top 25 terms + their clusters for the log_norm and TF_norm data, I observe some similar patterns re-occuring, which we could drill down into as GO hierarchies by which to use in feature selection for differentiation/taxonomic clustering of ecosystems. Common themes:
+
+[alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607)
+
+[ATPase activity](http://purl.obolibrary.org/obo/GO_0016887), could also try [ATP biosynthetic process](http://purl.obolibrary.org/obo/GO_0006754) (for whatever reason the purl for its major subclass glycolytic process isn't resolving. But it would make sense to cluster ecosystems based in ATP biosynthesis.
+
+nucleotide metabolic process, nicotinamide nucleotide biosynthetic process, nucleoside phosphate metabolic process, nicotinamide nucleotide metabolic process for this group go with subclasses of [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165)
+
+tRNA aminoacylation, tRNA processing for these do subclases of [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399)
