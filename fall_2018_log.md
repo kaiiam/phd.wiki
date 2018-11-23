@@ -776,3 +776,6 @@ Looking at the top 25 terms + their clusters for the log_norm and TF_norm data, 
 nucleotide metabolic process, nicotinamide nucleotide biosynthetic process, nucleoside phosphate metabolic process, nicotinamide nucleotide metabolic process for this group go with subclasses of [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165)
 
 tRNA aminoacylation, tRNA processing for these do subclases of [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399)
+
+Doing Hclust on [alpha-amino acid biosynthetic process](http://purl.obolibrary.org/obo/GO_1901607), [ATPase activity](http://purl.obolibrary.org/obo/GO_0016887), [nucleotide biosynthetic process](http://purl.obolibrary.org/obo/GO_0009165), [tRNA metabolic process](http://purl.obolibrary.org/obo/GO_0006399) the graphs are remarkably similar in terms of how the overall clusters look and which biomes go where. Is there some real biological differentiator which seperates them all that way even for these different metabolic/biosynthesis GO hierarchies. 
+
