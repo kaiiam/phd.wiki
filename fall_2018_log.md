@@ -864,3 +864,21 @@ for i in *.pdf; do sips -s format jpeg -s formatOptions 100 "${i}" --out "${i%pd
 # Nov.29
 
 the purl http://purl.obolibrary.org/obo/GO_0006096 glycolytic process doesn't resolve on the ontobee server
+
+
+```
+marine biome  
+   ocean biome
+   marine pelagic biome 
+      oceanic pelagic zone biome  
+         oceanic sea surface microlayer biome
+         oceanic sea surface biome
+         oceanic epipelagic zone biome 
+         oceanic mesopelagic zone biome
+   marine benthic biome 
+      marine hydrothermal vent biome
+      marine reef biome 
+         marine coral reef biome 
+   marine littoral zone
+```
+
