@@ -860,3 +860,7 @@ All told for these translation associated classes dataset called translation_ass
 ```
 for i in *.pdf; do sips -s format jpeg -s formatOptions 100 "${i}" --out "${i%pdf}jpg"; done
 ```
+
+# Nov.29
+
+the purl http://purl.obolibrary.org/obo/GO_0006096 glycolytic process doesn't resolve on the ontobee server
