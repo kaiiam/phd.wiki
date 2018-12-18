@@ -903,7 +903,7 @@ SRR2182543| 2| food production|3600000 |2000000| 150| 1000000| still uneven GO d
 ERR525820 | 2| human_digestive| 41000000|2000000|100 | 7300000| still uneven GO dist better than group 1 though|
 ERR1662271 | 2| marine        | 4000000| 2000000| 137|1800000| more even MF BP but still uneven|
 ERR1726991| 2| freshwater     |10500000| 2000000| 150| 3700000|more even MF BP but still uneven|
-ERR1612256| 2 soil            |70700000| 2000000| 100| 13600000|more even MF BP but still uneven|
+ERR1612256| 2 |soil            |70700000| 2000000| 100| 13600000|more even MF BP but still uneven|
 
 
 
