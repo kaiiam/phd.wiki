@@ -894,16 +894,16 @@ Doing a post-mortem on the Tax-E round 1 project.
 
 From my Translation_associated dataset 1 hclust/heatmap analysis, where the biome clusters essentially broke down by how sparse the overall genomes were, or into large clusters each with varying degrees of completeness. instead of differences throughout the analysis we had a gradient of complete to incomplete. Hence I'll collect some stats to try and better understand what was happening, I mostly suspect it's genomes size smaller and larger which made the two overall clusters.  
 
-EBI ERR # | cluster | biome | reads sub for QC | median read length | # Interpro terms | notes |
----|---|---|---|---|---|---|
-ERR1527906|1| soil_0m| 308432 | 290000| 255 | very bad GO term annotations only top levels |
+EBI ERR # | cluster | biome | initial reads| reads sub for QC | median read length | # Interpro terms | notes |
+---|---|---|---|---|---|---|---|
+ERR1527906|1 | soil_0m       |374000 | 290000| 255 | 308432 | very bad GO term annotations only top levels |
+ERR1854464|1| food_production| 26000000 | 2000000| 150 |617000 | not super well distributed GO terms freqs |
+ERR209517 |1| human_digestive|65500000 | 0  | 115| 3620 | barely any interpro or terms nor any reads passing qc? looks like it's because all the reads were dropped in the length filtering step. hence the low numbers of terms.| 
+SRR2182543| 2| food production|3600000 |2000000| 150| 1000000| still uneven GO dist better than group 1 though |
+ERR525820 | 2| human_digestive| 41000000|2000000|100 | 7300000| still uneven GO dist better than group 1 though|
+ERR1662271 | 2| marine        | 4000000| 2000000| 137|1800000| more even MF BP but still uneven|
+ERR1726991| 2| freshwater     |10500000| 2000000| 150| 3700000|more even MF BP but still uneven|
+ERR1612256| 2 soil            |70700000| 2000000| 100| 13600000|more even MF BP but still uneven|
 
 
-
-
-
-
-header | EBI ERR # |
----|---|
-large cluster | 
 
