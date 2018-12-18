@@ -894,9 +894,12 @@ Doing a post-mortem on the Tax-E round 1 project.
 
 From my Translation_associated dataset 1 hclust/heatmap analysis, where the biome clusters essentially broke down by how sparse the overall genomes were, or into large clusters each with varying degrees of completeness. instead of differences throughout the analysis we had a gradient of complete to incomplete. Hence I'll collect some stats to try and better understand what was happening, I mostly suspect it's genomes size smaller and larger which made the two overall clusters.  
 
-EBI ERR # | large cluster | biome | genome size | # Interpro terms | 
----|---|---|---|---|
-ERR1527906|1| soil_0m|
+EBI ERR # | cluster | biome | reads sub for QC | median read length | # Interpro terms | notes |
+---|---|---|---|---|---|---|
+ERR1527906|1| soil_0m| |308432 | 290000| 255 | very bad GO term annotations only top levels
+
+
+
 
 
 
