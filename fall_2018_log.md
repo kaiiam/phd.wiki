@@ -44,6 +44,12 @@
 [Nov.21](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov21),
 [Nov.22](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov22),
 [Nov.23](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov23),
+[Nov.26](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov26),
+[Nov.29](https://github.com/kaiiam/phd/wiki/fall_2018_log#nov29),
+
+**December 2018**
+
+[Dec.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#dec18),
 
 # Aug.19
 
@@ -881,4 +887,6 @@ marine biome
          marine coral reef biome 
    marine littoral zone
 ```
+
+# Dec.18
 
