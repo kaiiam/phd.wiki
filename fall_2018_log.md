@@ -905,5 +905,5 @@ ERR1662271 | 2| marine        | 4000000| 2000000| 137|1800000| more even MF BP b
 ERR1726991| 2| freshwater     |10500000| 2000000| 150| 3700000|more even MF BP but still uneven|
 ERR1612256| 2 |soil            |70700000| 2000000| 100| 13600000|more even MF BP but still uneven|
 
-
+Take homes from this table, number of inital reads isn't exactly correlated with low/high cluster but there's clearly a difference in interpro terms which were annotated, cluster 1 are under a million typically, whereas cluster 2 are > 1 million. I'm wondering if ERR209517, (cluster 1 human digestive system) having barely any interpro terms is due to human contamination? I imported the forward reads into cyverse and ran centrifuge on it, as that would tell me if the kmers belong to human (there's probably a better way to do it but it's what I can think of maybe the DeconSeq tool would be better). 
 
