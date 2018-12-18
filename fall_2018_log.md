@@ -896,7 +896,7 @@ From my Translation_associated dataset 1 hclust/heatmap analysis, where the biom
 
 EBI ERR # | cluster | biome | reads sub for QC | median read length | # Interpro terms | notes |
 ---|---|---|---|---|---|---|
-ERR1527906|1| soil_0m| |308432 | 290000| 255 | very bad GO term annotations only top levels
+ERR1527906|1| soil_0m| 308432 | 290000| 255 | very bad GO term annotations only top levels |
 
 
 
