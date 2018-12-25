@@ -936,7 +936,17 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071161?version=3.0#functional 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071082?version=3.0#functional Soil > Contaminated, oil contaminated military base Hungary
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083523?version=3.0#functional Soil Russia
 
+Freshwater:
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00087112?version=3.0#functional Freshwater > Lake Effects of organic matter manipulation on bacterial community diversity and function Sudbury lake mesocosms
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00069093?version=3.0#functional Freshwater > Groundwater > Contaminated 
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112305?version=3.0#functional Freshwater > Lentic By taking three metagenomic approaches to reveal the microplankton communities from composition to functional properties in this study.
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00069086?version=3.0#functional Freshwater > Groundwater > Contaminated  Study of the changes in the metagenome of the groundwater community at
 
 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00089085?version=3.0#functional
 
 ```
