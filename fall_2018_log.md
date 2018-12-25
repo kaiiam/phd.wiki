@@ -917,16 +917,19 @@ Tax-E: mini version hand select take 10 metagenomes of >1,000,000 interpro terms
 ```
 Marine:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional Marine > Hydrothermal vents Mid-Cayman Rise 
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085838?version=3.0#functional Marine > Coastal artificial minimal coastal microbial mats at dilution 3, replicate 3
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085839?version=3.0#functional Marine > Coastal  artificial minimal coastal microbial mats at dilution 0, replicate 3
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional Hydrothermal vents > Diffuse flow Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2013
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional Marine > Coastal Oyster and water samples from Texas bays.
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional Marine > Coastal    Oyster and water samples from Texas bays.
+
+Marine Sediment:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00100646?version=3.0#functional Marine > Sediment Postglacial viability and colonization in North America's ice-free corridor
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096438?version=3.0#functional Marine > Coastal > Sediment Metagenomic investigation of the coastal region of south Gujarat using soil sample - Nargol, Umargam and Dandi
 
 Marine viruses:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional Marine Sample TARA virus Arabian sea
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional Environmental > Aquatic > Marine Marine water Metagenome	Examine viral communities in ballast and harbor waters
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional Marine Sample TARA virus south pacific
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional Marine Sample TARA virus pacific near mexico
-
 
 Soil:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084040?version=3.0#functional Soil > Oil-contaminated 
@@ -935,6 +938,8 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097639?version=3.0#functional 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071161?version=3.0#functional Soil Metagenomic samples from soil saudi arabia
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071082?version=3.0#functional Soil > Contaminated, oil contaminated military base Hungary
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083523?version=3.0#functional Soil Russia
+
+Aquatic:
 
 Freshwater:
 
@@ -947,4 +952,39 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085383?version=3.0#functional 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00123081?version=3.0#functional Freshwater > Groundwater > Contaminated   River Sediment metagenomes of textile dye degrading communities collected from Ankleshwar, India
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112307?version=3.0#functional Freshwater > Lentic By taking three metagenomic approaches to reveal the microplankton communities from composition to functional properties in this study.
 
+Hot Spring:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00095527?version=3.0#functional Aquatic > Thermal springs > Hot (42-90C) Hot spring microbial communities from Beowulf Spring, Yellowstone National Park, USA - T=65-68 metagenome
+
+Non-marine Saline and Alkaline:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00115219?version=3.0#functional Aquatic > Non-marine Saline and Alkaline > Saline > Microbial mats    Microbialite and microbial mats systems in lagoons, salt flats and Volcanoes of Andean South America Altiplane Argentina 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112226?version=3.0#functional Aquatic > Non-marine Saline and Alkaline > Saline > Microbial mats    Microbialite and microbial mats systems in lagoons, salt flats and Volcanoes of Andean South America Altiplane Chile
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00087076?version=3.0#functional Aquatic > Non-marine Saline and Alkaline > Hypersaline    Metagenomic analysis of an Iranian Hypersaline Lake microbial ecosystem
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00094695?version=3.0#functional Aquatic > Non-marine Saline and Alkaline > Alkaline  Molecular study on haloarchaea Egypt
+
+Air:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112459?version=3.0#functional Air > Outdoor Air Metagenomic analysis of the atmospheric microbial composition over Cyprus.
+
+
+Wastewater:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00082010?version=3.0#functional Wastewater > Activated Sludge         Shotgun sequencing on multiple activated sludge samples
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097786?version=3.0#functional Wastewater > Nutrient removal > Dissolved organics (anaerobic)     Metagenomic analysis of anaerobic reactors for wastewater treatment
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00095145?version=3.0#functional Wastewater > Industrial wastewater > Petrochemical      Retrieval of Commamox genomes using metagenomics
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00095121?version=3.0#functional Wastewater > Activated Sludge    EMG produced TPA metagenomics assembly of the Genomic and in situ investigations of the novel uncultured Chloroflexi associated with 0092 morphotype filamentous bulking in activated sludge (Genome sequence for Ca. "Promineofilum breve" Cfx-K) data set
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00131888?version=3.0#functional Wastewater > Nutrient removal > Dissolved organics (anaerobic)   Heterotrophic methanogens dominate in anaerobic digesters
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102737?version=3.0#functional  Wastewater > Nutrient removal > Biological phosphorus removal > Activated sludge  Metagenomes of Danish EBPR WWTPs
+
+
+Food Production:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00105558?version=3.0#functional  Engineered > Food production > Dairy products    Thermus thermophilus is responsible for the pink discolouration defect in cheese
+
+
+Human Digestive:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128713?version=3.0#functional Human > Digestive system > Large intestine > Fecal   EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set & Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102907?version=3.0#functional Human > Digestive system > Large intestine > Fecal   Dysbiosis of gut microbiota contributes to the pathogenesis of hypertension
+
+
+
 ```
+
+
