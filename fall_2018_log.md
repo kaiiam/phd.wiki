@@ -908,3 +908,23 @@ ERR1612256| 2 |soil            |70700000| 2000000| 100| 13600000|more even MF BP
 Take homes from this table, number of inital reads isn't exactly correlated with low/high cluster but there's clearly a difference in interpro terms which were annotated, cluster 1 are under a million typically, whereas cluster 2 are > 1 million. I'm wondering if ERR209517, (cluster 1 human digestive system) having barely any interpro terms is due to human contamination? I imported the forward reads into cyverse and ran centrifuge on it, as that would tell me if the kmers belong to human (there's probably a better way to do it but it's what I can think of maybe the DeconSeq tool would be better). 
 
 Perhaps the human decontamination step would be a good idea, however, I'm thinking that a size cutoff may not actually help, but instead we'd want an intepro terms cutoff value such as 1 million. To get there however, we may have to run the relevant parts of the EBI pipeline ourselves, so that it's the same version, then only analyze genomes with >= 1 million interpro matches. 
+
+
+# Dec.25
+
+Tax-E: mini version hand select take 10 metagenomes of >1,000,000 interpro terms run using EBI-metagenomes pipeline version 3.0.
+
+```
+Marine:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104082?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102593?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085838?version=3.0#functional 
+
+```
