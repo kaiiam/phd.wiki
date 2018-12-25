@@ -916,15 +916,27 @@ Tax-E: mini version hand select take 10 metagenomes of >1,000,000 interpro terms
 
 ```
 Marine:
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104082?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102593?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085838?version=3.0#functional 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional Marine > Hydrothermal vents Mid-Cayman Rise 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085838?version=3.0#functional Marine > Coastal artificial minimal coastal microbial mats at dilution 3, replicate 3
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional Hydrothermal vents > Diffuse flow Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2013
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional Marine > Coastal Oyster and water samples from Texas bays.
+
+Marine viruses:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional Marine Sample TARA virus Arabian sea
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional Environmental > Aquatic > Marine Marine water Metagenome	Examine viral communities in ballast and harbor waters
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional Marine Sample TARA virus south pacific
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional Marine Sample TARA virus pacific near mexico
+
+
+Soil:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084040?version=3.0#functional Soil > Oil-contaminated 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097651?version=3.0#functional Soil Realigned salt marsh, Fingringhoe Range, Winter
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097639?version=3.0#functional Soil Natural salt marsh, Mersea Island, Summer
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071161?version=3.0#functional Soil Metagenomic samples from soil saudi arabia
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071082?version=3.0#functional Soil > Contaminated, oil contaminated military base Hungary
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083523?version=3.0#functional Soil Russia
+
+
+
 
 ```
