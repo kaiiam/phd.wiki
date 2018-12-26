@@ -979,9 +979,18 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00105558?version=3.0#functional 
 
 
 Human Digestive:
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128713?version=3.0#functional Human > Digestive system > Large intestine > Fecal   EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set & Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life
+
+Fecal:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128713?version=3.0#functional Human > Digestive system > Large intestine > Fecal   EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set & Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life   ... human feces from Denmark
 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102907?version=3.0#functional Human > Digestive system > Large intestine > Fecal   Dysbiosis of gut microbiota contributes to the pathogenesis of hypertension
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128794?version=3.0#functional Human > Digestive system > Large intestine > Fecal       EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set  &  Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life ......... Stool sample from spanish baby looks like
+
+
+Oral: ?maybe take
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084472?version=3.0#functional  Human > Digestive system > Oral A plaque on both your houses. Exploring the history of urbanisation and infectious diseases through the study of archaeological dental tartar .... old teeth take????
+
 
 
 
