@@ -916,20 +916,27 @@ Tax-E: mini version hand select take 10 metagenomes of >1,000,000 interpro terms
 
 ```
 Marine:
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional Marine > Hydrothermal vents Mid-Cayman Rise 
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085839?version=3.0#functional Marine > Coastal  artificial minimal coastal microbial mats at dilution 0, replicate 3
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional Hydrothermal vents > Diffuse flow Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2013
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional Marine > Hydrothermal vents     Mid-Cayman Rise      Subseafloor microbes at Mid-Cayman Rise
+
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085839?version=3.0#functional Marine > Coastal    artificial minimal coastal microbial mats at dilution 0, replicate 3
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional Hydrothermal vents > Diffuse flow Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2013  east pacific
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00134047#functional Marine > Hydrothermal vents > Diffuse flow    Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2015  west pacific
+
+
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional Marine > Coastal    Oyster and water samples from Texas bays.
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085820#functional   Marine    A metagenomics study of two north sea communities.
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096449#functional  Marine     Metagenomic, Metatranscriptomic and Metviriomic analysis of samples collected at four time points during a single day at the Gulf of Aqaba in the Red Sea.     Sample Red Sea Diel 
+
 
 Marine Sediment:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00100646?version=3.0#functional Marine > Sediment Postglacial viability and colonization in North America's ice-free corridor
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096438?version=3.0#functional Marine > Coastal > Sediment Metagenomic investigation of the coastal region of south Gujarat using soil sample - Nargol, Umargam and Dandi
 
-Marine viruses:
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional Marine Sample TARA virus Arabian sea
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional Environmental > Aquatic > Marine Marine water Metagenome	Examine viral communities in ballast and harbor waters
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional Marine Sample TARA virus south pacific
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional Marine Sample TARA virus pacific near mexico
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00098222#functional Marine > Intertidal zone > Sediment   Shotgun metagenomic study of sedimentary ancient DNA (sedaDNA), from four strata of sediment core taken from an Bouldner Cliff, a submarine archaeological site in the Solent. Dates of
 
 Soil:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084040?version=3.0#functional Soil > Oil-contaminated 
@@ -987,12 +994,52 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102907?version=3.0#functional 
 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128794?version=3.0#functional Human > Digestive system > Large intestine > Fecal       EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set  &  Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life ......... Stool sample from spanish baby looks like
 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102508?version=3.0#functional     Human > Digestive system > Large intestine > Fecal      Analysis of stool samples from sickle cell disease patients and healthy controls   Stool sample from human subject - Healthy     Washington DC
 
-Oral: ?maybe take
+
+Oral: saliva 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067596?version=3.0#functional  Human > Digestive system > Oral > Saliva       Oral microbiome samples from the Philippines        EMG produced TPA metagenomics assembly of the Oral microbiome samples from the Philippines (Phillipines oral microbiome) data set.
+
+Oral: 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067599?version=3.0#functional   Human > Digestive system > Oral   EMG produced TPA metagenomics assembly of the Oral Microbiome (human oral metagenome) data set.   & Oral Microbiome	  China       
+
+Oral: animal BM
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00103104#functional  Mammals > Digestive system > Oral cavity > Buccal mucosa    Metagenomic analysis of gut microbiota in sows and piglets (EBI)   Sample gut metagenome from Weaned Piglet 7 
+
+Animal Digestive:
+
+Fecal:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00094735?version=3.0#functional   Mammals > Digestive system > Fecal       Intergenerational transfer of antibiotic-perturbed microbiota enhances colitis in susceptible mice       Sample Control Wild-type pup      ... mouse poop 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00122972?version=3.0#functional     Mammals > Digestive system > Fecal    Uganda_DrugResistance2016       Surveillance for prevalence of drug resistance bacteria in Ugandan animal agriculture       .... not sure which animal's poop
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128533#functional    Mammals > Digestive system > Large intestine > Fecal     A longitudinal study of the feline faecal microbiome identifies changes into early adulthood irrespective of sexual development      Feline faecal sample   ... cat poop
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00076569#functional  Mammals > Digestive system > Large intestine > Fecal    The Effect of High Oxalate Exposure on the Gut Microbiota of Neotoma albigula       White-throated woodrat  feces  Sample Maximum oxalate Neotoma albigula 
+
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00074240#functional   Mammals > Digestive system > Large intestine > Fecal       The Pig's other genome: a reference gene catalogue of the gut microbiome   ... pig poop  Binary mixed pig china
+
+
+
+```
+
+
+
+
+
+
+
+
+```
+Other Don't use:
+
+Oral:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084472?version=3.0#functional  Human > Digestive system > Oral A plaque on both your houses. Exploring the history of urbanisation and infectious diseases through the study of archaeological dental tartar .... old teeth take????
 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067596?version=3.0#functional Human > Digestive system > Oral > Saliva       Oral microbiome samples from the Philippines        EMG produced TPA metagenomics assembly of the Oral microbiome samples from the Philippines (Phillipines oral microbiome) data set.
 
-
+Marine viruses:
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133855?version=3.0#functional Marine Sample TARA virus Arabian sea
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102577?version=3.0#functional Environmental > Aquatic > Marine Marine water Metagenome	Examine viral communities in ballast and harbor waters
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133906?version=3.0#functional Marine Sample TARA virus south pacific
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional Marine Sample TARA virus pacific near mexico
 
 ```
 
