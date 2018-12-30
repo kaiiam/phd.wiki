@@ -1009,13 +1009,6 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102738#functional Engineered >
 
 ```
 
-
-
-
-
-
-
-
 ```
 Other Don't use:
 
@@ -1032,4 +1025,10 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional 
 
 ```
 
+
+# Dec.30
+
+For Tax-E version 2 modify merge_go.py to take the downloaded lists of the functional interpro terms. Store them like in the tax-E folder structure: ``~/Desktop/software/tax-e/data/go/d1_subsample/``
+
+For now manually download everything on the list putting it into folders with names like 'marine', 'marine_sediment' ...
 
