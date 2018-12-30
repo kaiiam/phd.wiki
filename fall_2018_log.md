@@ -917,20 +917,12 @@ Tax-E: mini version hand select take 10 metagenomes of >1,000,000 interpro terms
 ```
 Marine:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083249?version=3.0#functional Marine > Hydrothermal vents     Mid-Cayman Rise      Subseafloor microbes at Mid-Cayman Rise
-
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085839?version=3.0#functional Marine > Coastal    artificial minimal coastal microbial mats at dilution 0, replicate 3
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00104213?version=3.0#functional Hydrothermal vents > Diffuse flow Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2013  east pacific
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00134047#functional Marine > Hydrothermal vents > Diffuse flow    Metagenomes and metatranscriptomes from the diffuse hydrothermal vents of Axial Seamount from 2015  west pacific
-
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084050?version=3.0#functional Marine > Coastal    Oyster and water samples from Texas bays.
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00085820#functional   Marine    A metagenomics study of two north sea communities.
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096449#functional  Marine     Metagenomic, Metatranscriptomic and Metviriomic analysis of samples collected at four time points during a single day at the Gulf of Aqaba in the Red Sea.     Sample Red Sea Diel 
-
 
 Marine Sediment:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00100646?version=3.0#functional Marine > Sediment Postglacial viability and colonization in North America's ice-free corridor
@@ -953,7 +945,6 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067564#functional  Soil   Labi
 Aquatic:
 
 Freshwater:
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00087112?version=3.0#functional Freshwater > Lake Effects of organic matter manipulation on bacterial community diversity and function Sudbury lake mesocosms
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00069093?version=3.0#functional Freshwater > Groundwater > Contaminated  Sample Little Forest Legacy Site 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112305?version=3.0#functional Freshwater > Lentic By taking three metagenomic approaches to reveal the microplankton communities from composition to functional properties in this study.
@@ -975,7 +966,6 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00094695?version=3.0#functional 
 Air:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00112459?version=3.0#functional Air > Outdoor Air Metagenomic analysis of the atmospheric microbial composition over Cyprus.
 
-
 Wastewater:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00082010?version=3.0#functional Wastewater > Activated Sludge         Shotgun sequencing on multiple activated sludge samples
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097786?version=3.0#functional Wastewater > Nutrient removal > Dissolved organics (anaerobic)     Metagenomic analysis of anaerobic reactors for wastewater treatment
@@ -984,22 +974,20 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00095121?version=3.0#functional 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00131888?version=3.0#functional Wastewater > Nutrient removal > Dissolved organics (anaerobic)   Heterotrophic methanogens dominate in anaerobic digesters
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102737?version=3.0#functional  Wastewater > Nutrient removal > Biological phosphorus removal > Activated sludge  Metagenomes of Danish EBPR WWTPs
 
-
 Food Production:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00105558?version=3.0#functional  Engineered > Food production > Dairy products    Thermus thermophilus is responsible for the pink discolouration defect in cheese
-
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00127067#functional  Engineered > Food production    Dietary supplements Metagenome   Sample Product J 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00131717#functional  Engineered > Food production   We describe here the metagenomics-derived viral sequences found in beef, pork, chicken purchased from supermarkets in San Francisco    maybe viral but it may also just be the metagenome of the meat itself
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00131825#functional  Engineered > Food production   food contamination metagenome Metagenome   EC1705-spinach    fresh bagged spinach spiked with STEC
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00129028#functional  Engineered > Food production > Fermented beverages   Metagenomic analysis of ivorian sweet wort (tchapalo processing)   Metagenomic analysis sweet wort
 
 Human Digestive:
 
 Fecal:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128713?version=3.0#functional Human > Digestive system > Large intestine > Fecal   EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set & Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life   ... human feces from Denmark
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102907?version=3.0#functional Human > Digestive system > Large intestine > Fecal   Dysbiosis of gut microbiota contributes to the pathogenesis of hypertension
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128794?version=3.0#functional Human > Digestive system > Large intestine > Fecal       EMG produced TPA metagenomics assembly of the Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life (InfantGut) data set  &  Dynamics and Stabilization of the Human Gut Microbiome during the First Year of Life ......... Stool sample from spanish baby looks like
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102508?version=3.0#functional     Human > Digestive system > Large intestine > Fecal      Analysis of stool samples from sickle cell disease patients and healthy controls   Stool sample from human subject - Healthy     Washington DC
-
 
 Oral: saliva 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067596?version=3.0#functional  Human > Digestive system > Oral > Saliva       Oral microbiome samples from the Philippines        EMG produced TPA metagenomics assembly of the Oral microbiome samples from the Philippines (Phillipines oral microbiome) data set.
@@ -1017,10 +1005,8 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00094735?version=3.0#functional 
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00122972?version=3.0#functional     Mammals > Digestive system > Fecal    Uganda_DrugResistance2016       Surveillance for prevalence of drug resistance bacteria in Ugandan animal agriculture       .... not sure which animal's poop
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00128533#functional    Mammals > Digestive system > Large intestine > Fecal     A longitudinal study of the feline faecal microbiome identifies changes into early adulthood irrespective of sexual development      Feline faecal sample   ... cat poop
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00076569#functional  Mammals > Digestive system > Large intestine > Fecal    The Effect of High Oxalate Exposure on the Gut Microbiota of Neotoma albigula       White-throated woodrat  feces  Sample Maximum oxalate Neotoma albigula 
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00074240#functional   Mammals > Digestive system > Large intestine > Fecal       The Pig's other genome: a reference gene catalogue of the gut microbiome   ... pig poop  Binary mixed pig china
-
-
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00102738#functional Engineered > Food production   Microbes present in feed to Atlantic salmon Feed for Atlantic salmon farming   SHOULD ACTUALLY BE under salmon feces 
 
 ```
 
