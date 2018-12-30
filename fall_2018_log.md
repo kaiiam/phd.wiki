@@ -927,7 +927,6 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096449#functional  Marine     
 Marine Sediment:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00100646?version=3.0#functional Marine > Sediment Postglacial viability and colonization in North America's ice-free corridor
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00096438?version=3.0#functional Marine > Coastal > Sediment Metagenomic investigation of the coastal region of south Gujarat using soil sample - Nargol, Umargam and Dandi
-
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00098222#functional Marine > Intertidal zone > Sediment   Shotgun metagenomic study of sedimentary ancient DNA (sedaDNA), from four strata of sediment core taken from an Bouldner Cliff, a submarine archaeological site in the Solent. Dates of
 
 Soil:
