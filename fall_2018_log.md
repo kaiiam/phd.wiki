@@ -940,11 +940,15 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00098222#functional Marine > Int
 
 Soil:
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084040?version=3.0#functional Soil > Oil-contaminated 
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097651?version=3.0#functional Soil Realigned salt marsh, Fingringhoe Range, Winter
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097639?version=3.0#functional Soil Natural salt marsh, Mersea Island, Summer
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071161?version=3.0#functional Soil Metagenomic samples from soil saudi arabia
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097651?version=3.0#functional Soil Realigned salt marsh, Fingringhoe Range, Winter   Samples from salt marshes in the south of England
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00097639?version=3.0#functional Soil Natural salt marsh, Mersea Island, Summer       Samples from salt marshes in the south of England
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071161?version=3.0#functional Soil Metagenomic samples from soil saudi arabia  Metagenomic samples from soil
 https://www.ebi.ac.uk/metagenomics/analyses/MGYA00071082?version=3.0#functional Soil > Contaminated, oil contaminated military base Hungary
-https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083523?version=3.0#functional Soil Russia
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00083523?version=3.0#functional Soil Russia  Soil samples collected for whole-genome shotgun sequencing.   Sample 1129-1-6 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00076567#functional Soil Sample kernen 1130 Soil samples collected for whole-genome shotgun sequencing.
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00126471#functional   Soil > Permafrost  NGEE Arctic Microbial Communities of Polygonal Grounds       Arctic tundra
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00084040#functional Soil > Oil-contaminated   Metagenome from enrichment culture    olive oil contaminated enrichment culture (not a real ecosystem?) 
+https://www.ebi.ac.uk/metagenomics/analyses/MGYA00067564#functional  Soil   Labirinto_Cave_Metagenomes  400 m sediment   Functional and taxonomic profiling of microbial communities in caves of the Algarve, Southern Portugal.
 
 Aquatic:
 
