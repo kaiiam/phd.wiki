@@ -1042,3 +1042,7 @@ for example:
 M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Pfam	PF02925	Bacteriophage scaffolding protein D	1	70	1.1E-45	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
 M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Gene3D	G3DSA:1.10.1850.10		1	70	9.6E-46	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
 ```
+
+In which we see that for same read for the same region 1-70 both Pfam and Gene3D predict this same interpro hit IPR004196. Hence if we just summed the total number of interpro hits we'd double count this annotation. Hence if/when we were to parse the final interpro results (after re-running the analysis using the same EBI pipeline version on a bunch of genomes, we'd have to parse each results tsv file and eliminate double counting. For example if the read is the same and the start-stop coors overlap then only count it once. I'm guessing that doing this would reduce the number of Interpro results down by ~1/4 (rough estimate based on looking at repeats in some data). 
+
+I still think that I could use the 1 million cutoff to select reads, I could do this programmatically from all run Interpro results from all EBI pipeline versions. Then I could write a script to parse them all and provide a resulting number of interpro results, From which we could see how many of which biomes we have etc and select a cutoff of interpro terms and or which biomes to analyse for a "real" experiment. 
