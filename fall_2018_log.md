@@ -1032,3 +1032,13 @@ For Tax-E version 2 modify merge_go.py to take the downloaded lists of the funct
 
 For now manually download everything on the list putting it into folders with names like 'marine', 'marine_sediment' ...
 
+# Jan.07
+
+Tax_E examining the interpro results I noticed there is a lot of "double counting" of genes. 
+
+for example:
+
+```
+M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Pfam	PF02925	Bacteriophage scaffolding protein D	1	70	1.1E-45	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
+M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Gene3D	G3DSA:1.10.1850.10		1	70	9.6E-46	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
+```
