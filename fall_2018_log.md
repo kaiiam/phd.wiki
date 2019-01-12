@@ -50,6 +50,8 @@
 **December 2018**
 
 [Dec.18](https://github.com/kaiiam/phd/wiki/fall_2018_log#dec18),
+[Dec.25](https://github.com/kaiiam/phd/wiki/fall_2018_log#dec25),
+[Dec.30](https://github.com/kaiiam/phd/wiki/fall_2018_log#dec30),
 
 # Aug.19
 
@@ -1031,42 +1033,4 @@ https://www.ebi.ac.uk/metagenomics/analyses/MGYA00133895?version=3.0#functional 
 For Tax-E version 2 modify merge_go.py to take the downloaded lists of the functional interpro terms. Store them like in the tax-E folder structure: ``~/Desktop/software/tax-e/data/go/d1_subsample/``
 
 For now manually download everything on the list putting it into folders with names like 'marine', 'marine_sediment' ...
-
-# Jan.07
-
-Tax_E examining the interpro results I noticed there is a lot of "double counting" of genes. 
-
-for example:
-
-```
-M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Pfam	PF02925	Bacteriophage scaffolding protein D	1	70	1.1E-45	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
-M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf58989a3eaab6da9	70	Gene3D	G3DSA:1.10.1850.10		1	70	9.6E-46	T	09-03-2016	IPR004196	Scaffold protein D, bacteriophage	GO:0046797
-```
-
-In which we see that for same read for the same region 1-70 both Pfam and Gene3D predict this same interpro hit IPR004196. Hence if we just summed the total number of interpro hits we'd double count this annotation. Hence if/when we were to parse the final interpro results (after re-running the analysis using the same EBI pipeline version on a bunch of genomes, we'd have to parse each results tsv file and eliminate double counting. For example if the read is the same and the start-stop coors overlap then only count it once. I'm guessing that doing this would reduce the number of Interpro results down by ~1/4 (rough estimate based on looking at repeats in some data). 
-
-I still think that I could use the 1 million cutoff to select reads, I could do this programmatically from all run Interpro results from all EBI pipeline versions. Then I could write a script to parse them all and provide a resulting number of interpro results, From which we could see how many of which biomes we have etc and select a cutoff of interpro terms and or which biomes to analyse for a "real" experiment. 
-
-# Jan.11
-[Link to NCBI BioSample Packages](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/) has the MIxS MIMS etc packages. The water ones have many optional attributes which I could ontologize for the sake of PM, and beyond. [Link to MIxS/MIMARKS (x sequence and marker genes 16S plus others) paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3367316/). [Link to MISAG/MIMAG (sags and metagenome assembled genomes) paper](http://fiererlab.org/wp-content/uploads/2014/09/Bowers_etal_2017_NatureBiotech.pdf)
-
-[link to ebi biosamples](https://www.ebi.ac.uk/biosamples/) if we filter by submission package ``MIMS.me.water.4.0`` or submission model ``MIMS/MIMARKS.water`` we get 957 samples which as far as I can tell are all or mostly all 16S, we could webcrawl to get the attributes. 
-
-Could also search [the ENA site](https://www.ebi.ac.uk/ena) for MIMS, download the xml, and parse it for all SRS (biosamples) of type ``MIMS Environmental/Metagenome sample from marine metagenome``. (Which will I presume will get the same 16S samples as the above link to ebi biosamples. Neither seems to get us the metagenomes of type WGS. 
-
-A better way of importing metagenomic data from EBI for PM is to use the MGnify portal and search with filters: experiment type (metagenomic or amplicon), Biome: marine, as well as temperature and depth, that way were more likely to get samples with metadata. 
-
-When doing this with metagenomic data we get 1052 results. You can download this as a csv, to get the Sample numbers. the sample link [for example](https://www.ebi.ac.uk/metagenomics/samples/SRS577849) is a page with the sample overview the map the metadata in a human read-able format, including External links to the ENA website, and EBI biosample. The former [for example](https://www.ebi.ac.uk/ena/data/view/SRS577849) has the link to the fastq files. The latter (biosample) [for example](https://www.ebi.ac.uk/biosamples/samples/SAMN02628409) has the metadata which you can Download as: XML, JSON, Bioschemas, or Phenopacket. For example the Bioschemas (which is an ldjson file) can be downloaded by a web link such as: https://www.ebi.ac.uk/biosamples/samples/SAMN02628409.ldjson, or https://www.ebi.ac.uk/biosamples/samples/SAMN02628409.json for the JSON file. This would be a good way of importing higher quality data for PM. We may however have to do some manual checking/editing and or trimming of these data, as they can be a bit variable. In good cases, the text will have associated units (stored as a units tag in json under the field (which I think is how Matt's doing this). Some have no units at all, and some have the units embedded into the same field text field for example ``"4.47 m"``. Sometimes you'll have the units embedded in the characteristics headers, for example ``Chlorophyll (ng/uL)``. The best case scenarios for example TARA you'll have in the JSON file [for example SAMEA2620852](https://www.ebi.ac.uk/biosamples/samples/SAMEA2620852.json) you'll have separate text and unit field for a given characteristic, from this example 
-
-```
-Chlorophyll Sensor	
-  0	
-    text	"0.214573"
-    unit	"mg Chl/m3" 
-```
-
-It's interesting that EBI has also decided to store the metadata using JSON schemas, as Matt has been doing. These metagenomes are unfortunately not quite as clean as we need so we'll have to decide if we proceed with this and the extent to which we manually clean them, perhaps this can be automated somehow?
-
-
-
 
