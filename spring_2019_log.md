@@ -41,7 +41,38 @@ Chlorophyll Sensor
 
 It's interesting that EBI has also decided to store the metadata using JSON schemas, as Matt has been doing. These metagenomes are unfortunately not quite as clean as we need so we'll have to decide if we proceed with this and the extent to which we manually clean them, perhaps this can be automated somehow?
 
-When searching MGnify for marine amplicons with depth and temp we get 4465 results. 
+When searching MGnify for marine amplicons with depth and temp we get 4465 results. This is also a mixed bag of metadata with and without units. Perhaps a "heuristic" way to get around this is to filter the JSON files for fields which contain 'depth' and 'temp' (or some variation on it) which also have the units of C or an m somewhere. This can be in a variety of places in the json files some examples are as follows: 
 
+```
+total depth of water column	
+  0	
+    text	"35 m"
+```
 
+```
+Depth	
+  0	
+    text	"3"
+    unit	"m"
+```
 
+```
+depth	
+  0	
+    text	"1m"
+```
+
+```
+depth	
+  0	
+    text	"1.6 meters"
+```
+
+A an example of a "bad" sample without units:
+```
+temperature	
+  0	
+    text	"27.318"
+```
+
+Although we could make the assumption that metadata such as nitrate or nitrite without unit is in uM, we wouldn't be know what what to do for something like chlorophyll which is typically reported in a variety of units. Perhaps an exercise for later would be to try and input missing units for metagenomes/amplicon metadata which are reported without units, using some Machine learning methods based on the "good data" which has units. 
