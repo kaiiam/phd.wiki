@@ -1,6 +1,7 @@
 # Table of contents
 
 **January 2019**
+
 [Jan.07](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan07),
 [Jan.11](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan11),
 
