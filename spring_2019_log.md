@@ -41,6 +41,7 @@ Chlorophyll Sensor
 
 It's interesting that EBI has also decided to store the metadata using JSON schemas, as Matt has been doing. These metagenomes are unfortunately not quite as clean as we need so we'll have to decide if we proceed with this and the extent to which we manually clean them, perhaps this can be automated somehow?
 
+When searching MGnify for marine amplicons with depth and temp we get 4465 results. 
 
 
 
