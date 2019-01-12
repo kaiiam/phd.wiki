@@ -1046,3 +1046,12 @@ M00530:90:000000000-AC36U:1:2113:22500:7563-1:N:0:3_1_214_-	16a03a88e8f4cecbf589
 In which we see that for same read for the same region 1-70 both Pfam and Gene3D predict this same interpro hit IPR004196. Hence if we just summed the total number of interpro hits we'd double count this annotation. Hence if/when we were to parse the final interpro results (after re-running the analysis using the same EBI pipeline version on a bunch of genomes, we'd have to parse each results tsv file and eliminate double counting. For example if the read is the same and the start-stop coors overlap then only count it once. I'm guessing that doing this would reduce the number of Interpro results down by ~1/4 (rough estimate based on looking at repeats in some data). 
 
 I still think that I could use the 1 million cutoff to select reads, I could do this programmatically from all run Interpro results from all EBI pipeline versions. Then I could write a script to parse them all and provide a resulting number of interpro results, From which we could see how many of which biomes we have etc and select a cutoff of interpro terms and or which biomes to analyse for a "real" experiment. 
+
+# Jan.11
+[Link to NCBI BioSample Packages](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/) has the MIxS MIMS etc packages. The water ones have many optional attributes which I could ontologize for the sake of PM, and beyond. [Link to MIxS/MIMARKS (x sequence and marker genes 16S plus others) paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3367316/). [Link to MISAG/MIMAG (sags and metagenome assembled genomes) paper](http://fiererlab.org/wp-content/uploads/2014/09/Bowers_etal_2017_NatureBiotech.pdf)
+
+
+[link to ebi biosamples](https://www.ebi.ac.uk/biosamples/) if we filter by submission package ``MIMS.me.water.4.0`` or submission model ``MIMS/MIMARKS.water`` we get 957 samples which as far as I can tell are all or mostly all 16S, we could webcrawl to get the attributes. 
+
+Could also search [the ENA site](https://www.ebi.ac.uk/ena) for MIMS, download the xml, and parse it for all SRS (biosamples) of type ``MIMS Environmental/Metagenome sample from marine metagenome``. (Which will I presume will get the same 16S samples as the above link to ebi biosamples. Neither seems to get us the metagenomes of type WGS. 
+
