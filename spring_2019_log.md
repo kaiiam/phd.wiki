@@ -148,3 +148,47 @@ https://www.ncbi.nlm.nih.gov/bioproject/296750 Most seem to have ph but not all 
 https://www.ncbi.nlm.nih.gov/bioproject/267597 very good lots with ph and temp
 
 https://www.ncbi.nlm.nih.gov/bioproject/247409 also good temp and ph from china 
+
+
+Just searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hot spring`` -> nothing new
+
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hypersaline``,find:
+
+https://www.ncbi.nlm.nih.gov/bioproject/341268 2 out of the 3 salt mine samples with temp and ph!
+
+https://www.ncbi.nlm.nih.gov/bioproject/240206 permafrost hypersaline with temp and ph
+
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``permafrost``,find: nothing new
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``Meromictic``,find: nothing new but as a side note I found the hallam lab Sakinaw pyrotags https://www.ncbi.nlm.nih.gov/bioproject/257655 which have some nice metadata and could be incorporated into PM.
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``snow``,find: nothing new
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``ice``,find: 
+
+https://www.ncbi.nlm.nih.gov/bioproject/476152 Ice from glaciers and crater lakes has 4 samples with ph and temp 
+
+https://www.ncbi.nlm.nih.gov/bioproject/448431 glacier lake metagenome 6 with ph and temp
+
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``cryoconite``,find: nothing new
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``frost``,find: nothing new
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``glacier``,find: nothing new
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``melt water``,find: nothing new
+searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``fjord``,find: nothing new
+
+
+
+side not for pm https://www.ncbi.nlm.nih.gov/bioproject/308531 baltic sediments with lots of metadata (but not temp or ph) better something like https://www.ncbi.nlm.nih.gov/bioproject/213719 from the Marine Biological Labs at U Chicago really good metadata with pyrotags.  https://www.ncbi.nlm.nih.gov/bioproject/329071 -> Bergen Ocean Acidification Mesocosms also good metadata. Found Sannich: https://www.ncbi.nlm.nih.gov/bioproject/247822. 
+
+## Saanich Inlet Data:
+
+For The Hallam lab Saanich Inlet data on NCBI: From samples 97-242 we get pyrotag samples e.g. [pyrotags from Saanich Inlet water incubation taken at station S3 100m 2015-02-15](https://www.ncbi.nlm.nih.gov/biosample/5392321), the metada for these isn't as good, but they are publicly accessible.  
+
+From 243-~287 (some mixups with the next thing) we get metatranscriptomic data for example: [Marine microbial communities from expanding oxygen minimum zones in the Saanich Inlet - MetaT SI074_150m_A](https://www.ncbi.nlm.nih.gov/biosample/5238765) from the JGI so no metadata, however names have the SI cruise numbers, so we could ask the Hallam lab people for these cruise excel sheets for example the first one is cruise number: SI074, never mind these are not publicly available. 
+
+For samples: 288-389 we get what I believe are metagenomes [Marine microbial communities from expanding oxygen minimum zones in the Saanich Inlet - SI075_LV_DNA_10m](https://www.ncbi.nlm.nih.gov/biosample/5224536)  or genomic data [Marine microbial communities from expanding oxygen minimum zones in the Saanich Inlet - SI054_200m_RNA](https://www.ncbi.nlm.nih.gov/biosample/5224507) but there is no public data for any of these. :(. 
+
+from sample 390-815 we get the non-JGI pyrotags samples with good metadata, for example: [pyrotags (pre-filtered) from Saanich Inlet station S3 200m 2006-11-14](https://www.ncbi.nlm.nih.gov/biosample/3387927). These are also publicly available. These ~400 protags with good metadata would be worth importing into PM. These seem to cover the years 2006-2011. 
+
