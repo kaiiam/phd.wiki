@@ -131,3 +131,20 @@ Maybe search by bioproject or by organism: ``hot springs metagenome``
 Searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hot springs metagenome`` and Data type: ``Metagenome`` we get 1273 results. 
 
 Searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hot spring`` and Data type: ``Metagenome`` we get 1089 results. 
+
+
+Doing the search many are non-useful JGI samples with no metadata and not public in addition to
+
+https://www.ncbi.nlm.nih.gov/bioproject/485075 (the Japanese one with 9 samples) 
+
+we find: 
+
+https://www.ncbi.nlm.nih.gov/bioproject/435466 but temp only no ph 
+
+https://www.ncbi.nlm.nih.gov/bioproject/427880 TEMP and PH  only 1 sample but good!
+
+https://www.ncbi.nlm.nih.gov/bioproject/296750 Most seem to have ph but not all temp, hopefully can find some useful samples from here. 
+
+https://www.ncbi.nlm.nih.gov/bioproject/267597 very good lots with ph and temp
+
+https://www.ncbi.nlm.nih.gov/bioproject/247409 also good temp and ph from china 
