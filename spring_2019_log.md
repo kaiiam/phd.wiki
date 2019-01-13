@@ -5,6 +5,7 @@
 [Jan.07](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan07),
 [Jan.11](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan11),
 [Jan.12](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan12),
+[Jan.13](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan13),
 
 # Jan.07
 
@@ -104,3 +105,13 @@ Toward the temperature-gradient dependent Tax-E: there are 20360 total metagenom
 I wonder if there could be a case to be made for a question about a depth gradient? Although I can imagine that depth in soil vs aquatic systems don't work on the same scale. Filtering for Metagenomic and Terrestrial: 1481 results. Additionally filter by depth 639. Metagenomes with depth: 3519: 639 terrestrial 2450 marine, 228 freshwater, 11 Non-marine saline and Alkaline, 4 Estuary 8 thermal springs, 24 engineered (15 of which are food production), and 147 host-associated. A depth gradient in different systems doesn't seem really comparable. Doing this for pH, nitrate phosphate etc is currently difficult (not currently search-able on MGnify), however with an implemented PM it would be possible to do. Could be a publication or part of a PM pub.   
 
 Some soil metagenomes have pH in their metadata [an example here](https://www.ebi.ac.uk/metagenomics/samples/SRS591969), so it may be possible to do a pH gradient across different biomes, at least soil and marine. We'd just need to parse a lot to collect the appropriate samples. 
+
+# Jan.13
+
+Appending onto temperature-gradient dependent Tax-E from yesterday. There is a biome: ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C)``. Although the samples from this biome don't have stated T values, we know they are >= 42 C. Of the 43 ``Thermal spring`` biome results, there are 29 of ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C).``, and 3 ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C) > Sediment`` results. Of the  ``Thermal spring`` only 9 have been run with the EBI pipeline of those only the two following results have >1 million interpro hits:
+
+1: [MGYA00010586](https://www.ebi.ac.uk/metagenomics/analyses/MGYA00010586?version=2.0#functional) from sample [ERS802771](https://www.ebi.ac.uk/metagenomics/samples/ERS802771), which they describe has having a ``temperature of 50? to 80? C`` 
+
+2: [MGYA00095527](https://www.ebi.ac.uk/metagenomics/analyses/MGYA00010586?version=2.0#functional) from [SRS1616308](https://www.ebi.ac.uk/metagenomics/samples/SRS1616308), with Temp in the range 65-68
+
+The ocean's sea surface ranges from ~0-32 C, hence >42 would be it's own (or multiple step-wise categories of it's own). It may be worth running the 29 ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C).``, and 3 ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C) > Sediment`` results through the pipeline to see if anymore are >1 million interpro annotations
