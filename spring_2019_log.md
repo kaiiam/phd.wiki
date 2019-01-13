@@ -4,7 +4,7 @@
 
 [Jan.07](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan07),
 [Jan.11](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan11),
-
+[Jan.12](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan12),
 
 # Jan.07
 
@@ -76,3 +76,25 @@ temperature
 ```
 
 Although we could make the assumption that metadata such as nitrate or nitrite without unit is in uM, we wouldn't be know what what to do for something like chlorophyll which is typically reported in a variety of units. Perhaps an exercise for later would be to try and input missing units for metagenomes/amplicon metadata which are reported without units, using some Machine learning methods based on the "good data" which has units. 
+
+# Jan.12
+
+From [Anna Kuparinen](https://www.jyu.fi/science/en/bioenv/staff-and-administration/staff/kuparinen-anna) (Sky's friend Prof in Finland), the wild weird out-there challenging ideas are what really move science, even if it turns out to be dis-proven it will start a debate, which is how things progress (like in the old Greek tradition of debate between students and teachers etc to arrive at the truth). 
+
+Journal tree: trends in ecology and evolution, entirely perspective opinion and review, (not primary lit) High impact, and she thinks you could publish about the struggles of applying different Machine learning approaches to answering biological questions (response to the informatics heavy approach and lack of biological questions I note among informatician types). 
+
+Explore the environmental gradient, see if the clusters correspond. For example try hierarchical clustering of metagenomes along a temp or ph or sal gradient, ideally temperature. Perhaps try constraining this with the fluid ecosystem types: marine, freshwater, (maybe wastewater), hotsprings ect. 
+
+Key to science paper: Simple phenoma/question of interest. A map of where such phenomena exists (with as many colors as possible), a causal relation, if x then y, predictions of how things will be impacted. Could maybe try this with the taxonomy of fluid ecosystems along temp gradients. If we get clusters (which we attributed to temp ranges in steps we say these are the functional community types. With global warming we expect a shift in types -> could make predictions about which types exist where and what they would change to. That would be super brilliant if this worked out nicely.  
+
+Bootstrap the Hclust results, outliers may be in their own cluster, want a probability distribution of clusters more than a static rigid clustering. 
+
+Things in nature operate in step functions, this should apply to clusters of ecosystem functions as well. 
+
+Comparison across systems is good, for example different biomes. This is analogous to her example about the population growth rates of terrestrial mammals being similar to fish and that there is some universality to the trends which are seen across different systems. 
+
+break the tree (tax-E) -> see if you can get the same tree from only ~10 features instead of the 10,000's. 
+
+She liked the revisiting N* idea, testing if the Redfield ratio holds across different ecosystem types. 
+
+In response to Tax-E, she lent me her book, Body size: the structure and function of aquatic ecosystems. Which states that although body size explains a lot, it doesn't explain everything. She takes issue with the standard disproving of the null hypothesis idea as it's too narrow, If you're just out to prove the one thing you though you were going to prove, you miss all the other possibilities of what may exist. It isn't good to "nay-say" and shut stuff down right away cause you may miss things, relationships and patterns which you need to dig around and explore for. 
