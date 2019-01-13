@@ -192,3 +192,8 @@ For samples: 288-389 we get what I believe are metagenomes [Marine microbial com
 
 from sample 390-815 we get the non-JGI pyrotags samples with good metadata, for example: [pyrotags (pre-filtered) from Saanich Inlet station S3 200m 2006-11-14](https://www.ncbi.nlm.nih.gov/biosample/3387927). These are also publicly available. These ~400 protags with good metadata would be worth importing into PM. These seem to cover the years 2006-2011. 
 
+From samples: 816-827 we get the more 454 pyrotag sequencing data e.g. [454 pyrosequencing from Saanich Inlet cruise SI037, S4 190m depth](https://www.ncbi.nlm.nih.gov/biosample/2781359) V6-V8 region of the 16S gene
+
+From samples: 828-830 we get the WGS metagenomes e.g. [WGS metagenome from Saanich Inlet cruise SI020, 200m depth](https://www.ncbi.nlm.nih.gov/biosample/2781347) but I can't find links to SRA...
+
+However when I check the link to [SRA Experiments 804](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=247822) there are many of the samples including metagenomes, metatranscriptomes and pyrotags... I'd have to figure out how they align... for the metatranscriptomes from their SRA page they link to the BioSample numbers, same for the metagenomes, however they all miss metadata, so we'd have to collect that from the associated pyrotags. Or just ask for all the excel data. The 454 pyrosequencing from Saanich Inlet data does link to the BioSamples with metadata. 
