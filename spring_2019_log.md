@@ -126,3 +126,8 @@ Searching [the NCBI biosamples page](https://www.ncbi.nlm.nih.gov/biosample) for
 
 https://www.ncbi.nlm.nih.gov/biosample/10617608 from the bio project: https://www.ncbi.nlm.nih.gov/bioproject/485075
 
+Maybe search by bioproject or by organism: ``hot springs metagenome``
+
+Searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hot springs metagenome`` and Data type: ``Metagenome`` we get 1273 results. 
+
+Searching: [BioProject](https://www.ncbi.nlm.nih.gov/bioproject) for ``hot spring`` and Data type: ``Metagenome`` we get 1089 results. 
