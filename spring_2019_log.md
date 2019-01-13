@@ -115,3 +115,14 @@ Appending onto temperature-gradient dependent Tax-E from yesterday. There is a b
 2: [MGYA00095527](https://www.ebi.ac.uk/metagenomics/analyses/MGYA00010586?version=2.0#functional) from [SRS1616308](https://www.ebi.ac.uk/metagenomics/samples/SRS1616308), with Temp in the range 65-68
 
 The ocean's sea surface ranges from ~0-32 C, hence >42 would be it's own (or multiple step-wise categories of it's own). It may be worth running the 29 ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C).``, and 3 ``root > Environmental > Aquatic > Thermal springs > Hot (42-90C) > Sediment`` results through the pipeline to see if anymore are >1 million interpro annotations
+
+Taking this a step further, a really interesting paper would explore the clustering of metagenomes along both a pH and Temp gradient. This may be feasible as many of the marine samples which have a Temp also have a pH. Exploring NCBI, I find things such as [hot spring water metagenome Nonoyufunki sample](https://www.ncbi.nlm.nih.gov/biosample/10617608) which has both pH and temperature fields. 
+
+Hence to achieve this I would get all the metagenomes I could which had associate pH and temperature values, and which have >1 million interpro terms (or some other cutoff threshold) when run on the EBI pipeline. The simple question: 
+
+> Do the functional genes of ecosystems cluster by temperature or pH? Or by some combination thereof? 
+
+Searching [the NCBI biosamples page](https://www.ncbi.nlm.nih.gov/biosample) for ``hot spring`` we get many results such as:
+
+https://www.ncbi.nlm.nih.gov/biosample/10617608 from the bio project: https://www.ncbi.nlm.nih.gov/bioproject/485075
+
