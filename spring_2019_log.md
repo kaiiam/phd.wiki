@@ -197,3 +197,19 @@ From samples: 816-827 we get the more 454 pyrotag sequencing data e.g. [454 pyro
 From samples: 828-830 we get the WGS metagenomes e.g. [WGS metagenome from Saanich Inlet cruise SI020, 200m depth](https://www.ncbi.nlm.nih.gov/biosample/2781347) but I can't find links to SRA...
 
 However when I check the link to [SRA Experiments 804](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=247822) there are many of the samples including metagenomes, metatranscriptomes and pyrotags... I'd have to figure out how they align... for the metatranscriptomes from their SRA page they link to the BioSample numbers, same for the metagenomes, however they all miss metadata, so we'd have to collect that from the associated pyrotags. Or just ask for all the excel data. The 454 pyrosequencing from Saanich Inlet data does link to the BioSamples with metadata. 
+
+## More from Anna Kuparinen
+
+She liked the Temp and pH metagenome clustering idea. Her notes were to also do the taxonomic analysis and do some statistical methods to see how much of the variation is captured by taxonomy in addition to the functional gene cluster. Do some stuff like GLMM, (something like GLMMER4 in R). Also add the lat/long as parameters (most things that have T and pH should also have that), in order to try and examine the lat/long gradient. I may also want to try Bayesian stat methods, and figure out a good normalization such as Z-score and log transform. She mentioned she knew some ppl who may have done transformations which may be useful. 
+
+From her experience it was good to just go and travel. She would just ask scientists who published things she found interesting if she could come and visit, and they always said yes. Then give a talk there as a visiting scientists. 
+
+She recommended 2 places I should visit
+
+1) [The Helmholtz Centre for Environmental Research](https://www.ufz.de/index.php?en=40041) in Liepzig. Specifically I should check out the work of and ask if I could visit [Prof. Dr. Ulrich Brose](https://www.idiv.de/groups_and_people/core_groups/theory_in_biodiversity_science.html). He did some seminal work in functional characteristics of soil bacteria (or something to that effect) and now studies stuff like 
+
+> "What are the effects of environmental gradients, climate change, and habitat fragmentation on the structure, stability and functioning of ecological networks?"
+
+2) She also recommended I check out the [Centre for Ecological and Evolutionary Synthesis (CEES), UiO ](https://www.sustain.uio.no/people/core/cees/) in Oslo. She recommended I reach out to [Professor Nils Chr. Stenseth](https://www.mn.uio.no/english/people/adm/fac/research/nilsst/index.html), write him a nice formal email etc and see if he would be willing to pass me along to along to people at CEES working on synthesizing Genomic data. She said I could tell him that she recommended me to email him. 
+
+Finally she mentioned I take an applied Bayesian stats course, she mentioned there was one at the epidemiology school in Estonia. I'm only finding one in the netherlands: [Applied Bayesian Statistics | Utrecht Summer School](https://www.utrechtsummerschool.nl/courses/social-sciences/applied-bayesian-statistics), which other than being in the wrong country fits her description of content and price. But I'll still be here in April, but maybe I could look at the [course program](https://www.utrechtsummerschool.nl/uploads/day_to_day/Course-programme-S64-2019.pdf).
