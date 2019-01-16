@@ -234,13 +234,14 @@ Meeting minutes from Bonnie. People with whom to be familiar:
 
 [Guy Cochrane](https://www.ebi.ac.uk/about/people/guy-cochrane) head of the European Nucleotide Archive, enough said. Lots of interesting publications to look through here. Skim/read some of these.
 
-Read *The new science of metagenomics*
+Read *The new science of metagenomics* as well as *Functional metagenomic profiling of nine biomes* and *Uncovering Earth’s virome* to get incites. 
 
 Briefly check out [Greg Caporaso](https://in.nau.edu/nacp/greg-caporaso/) Northern Arizona. A semi-important genomics guy, Not quite careful enough according to Bonnie. 
-
 
 [Elizabeth A. Dinsdale](https://dinsdalelab.sdsu.edu/wordpress/) first author on *Functional metagenomic profiling of nine biomes* see her other papers: 10.1038/nmicrobiol.2016.42 http://dx.doi.org/10.1038%2Fncomms5498
 
 [Dr. Jill Banfield](http://nanogeoscience.berkeley.edu/index.html) huge name in the field, Hugenholtz, Greg Dick and many more were her post-docs (almost all now profs). Matt S also mentioned she had a metagenome database of some sort I should check out. I think she did that really provocative phylogenetic tree
 
 [Professor Phil Hugenholtz](https://scmb.uq.edu.au/profile/324/phil-hugenholtz) Also big name in metagenomics. at the [Australian centre for ecogenomics](https://ecogenomic.org/personnel/prof-phil-hugenholtz) Also works with [Prof. Gene Tyson](https://ecogenomic.org/personnel/prof-gene-tyson) important early Acid mine drainage metagenomics. 
+
+[Nikos Kyrpides](https://jgi.doe.gov/about-us/organization/prokaryote-super-program/nikos-kyrpides/) JGI  leads the Prokaryotic Super Program and the Microbiome Data Science group worked with Carl Woese... no biggie. develops the data management and comparative analysis platforms for microbial genomes and metagenomes (IMG).
