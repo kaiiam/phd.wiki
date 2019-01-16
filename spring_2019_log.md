@@ -6,6 +6,7 @@
 [Jan.11](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan11),
 [Jan.12](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan12),
 [Jan.13](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan13),
+[Jan.15](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan15),
 
 # Jan.07
 
@@ -215,3 +216,12 @@ She recommended 2 places I should visit
 Finally she mentioned I take an applied Bayesian stats course, she mentioned there was one at the epidemiology school in Estonia. I'm only finding one in the netherlands: [Applied Bayesian Statistics | Utrecht Summer School](https://www.utrechtsummerschool.nl/courses/social-sciences/applied-bayesian-statistics), which other than being in the wrong country fits her description of content and price. But I'll still be here in April, but maybe I could look at the [course program](https://www.utrechtsummerschool.nl/uploads/day_to_day/Course-programme-S64-2019.pdf).
 
 She previously had also mentioned something about a genomics synthesis institute in San Diego or Santa Barbara (somewhere in California). 
+
+# Jan.15
+
+From Alise:
+
+[COPO - Collaborative Open Plant Omics](https://copo-project.org/) an English project for plant omics very similar to planet microbe, should look into what they're doing and try to communicate/meet with them to get ideas. It would be cool to visit these guys. 
+
+[EUNIS habitat classification](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification) from the European Environment Agency. An ontology/controlled vocabulary? for the descriptions of habitats used in European natural parks and by some naturalists and scientists. Pier is aware, it is quite a chunk of work to ontologise properly, but large EU data stores are required to be annotated as such. 
+
