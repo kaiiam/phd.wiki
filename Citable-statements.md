@@ -1,0 +1,1 @@
+[The metagenomic data life-cycle: standards and best practices](https://academic.oup.com/gigascience/article/6/8/gix047/3869082) in this paper they talk about the great achievement of comparing Tara and OSD sample with the same depth and salinity... we could do a lot better, maybe report how we do way more metadata from more projects in PM. 
