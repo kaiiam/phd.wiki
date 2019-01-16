@@ -7,6 +7,7 @@
 [Jan.12](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan12),
 [Jan.13](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan13),
 [Jan.15](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan15),
+[Jan.16](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan16),
 
 # Jan.07
 
@@ -225,3 +226,21 @@ From Alise:
 
 [EUNIS habitat classification](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification) from the European Environment Agency. An ontology/controlled vocabulary? for the descriptions of habitats used in European natural parks and by some naturalists and scientists. Pier is aware, it is quite a chunk of work to ontologise properly, but large EU data stores are required to be annotated as such. 
 
+# Jan.16
+
+Meeting minutes from Bonnie. People with whom to be familiar: 
+
+[Folker Meyer](https://www.mcs.anl.gov/~folker/) at Argonne National Labs in Chicago. MG-RAST, EMP, GSC. 
+
+[Guy Cochrane](https://www.ebi.ac.uk/about/people/guy-cochrane) head of the European Nucleotide Archive, enough said. Lots of interesting publications to look through here. Skim/read some of these.
+
+Read *The new science of metagenomics*
+
+Briefly check out [Greg Caporaso](https://in.nau.edu/nacp/greg-caporaso/) Northern Arizona. A semi-important genomics guy, Not quite careful enough according to Bonnie. 
+
+
+[Elizabeth A. Dinsdale](https://dinsdalelab.sdsu.edu/wordpress/) first author on *Functional metagenomic profiling of nine biomes* see her other papers: 10.1038/nmicrobiol.2016.42 http://dx.doi.org/10.1038%2Fncomms5498
+
+[Dr. Jill Banfield](http://nanogeoscience.berkeley.edu/index.html) huge name in the field, Hugenholtz, Greg Dick and many more were her post-docs (almost all now profs). Matt S also mentioned she had a metagenome database of some sort I should check out. I think she did that really provocative phylogenetic tree
+
+[Professor Phil Hugenholtz](https://scmb.uq.edu.au/profile/324/phil-hugenholtz) Also big name in metagenomics. at the [Australian centre for ecogenomics](https://ecogenomic.org/personnel/prof-phil-hugenholtz) Also works with [Prof. Gene Tyson](https://ecogenomic.org/personnel/prof-gene-tyson) important early Acid mine drainage metagenomics. 
