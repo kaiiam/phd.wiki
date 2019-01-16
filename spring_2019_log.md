@@ -228,7 +228,7 @@ From Alise:
 
 # Jan.16
 
-Meeting minutes from Bonnie. People with whom to be familiar: 
+## Meeting minutes from Bonnie. People with whom to be familiar: 
 
 [Folker Meyer](https://www.mcs.anl.gov/~folker/) at Argonne National Labs in Chicago. MG-RAST, EMP, GSC. 
 
@@ -245,3 +245,9 @@ Briefly check out [Greg Caporaso](https://in.nau.edu/nacp/greg-caporaso/) Northe
 [Professor Phil Hugenholtz](https://scmb.uq.edu.au/profile/324/phil-hugenholtz) Also big name in metagenomics. at the [Australian centre for ecogenomics](https://ecogenomic.org/personnel/prof-phil-hugenholtz) Also works with [Prof. Gene Tyson](https://ecogenomic.org/personnel/prof-gene-tyson) important early Acid mine drainage metagenomics. 
 
 [Nikos Kyrpides](https://jgi.doe.gov/about-us/organization/prokaryote-super-program/nikos-kyrpides/) JGI  leads the Prokaryotic Super Program and the Microbiome Data Science group worked with Carl Woese... no biggie. develops the data management and comparative analysis platforms for microbial genomes and metagenomes (IMG).
+
+**from these**
+
+From the [The European Bioinformatics Institute in 2018: tools, infrastructure and training.](http://europepmc.org/abstract/MED/30445657) paper, see the [elixr platforms site](https://www.elixir-europe.org/platforms), where they have an [Interoperability Platform](https://www.elixir-europe.org/platforms) /interoperability).
+
+[The metagenomic data life-cycle: standards and best practices](https://academic.oup.com/gigascience/article/6/8/gix047/3869082) in this paper they talk about the great achievement of comparing Tara and OSD sample with the same depth and salinity... we could do a lot better, maybe report how we do way more metadata from more projects in PM. 
