@@ -11,7 +11,7 @@
 
 * Lab meeting presentation Feb 20
 
-* prep for LBNL visit Due Feb 24th. 
+* prep for LBNL visit Due Feb 24th. Get the purls in order
 
 # Long Term
 
