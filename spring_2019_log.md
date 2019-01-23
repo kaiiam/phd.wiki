@@ -288,3 +288,11 @@ http://eccb18.org/tutorial-13/
 [GO - Ship Towards a Sustained Global Survey of the Ocean's Interior](https://www.go-ship.org/) GO-SHIP brings together scientists with interests in physical oceanography, the carbon cycle, marine biogeochemistry and ecosystems, and other users and collectors of hydrographic data to develop a globally coordinated network of sustained hydrographic sections as part of the global ocean/climate observing system.  
 
 GO ship doesn't seem to have omis data but they have a large variety of biochemical metadata. Has links to theoretically the HOT and BATS CTD data but I'm not convinced this would be of help to Planet Microbe. 
+
+# Tara
+
+[Tara paper](http://science.sciencemag.org/content/348/6237/1261359.full) collect the ~5 main tara papers and see what metagenomes/transcript/amplicons they link to so we can figure out the real number of Tara metagenomes. Or take it from http://science.sciencemag.org/content/348/6237/873.full  -> links to [Computational eco‐systems biology in Tara Oceans: translating data into knowledge](http://msb.embopress.org/content/11/5/809) which details how there are five Research Articles in this issue of Science describe the samples, data, and analysis from Tara Oceans (based on a data freeze from 579 samples at 75 stations as of November 2013).
+
+> For example, a data volume of ca. 13 terabytes has already been archived at the EBI (PRJEB402)
+
+In table 1 from this paper there are 243 prokaryotic metagenomes and 43 virus metagenomes. 
