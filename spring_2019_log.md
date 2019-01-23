@@ -258,3 +258,31 @@ From the [The European Bioinformatics Institute in 2018: tools, infrastructure a
 [Tara paper](http://science.sciencemag.org/content/348/6237/1261359.full) collect the ~5 main tara papers and see what metagenomes/transcript/amplicons they link to so we can figure out the real number of Tara metagenomes. Ask Matt how many they used. 
 
 Lab meeting, update for website. Send bio/research. blurb, hiring a photographer. Bios due next lab meeting. 
+
+From Matt Schechter microbiology blogs to follow:
+
+[Microbiome Digest](https://microbiomedigest.com/)
+
+[Living in an Ivory Basement Stochastic thoughts on science, testing, and programming.](http://ivory.idyll.org/blog/)
+
+[Getting Genetics Done](http://www.gettinggeneticsdone.com/)
+
+[Blog: In between lines of code](http://lexnederbragt.com/blog/) works at the Centre for Ecological and Evolutionary Synthesis (CEES), which Ana mentioned I should contact. 
+
+[Enseqlopedia](http://enseqlopedia.com/)
+
+[Simply Statistics](https://simplystatistics.org/) blog on being a data scientist
+
+[Analysis pipelines with Python](https://hpc-carpentry.github.io/hpc-python/)
+
+http://eccb18.org/tutorial-13/
+
+[Thrash Lab](https://thethrashlab.com/)
+
+[7 Things You Need to Know About Writing Lists That Work](https://www.copyblogger.com/writing-lists/) 1 off blog
+
+[The Molecular Ecologist](http://www.molecularecologist.com/)
+
+[BASEM AL-SHAYEB MICROBIOLOGY BIOINFORMATICS GENETICS](https://www.basemalshayeb.com/) a PhD student in Jill Banfield's lab, could be a model of starting early to have your own blog at the PhD stage. Build the online presence. 
+
+[GO - Ship Towards a Sustained Global Survey of the Ocean's Interior](https://www.go-ship.org/) GO-SHIP brings together scientists with interests in physical oceanography, the carbon cycle, marine biogeochemistry and ecosystems, and other users and collectors of hydrographic data to develop a globally coordinated network of sustained hydrographic sections as part of the global ocean/climate observing system. 
