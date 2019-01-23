@@ -259,7 +259,7 @@ From the [The European Bioinformatics Institute in 2018: tools, infrastructure a
 
 Lab meeting, update for website. Send bio/research. blurb, hiring a photographer. Bios due next lab meeting. 
 
-From Matt Schechter microbiology blogs to follow:
+# From Matt Schechter microbiology blogs to follow:
 
 [Microbiome Digest](https://microbiomedigest.com/)
 
@@ -285,4 +285,6 @@ http://eccb18.org/tutorial-13/
 
 [BASEM AL-SHAYEB MICROBIOLOGY BIOINFORMATICS GENETICS](https://www.basemalshayeb.com/) a PhD student in Jill Banfield's lab, could be a model of starting early to have your own blog at the PhD stage. Build the online presence. 
 
-[GO - Ship Towards a Sustained Global Survey of the Ocean's Interior](https://www.go-ship.org/) GO-SHIP brings together scientists with interests in physical oceanography, the carbon cycle, marine biogeochemistry and ecosystems, and other users and collectors of hydrographic data to develop a globally coordinated network of sustained hydrographic sections as part of the global ocean/climate observing system. 
+[GO - Ship Towards a Sustained Global Survey of the Ocean's Interior](https://www.go-ship.org/) GO-SHIP brings together scientists with interests in physical oceanography, the carbon cycle, marine biogeochemistry and ecosystems, and other users and collectors of hydrographic data to develop a globally coordinated network of sustained hydrographic sections as part of the global ocean/climate observing system.  
+
+GO ship doesn't seem to have omis data but they have a large variety of biochemical metadata. Has links to theoretically the HOT and BATS CTD data but I'm not convinced this would be of help to Planet Microbe. 
