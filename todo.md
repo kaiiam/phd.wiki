@@ -8,6 +8,8 @@
 
 * Get BCO related material find or ask Ramona -> send to Alise. 
 
+* check out [Matt's pm repo](https://github.com/hurwitzlab/pm-schemas)
+
 # Medium Term
 
 * Lab meeting presentation Feb 20
