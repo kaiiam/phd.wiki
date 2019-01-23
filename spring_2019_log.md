@@ -8,6 +8,7 @@
 [Jan.13](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan13),
 [Jan.15](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan15),
 [Jan.16](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan16),
+[Jan.23](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan23),
 
 # Jan.07
 
@@ -251,3 +252,7 @@ Briefly check out [Greg Caporaso](https://in.nau.edu/nacp/greg-caporaso/) Northe
 From the [The European Bioinformatics Institute in 2018: tools, infrastructure and training.](http://europepmc.org/abstract/MED/30445657) paper, see the [elixr platforms site](https://www.elixir-europe.org/platforms), where they have an [Interoperability Platform](https://www.elixir-europe.org/platforms) /interoperability).
 
 [The metagenomic data life-cycle: standards and best practices](https://academic.oup.com/gigascience/article/6/8/gix047/3869082) in this paper they talk about the great achievement of comparing Tara and OSD sample with the same depth and salinity... we could do a lot better, maybe report how we do way more metadata from more projects in PM. 
+
+# Jan.23
+
+[Tara paper](http://science.sciencemag.org/content/348/6237/1261359.full) collect the ~5 main tara papers and see what metagenomes/transcript/amplicons they link to so we can figure out the real number of Tara metagenomes. Ask Matt how many they used. 
