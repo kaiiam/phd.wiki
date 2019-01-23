@@ -6,6 +6,7 @@
 
 * prep email for Rob Fin about the double counting/messy json metadata. 
 
+* Get BCO related material find or ask Ramona -> send to Alise. 
 
 # Medium Term
 
@@ -19,3 +20,5 @@
 # Long Term
 
 * prep email for Malispina 
+
+* map unit ontology terms to https://github.com/frictionlessdata/example-data-packages/blob/master/units-and-prefixes/data/units.csv
