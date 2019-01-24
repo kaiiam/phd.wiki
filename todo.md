@@ -10,6 +10,8 @@
 
 * check out [Matt's pm repo](https://github.com/hurwitzlab/pm-schemas)
 
+* check out [BCO Repo](https://github.com/BiodiversityOntologies/bco) and [BCO paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089606)
+
 # Medium Term
 
 * Lab meeting presentation Feb 20
@@ -18,10 +20,10 @@
 
 * [Tara paper](http://science.sciencemag.org/content/348/6237/1261359.full) collect the ~5 main tara papers and see what metagenomes/transcript/amplicons they link to so we can figure out the real number of Tara metagenomes. Or take it from http://science.sciencemag.org/content/348/6237/873.full 
 
-* Get Ramona to come and present BCO to us 
+* Get Ramona to come and present BCO to us sent email. 
 
 # Long Term
 
 * prep email for Malispina 
 
-* map unit ontology terms to https://github.com/frictionlessdata/example-data-packages/blob/master/units-and-prefixes/data/units.csv
+* map unit ontology terms to [frictionlessdata](https://github.com/frictionlessdata/example-data-packages/blob/master/units-and-prefixes/data/units.csv)
