@@ -10,7 +10,7 @@
 [Jan.16](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan16),
 [Jan.23](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan23),
 [Jan.27](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan27),
-
+[Jan.28](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan28),
 
 # Jan.07
 
@@ -303,3 +303,61 @@ In table 1 from this paper there are 243 prokaryotic metagenomes and 43 virus me
 # Jan.27
 
 From the first 10 pages of google scholar results for papers citing: ``Functional metagenomic profiling of nine biomes`` which may be relevant to me, we have: [Cross-biome metagenomic analyses of soil microbial communities and their functional attributes](https://www.pnas.org/content/109/52/21390.short), [Identifying biologically relevant differences between metagenomic communities](https://academic.oup.com/bioinformatics/article/26/6/715/245265), [Comparative metagenomic, phylogenetic and physiological analyses of soil microbial communities across nitrogen gradients](https://www.nature.com/articles/ismej2011159), [Viral and microbial community dynamics in four aquatic environments](https://www.nature.com/articles/ismej20101), [The microbial ocean from genomes to biomes](https://www.nature.com/articles/nature08059), [An Introduction to Ecological Genomics (book)](https://books.google.com/books?hl=en&lr=&id=3Q9Z3rSooTIC&oi=fnd&pg=PP1&ots=5ZFw9d43X2&sig=XLSm5CCwFf5g_FBRIchRDIkrX88#v=onepage&q&f=false), [Uncovering Earth’s virome](https://www.nature.com/articles/nature19094) which bonnie had suggested, [Toward molecular trait‐based ecology through integration of biogeochemical, geographical and metagenomic data](http://msb.embopress.org/content/7/1/473.short)
+
+# Jan.28
+
+Saanich Inlet pyrotag data for PM.  From the [SI SRA page](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=247822) records 383 - 792 (409 total) are pyrotags of the V6-V9 hypervariable region of the small subunit rRNA gene, with lots of accompanying metadata as shown in the example file: These would be worth adding to PM. 
+
+```
+strain	not Applicable
+collection date	14-May-2008
+geographic location	Canada: Saanich Inlet, Vancouver Island, BC
+isolation source	seawater
+sample type	Community DNA
+broad-scale environmental context	coastal seawater, oxycline
+latitude and longitude	48.6 N 123.5 W
+depth (m)	100
+Cruise_ID	SI021
+Pre_fitration	No
+Volume_filtered L	2
+Oxygen uM	91.24
+Phosphate PO4-3 uM	2.1
+Silicate SiO4-4 uM	50.39
+Nitrate NO3-2 uM	18.9
+Ammonium NH4+ uM	ND
+Nitrite NO2- uM	ND
+Hydrogen Sulfide H2S uM	0
+Methane CH4 nM	38
+Nitrous Oxide N2O nM	14.2 
+````
+
+### EBI marine metagenomes
+
+For the 1493 results of EBI marine metagenomes with Depth and Temp, to calc the total number of projects I did:
+
+``awk -F "\"*,\"*" '{print $4}' ebi_marine_wgs_temp_depth.csv | sort | uniq``
+
+which results in 20 projects:
+
+```
+MGYS00000257
+MGYS00000275
+MGYS00000288
+MGYS00000289
+MGYS00000296
+MGYS00000297
+MGYS00000324
+MGYS00000338
+MGYS00000382
+MGYS00000391
+MGYS00000410
+MGYS00000462
+MGYS00000641
+MGYS00000974
+MGYS00000991
+MGYS00001918
+MGYS00001932
+MGYS00001935
+MGYS00002105
+MGYS00002108
+```
