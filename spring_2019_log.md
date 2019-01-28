@@ -337,27 +337,29 @@ For the 1493 results of EBI marine metagenomes with Depth and Temp, to calc the 
 
 ``awk -F "\"*,\"*" '{print $4}' ebi_marine_wgs_temp_depth.csv | sort | uniq``
 
-which results in 20 projects:
+which results in 20 projects with metagenomes:
 
 ```
-MGYS00000257
-MGYS00000275
-MGYS00000288
-MGYS00000289
-MGYS00000296
-MGYS00000297
-MGYS00000324
-MGYS00000338
-MGYS00000382
-MGYS00000391
-MGYS00000410
-MGYS00000462
-MGYS00000641
-MGYS00000974
-MGYS00000991
-MGYS00001918
-MGYS00001932
-MGYS00001935
-MGYS00002105
-MGYS00002108
+MGYS00000257 -> 10 Western English Channel diurnal study 20 with metatranscriptomes. 
+MGYS00000275 -> 1 The Metagenome of the deep chlorophyll maximum in the Mediterranean studied by direct and fosmid library 454 pyrosequencing
+MGYS00000288 -> 1 Brazos-Trinity Basin Sediment Metagenome: IODP Site 1320
+MGYS00000289 -> 5 Peru Margin Subseafloor Biosphere good metadata with envo annotations
+MGYS00000296 -> 2 Global Ocean Sampling Expedition (GOS) 52 results with tag sequences. 
+MGYS00000297 -> 1 Arctic Winter marine ecosystem
+MGYS00000324 -> 6 A metagenomics transect into the deepest point of the Baltic Sea reveals clear stratification of microbial functional capacities good other metadata
+MGYS00000338 -> 1 Metagenome of a microbial consortium obtained from the Tuna oil field in the Gippsland Basin, Australia
+MGYS00000382 -> 24 Amazon Continuum Metagenomes from ocean inward, unpublished data, good other metadata
+MGYS00000391 -> 6 Sydney Harbour, good other metadata
+MGYS00000410 -> 249 Shotgun Sequencing of Tara Oceans DNA samples size fractions for prokaryotes
+MGYS00000462 -> 617 Ocean Sampling Day (OSD) 2014: amplicon and metagenome (617 is both together)
+MGYS00000641 -> 146 Beyster Family Fund and Life Technologies Foundation-funded Global Ocean Sampling Expedition, 2009-2011
+MGYS00000974 -> 344 Core genomes of cosmopolitan surface ocean plankton good metadata. 
+MGYS00000991 -> 278  Arctic Ocean metagenomes from HLY1502, decent metadata. 
+MGYS00001918 -> 114 Tara Oceans DNA samples corresponding to size fractions for small DNA viruses.
+MGYS00001932 -> 58 Gulf of Mexico water and sediments Metagenome, also has transcriptomes, not all have temp total of 76 I'm guessing with transcriptomes included. 
+MGYS00001935 -> 50 metagenomes EMOSE (2017) Inter-Comparison of Marine Plankton Metagenome Analysis Methods, envo annotations, 542 samples with tags
+MGYS00002105 -> 37 Baltic Sea Surface Water Metagenome, good metadata envo/MIXS
+MGYS00002108 -> 45 Red Sea metagenomes, decent metadata. 
 ```
+
+I also found MGYS00001977 which is 282 results from OSD, not sure why it wasn't in this list. 
