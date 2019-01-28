@@ -9,6 +9,8 @@
 [Jan.15](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan15),
 [Jan.16](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan16),
 [Jan.23](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan23),
+[Jan.27](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan27),
+
 
 # Jan.07
 
@@ -296,3 +298,8 @@ GO ship doesn't seem to have omis data but they have a large variety of biochemi
 > For example, a data volume of ca. 13 terabytes has already been archived at the EBI (PRJEB402)
 
 In table 1 from this paper there are 243 prokaryotic metagenomes and 43 virus metagenomes. 
+
+
+# Jan.27
+
+From the first 10 pages of google scholar results for papers citing: ``Functional metagenomic profiling of nine biomes`` which may be relevant to me, we have: [Cross-biome metagenomic analyses of soil microbial communities and their functional attributes](https://www.pnas.org/content/109/52/21390.short), [Identifying biologically relevant differences between metagenomic communities](https://academic.oup.com/bioinformatics/article/26/6/715/245265), [Comparative metagenomic, phylogenetic and physiological analyses of soil microbial communities across nitrogen gradients](https://www.nature.com/articles/ismej2011159), [Viral and microbial community dynamics in four aquatic environments](https://www.nature.com/articles/ismej20101), [The microbial ocean from genomes to biomes](https://www.nature.com/articles/nature08059), [An Introduction to Ecological Genomics (book)](https://books.google.com/books?hl=en&lr=&id=3Q9Z3rSooTIC&oi=fnd&pg=PP1&ots=5ZFw9d43X2&sig=XLSm5CCwFf5g_FBRIchRDIkrX88#v=onepage&q&f=false), [Uncovering Earth’s virome](https://www.nature.com/articles/nature19094) which bonnie had suggested, [Toward molecular trait‐based ecology through integration of biogeochemical, geographical and metagenomic data](http://msb.embopress.org/content/7/1/473.short)
