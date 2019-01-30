@@ -1,12 +1,8 @@
 # Short Term
 
-* Bio for website due Jan 30th. 
-
 * Read NMDC grant form bonnie + other papers 
 
-* prep email for Rob Fin about the double counting/messy json metadata. 
 
-* Get BCO related material find or ask Ramona -> send to Alise. 
 
 * check out [Matt's pm repo](https://github.com/hurwitzlab/pm-schemas)
 
@@ -14,13 +10,13 @@
 
 # Medium Term
 
+* prep email for Rob Fin about the double counting/messy json metadata. 
+
 * Lab meeting presentation Feb 20
 
 * prep for LBNL visit Due Feb 24th. Get the purls in order
 
 * [Tara paper](http://science.sciencemag.org/content/348/6237/1261359.full) collect the ~5 main tara papers and see what metagenomes/transcript/amplicons they link to so we can figure out the real number of Tara metagenomes. Or take it from http://science.sciencemag.org/content/348/6237/873.full 
-
-* Get Ramona to come and present BCO to us sent email. 
 
 # Long Term
 
