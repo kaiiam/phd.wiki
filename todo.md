@@ -2,7 +2,7 @@
 
 * Read NMDC grant form bonnie + other papers 
 
-
+* Check out Ramona's resources and try to remake the schema making proper use of occurents and continuants. 
 
 * check out [Matt's pm repo](https://github.com/hurwitzlab/pm-schemas)
 
