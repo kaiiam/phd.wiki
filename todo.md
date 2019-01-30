@@ -10,6 +10,8 @@
 
 # Medium Term
 
+* check out the [The GeoLink Modular Oceanography Ontology](https://ebiquity.umbc.edu/_file_directory_/papers/765.pdf), doesn't look like it uses OBO. Ask Pier/Ramona if it's just from scratch? 
+
 * prep email for Rob Fin about the double counting/messy json metadata. 
 
 * Lab meeting presentation Feb 20
