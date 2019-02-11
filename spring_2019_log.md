@@ -13,6 +13,7 @@
 [Jan.28](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan28),
  
 **February 2019**
+
 [Feb.10](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb10),
 
 # Jan.07
