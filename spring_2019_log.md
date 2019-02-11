@@ -11,6 +11,9 @@
 [Jan.23](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan23),
 [Jan.27](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan27),
 [Jan.28](https://github.com/kaiiam/phd/wiki/spring_2019_log#jan28),
+ 
+**February 2019**
+[Feb.10](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb10),
 
 # Jan.07
 
@@ -363,3 +366,12 @@ MGYS00002108 -> 45 Red Sea metagenomes, decent metadata.
 ```
 
 I also found MGYS00001977 which is 282 results from OSD, not sure why it wasn't in this list. 
+
+# Feb.10
+
+Thinking about applying basic stats concepts to metagenomes for Tax-E. If were were to use samples which were run on the same/similar platform with the same/simliar read length, for example illumina my or hiseq which have commonly been used, could we treat the number of reads sequenced as the sample size? We could treat the numbers of known and unknown ORF-calls (or some variation on this) as treatments and perform an F-test? Doing so to explore the feasibility of comparing metagenomes from different biomes. looking for biomes where the ratios of between and within group variation is similar as to which may be compared? Maybe this won't help as the differences of unknowns aren't standardized... What if we did a clustering of ORFs and compared samples of different biomes based on variation among the ORF-clusters.
+
+We need to differentiate the effects of platform type, batch effect and sequencing depth. Maybe I'd need to first try an experiment where I take samples of the same biome ideally the same place, and see how the variance of the different ORF clusters compare. Maybe try to normalize by number of reads/read length or total number of nucleotides sequenced? Just see if it's possible to compare the functional space of the same biome across platform. If that can't be done, then we'd probably need to make use of data from the same/similar platforms to compare across biomes quantitatively. 
+
+For the question of comparing marine/aquatic vs soil/other biomes which aren't filter fractionated, we'd definitely need a viral trimming step. Tax-E should either take the direction of compare similar environments marine/aquatic/aqueous and try to Hclust them, or explore if you can compare aqueous vs solid. I still think it'd be interesting to do the clustering of biomes along T/pH gradients and see which gene clusters are most affected by the gradients. But I need to establish some baseline for comparison first. 
+
