@@ -15,6 +15,7 @@
 **February 2019**
 
 [Feb.10](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb10),
+[Feb.17](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb17),
 
 # Jan.07
 
@@ -376,3 +377,108 @@ We need to differentiate the effects of platform type, batch effect and sequenci
 
 For the question of comparing marine/aquatic vs soil/other biomes which aren't filter fractionated, we'd definitely need a viral trimming step. Tax-E should either take the direction of compare similar environments marine/aquatic/aqueous and try to Hclust them, or explore if you can compare aqueous vs solid. I still think it'd be interesting to do the clustering of biomes along T/pH gradients and see which gene clusters are most affected by the gradients. But I need to establish some baseline for comparison first. 
 
+# Feb.17
+
+Some examples of Envo Biomes. 
+
+[ENVO:biome](http://purl.obolibrary.org/obo/ENVO_00000428)
+
+SubClass of (Anonymous Ancestor)
+```
+('environmental system'
+ and ('has part' some 'cellular organisms')) or ('has part' some 'collection of organisms') or ('determined by' some 'cellular organisms') or ('determined by' some 'collection of organisms') or ('determined by' some 'plant anatomical entity') or ('determined by' some 'anatomical entity')
+```
+
+[ENVO:aquatic biome](http://purl.obolibrary.org/obo/ENVO_00002030)
+
+SubClass of:
+```
+'biome'
+'determined by' some 'water body'
+```
+
+'water body' which is in the 'environmental feature' hierarchy. 
+
+[ENVO:marine biome](http://purl.obolibrary.org/obo/ENVO_00000447)
+
+SubClass of:
+```
+'aquatic biome'
+'determined by' some 'marine water body'
+```
+
+the relation [ENVO:determined by](http://purl.obolibrary.org/obo/ENVO_2100001) is an ENVO relation, not one for RO. I don't see anything about it's domain or range, nor definition. 
+
+
+[ENVO:ocean biome](http://purl.obolibrary.org/obo/ENVO_01000048)
+
+SubClass of:
+```
+'marine biome'
+'has part' some ocean
+```
+
+hence we can also have the 'has part' relation to an 'environmental feature'. I suspect we'd prefer to use the 'determined by' but I'm not sure. There are many examples where they seem to be used interchangeably. 
+
+[ENVO:forest biome](http://purl.obolibrary.org/obo/ENVO_01000174)
+
+SubClass of:
+```
+'terrestrial biome'
+'has part' some 'forest ecosystem'
+```
+
+[ENVO:forest ecosystem]
+
+SubClass of:
+```
+ecosystem
+'has part' some 'forest canopy'
+```
+
+[ENVO:marine upwelling biome](http://purl.obolibrary.org/obo/ENVO_01000858)
+
+SubClass of:
+```
+'marine biome'
+'has part' some 
+    ('environmental system'
+     and ('determined by' some upwelling))
+```
+
+where upwelling is an 'environmental feature'. 
+
+[ENVO:cropland biome](http://purl.obolibrary.org/obo/ENVO_01000245) 
+
+SubClass of:
+```
+'anthropogenic terrestrial biome'
+'composed primarily of' some 'cropland ecosystem'
+```
+
+[ENVO:desert biome](http://purl.obolibrary.org/obo/ENVO_01000179)
+
+SubClass of:
+```
+'has quality' some arid
+'terrestrial biome'
+overlaps some 'desert area'
+```
+
+[ENVO:flooded grassland biome](http://purl.obolibrary.org/obo/ENVO_01000195)
+
+SubClass of:
+```
+'grassland biome'
+'has part' some 
+    (soil
+     and ('has quality' some wet))
+```
+
+Here we have an example where it can have part a 'material entity' (soil). This is what I was looking for. 
+
+
+
+In summary Biome can:
+
+'has part' some ecosystem 
