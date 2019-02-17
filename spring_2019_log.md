@@ -493,8 +493,6 @@ system
       biome
 ```
 
-
-
 The relations for biome:
 ```
 Subclass of 'environmental system' 
@@ -505,3 +503,12 @@ Subclass of 'environmental system'
 'mereotopologically related to' some 'environmental zone' (site)
 ```
 
+There also exists the 'environmental system' associated or determined by ... classes such as
+
+[ENVO:environmental system determined by a material](http://purl.obolibrary.org/obo/ENVO_01000998)
+
+SubClass of:
+```
+'environmental system'
+'determined by' some 'environmental material'
+```
