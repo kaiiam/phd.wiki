@@ -498,7 +498,7 @@ system
 The relations for biome:
 ```
 Subclass of 'environmental system' 
-'has part' some ecosystem (could it thus have part some 'environmental system'
+'has part' some ecosystem (could it thus have part some 'environmental system'?)
 'has part' some 'environmental feature' || 'determined by' some 'environmental feature'
 'has part' some 'material entity'
 'has quality' some quality
