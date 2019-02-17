@@ -428,13 +428,15 @@ SubClass of:
 'has part' some 'forest ecosystem'
 ```
 
-[ENVO:forest ecosystem]
+[ENVO:forest ecosystem](http://purl.obolibrary.org/obo/ENVO_01001243)
 
 SubClass of:
 ```
 ecosystem
 'has part' some 'forest canopy'
 ```
+
+forest canopy is a 'geographic feature' but it's an ecosystem class which has this not a biome. 
 
 [ENVO:marine upwelling biome](http://purl.obolibrary.org/obo/ENVO_01000858)
 
@@ -465,6 +467,8 @@ SubClass of:
 overlaps some 'desert area'
 ```
 
+'desert area' is a 
+
 [ENVO:flooded grassland biome](http://purl.obolibrary.org/obo/ENVO_01000195)
 
 SubClass of:
@@ -481,4 +485,23 @@ Here we have an example where it can have part a 'material entity' (soil). This 
 
 In summary Biome can:
 
-'has part' some ecosystem 
+biome is in the system hierarchy (and is a material entity) 
+```
+system 
+  environmental system
+    ecosystem
+      biome
+```
+
+
+
+The relations for biome:
+```
+Subclass of 'environmental system' 
+'has part' some ecosystem (could it thus have part some 'environmental system'
+'has part' some 'environmental feature' || 'determined by' some 'environmental feature'
+'has part' some 'material entity'
+'has quality' some quality
+'mereotopologically related to' some 'environmental zone' (site)
+```
+
