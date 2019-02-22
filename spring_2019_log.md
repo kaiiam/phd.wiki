@@ -517,4 +517,4 @@ SubClass of:
 
 # Feb.21
 
-for semantics to deal with sequence info: use OBI when possible, also the new release of the Sequence types and features ontology, and maybe a bit of edam (for filetypes) which can be forced as a subclass of an OBO term. 
+for semantics to deal with sequence info: use OBI when possible, also the new release of the Sequence types and features ontology, and maybe a bit of edam (for filetypes) which can be forced as a subclass of an OBO term. Maybe also the SWO Software Ontology. 
