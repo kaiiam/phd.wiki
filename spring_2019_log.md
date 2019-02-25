@@ -17,6 +17,7 @@
 [Feb.10](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb10),
 [Feb.17](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb17),
 [Feb.21](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb21),
+[Feb.25](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb25),
 
 # Jan.07
 
@@ -518,3 +519,15 @@ SubClass of:
 # Feb.21
 
 for semantics to deal with sequence info: use OBI when possible, also the new release of the Sequence types and features ontology, and maybe a bit of edam (for filetypes) which can be forced as a subclass of an OBO term. Maybe also the SWO Software Ontology. 
+
+# Feb.25
+
+Visit with Chris at LBNL.
+
+Objectives:
+
+* Launch Planet_microbe_ontology
+
+* Create the first round of PM terms using the ENVO: Design Patterns
+
+* create new design patterns to create the EBI biome terms
