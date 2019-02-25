@@ -131,6 +131,14 @@ Making use of the pattern from the design pattern script [entity_attribute_locat
 ['hydrogen peroxide'](http://purl.obolibrary.org/obo/CHEBI_16240)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
 
+### concentration of hydrogen sulfide in water
+['hydrogen sulfide'](http://purl.obolibrary.org/obo/CHEBI_16136)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
+### concentration of methane in water
+['methane'](http://purl.obolibrary.org/obo/CHEBI_16183)
+['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
+
 ### concentration of lutein in water
 ['lutein'](http://purl.obolibrary.org/obo/CHEBI_28838)
 ['water'](http://purl.obolibrary.org/obo/ENVO_00002006)
