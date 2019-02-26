@@ -18,6 +18,7 @@
 [Feb.17](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb17),
 [Feb.21](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb21),
 [Feb.25](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb25),
+[Feb.26](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb26),
 
 # Jan.07
 
@@ -537,3 +538,35 @@ Objectives:
 ['ODK'](https://github.com/INCATools/ontology-development-kit)
 
 maybe need to dual boot ubuntu. 
+
+# Feb.26
+
+To create the planet microbe ontology using their ontology development kit ['ODK'](https://github.com/INCATools/ontology-development-kit). Doing it on a linux machine borrowed here.
+
+first step install docker on ubunut: https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
+
+Create the new ontology
+
+``./seed-via-docker.sh -d ro pato bco envo iao obi -u kaiiam -t "Planet Microbe Ontology" pmo``
+
+Chris said to do it with the yaml file instead:
+
+``./seed-via-docker.sh -C examples/triffo/project.yaml``
+
+pmo.yaml
+```
+id: pmo
+title: Planet Microbe Ontology
+github_org: hurwitzlab
+repo: pmo
+import_group:
+  products:
+    - id: bfo
+    - id: pato
+    - id: bco
+    - id: envo
+    - id: iao
+    - id: obi
+
+```
