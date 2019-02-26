@@ -531,3 +531,9 @@ Objectives:
 * Create the first round of PM terms using the ENVO: Design Patterns
 
 * create new design patterns to create the EBI biome terms
+
+[Trying to install docker on WSL](https://askubuntu.com/questions/1049852/how-to-solve-system-has-not-been-booted-with-systemd-as-init-system-pid-1 http://robot.obolibrary.org/) our conclusion, it's probably not going to work.
+
+['ODK'](https://github.com/INCATools/ontology-development-kit)
+
+maybe need to dual boot ubuntu. 
