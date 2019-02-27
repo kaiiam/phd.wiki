@@ -562,7 +562,7 @@ pmo.yaml
 id: pmo
 title: Planet Microbe Ontology
 github_org: hurwitzlab
-repo: pmo
+repo: planet-microbe-ontology
 import_group:
   products:
     - id: bfo
@@ -571,7 +571,6 @@ import_group:
     - id: envo
     - id: iao
     - id: obi
-
 ```
 
 We fixed the python file on the odk project. then I got the example triffo yaml file (on linux) to work.
@@ -590,3 +589,6 @@ didn't work on windows
 OSError: [Errno 26] Text file busy: 'target/triffo/_dynamic_files'
 ```
 
+Got that to work with Chris help could run the test creation, now doing it with the real PMO. 
+
+``./seed-via-docker.sh -C pmo.yaml``
