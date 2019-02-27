@@ -649,3 +649,31 @@ import_group:
     - id: uo
 ```
 
+Got that to run on the Ubuntu machiene they lent me (my windows is being useless today won't even open skype !!!!!)
+
+got the output:
+
+```
+####
+NEXT STEPS:
+ 0. Examine target/pmo and check it meets your expectations. If not blow it away and start again
+ 1. Go to: https://github.com/new
+ 2. The owner MUST be hurwitzlab. The Repository name MUST be planet-microbe-ontology
+ 3. Do not initialize with a README (you already have one)
+ 4. Click Create
+ 5. See the section under '…or push an existing repository from the command line'
+    E.g.:
+cd target/pmo
+git remote add origin git\@github.com:hurwitzlab/planet-microbe-ontology.git
+git push -u origin master
+
+BE BOLD: you can always delete your repo and start again
+
+
+FINAL STEPS:
+Folow your customized instructions here:
+
+    https://github.com/hurwitzlab/planet-microbe-ontology/blob/master/src/ontology/README-editors.md
+
+```
+
