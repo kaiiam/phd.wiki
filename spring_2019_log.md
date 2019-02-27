@@ -565,6 +565,13 @@ github_org: hurwitzlab
 repo: planet-microbe-ontology
 import_group:
   products:
+    - id: ro
+    - id: pato
+    - id: bco
+    - id: envo
+```
+
+```
     - id: bfo
     - id: pato
     - id: bco
@@ -592,3 +599,29 @@ OSError: [Errno 26] Text file busy: 'target/triffo/_dynamic_files'
 Got that to work with Chris help could run the test creation, now doing it with the real PMO. 
 
 ``./seed-via-docker.sh -C pmo.yaml``
+
+got the error
+
+```
+ERROR:root:b'make: *** [Makefile:182: imports/bco_import.owl] Error 1\n'
+``` 
+
+Perhaps something to do with BCO? I'm trying it again without importing BCO. 
+
+running with just these to start: bco had a purl formatting issue. 
+
+pmo.yaml
+```
+id: pmo
+title: Planet Microbe Ontology
+github_org: hurwitzlab
+repo: planet-microbe-ontology
+import_group:
+  products:
+    - id: ro
+    - id: bfo
+    - id: pato
+    - id: envo
+    - id: iao
+    - id: obi
+```
