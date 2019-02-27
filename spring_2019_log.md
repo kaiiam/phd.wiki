@@ -578,9 +578,15 @@ We fixed the python file on the odk project. then I got the example triffo yaml 
 
 Now I'm trying it on windows with the docker quick start terminal. Where I ran ``systemctl start docker`` then ``docker build .`` which seems to be working building the docker file from the updated python script. Which I'm hoping is the equivalent of having run ``sudo make docker-build`` on linux. 
 
+I also ran: ``docker build -t obolibrary/odkfull:v1.2.5 . && docker tag obolibrary/odkfull:v1.2.5 obolibrary/odkfull:latest`` to set the tags and such properly (from how it was suppose to be run in the makefile). to make it equivalent to running make on linux. 
+
 Next I'm hoping that I can use the docker quick start terminal or the WSL to run the command to seed a new ontology. from the [ontology-development-kit](https://github.com/INCATools/ontology-development-kit)
 
-``/seed-via-docker.sh -C examples/triffo/project.yaml``
+``./seed-via-docker.sh -C examples/triffo/project.yaml``
 
+didn't work on windows 
 
+```
+OSError: [Errno 26] Text file busy: 'target/triffo/_dynamic_files'
+```
 
