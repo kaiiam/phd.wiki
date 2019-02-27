@@ -629,3 +629,23 @@ import_group:
 still having issues with ENVO, 
 
 Ask seth about Noctua
+
+# Feb.28
+
+pmo.yaml
+```
+id: pmo
+title: Planet Microbe Ontology
+github_org: hurwitzlab
+repo: planet-microbe-ontology
+import_group:
+  products:
+    - id: ro
+    - id: bfo
+    - id: pato
+    - id: envo
+    - id: iao
+    - id: obi
+    - id: uo
+```
+
