@@ -545,6 +545,9 @@ To create the planet microbe ontology using their ontology development kit ['ODK
 
 first step install docker on ubunut: https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
+## GO workflow
+
+From Chris the [GO daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html) the essence is to do small pull requests from origin rather than forking. 
 
 Create the new ontology
 
@@ -570,3 +573,14 @@ import_group:
     - id: obi
 
 ```
+
+We fixed the python file on the odk project. then I got the example triffo yaml file (on linux) to work.
+
+Now I'm trying it on windows with the docker quick start terminal. Where I ran ``systemctl start docker`` then ``docker build .`` which seems to be working building the docker file from the updated python script. Which I'm hoping is the equivalent of having run ``sudo make docker-build`` on linux. 
+
+Next I'm hoping that I can use the docker quick start terminal or the WSL to run the command to seed a new ontology. from the [ontology-development-kit](https://github.com/INCATools/ontology-development-kit)
+
+``/seed-via-docker.sh -C examples/triffo/project.yaml``
+
+
+
