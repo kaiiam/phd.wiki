@@ -19,6 +19,7 @@
 [Feb.21](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb21),
 [Feb.25](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb25),
 [Feb.26](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb26),
+[Feb.28](https://github.com/kaiiam/phd/wiki/spring_2019_log#feb28),
 
 # Jan.07
 
@@ -697,4 +698,6 @@ push my branch of an issue to origin to create a pull request
 Finally on github an editor can view the pull request and if the build checks and everything is ok:
 click ``Merge Pull Request``
 
+
+Design patterns following similar patterns as in [upheno](https://github.com/obophenotype/upheno/tree/master/src/patterns)
 
