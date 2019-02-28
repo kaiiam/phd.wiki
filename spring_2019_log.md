@@ -677,9 +677,14 @@ Folow your customized instructions here:
 
 ```
 
+Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
+
+First on github start an issue, then get an issue number from example 666
+
+Next checkout a branch corresponding to that issue. 
+``git checkout -b issue-666``
+
 workflow for patterns
-
-
 run this to change the line formatting from unix to CRLF
 ``./unix2dos.sh ../modules/chemical_concentration.csv``
 
@@ -689,5 +694,7 @@ commit/add a file (all files staged to commit) with a message
 push my branch of an issue to origin to create a pull request 
 ``git push origin issue-666``
 
+Finally on github an editor can view the pull request and if the build checks and everything is ok:
+click ``Merge Pull Request``
 
 
