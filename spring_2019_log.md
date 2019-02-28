@@ -698,7 +698,17 @@ push my branch of an issue to origin to create a pull request
 Finally on github an editor can view the pull request and if the build checks and everything is ok:
 click ``Merge Pull Request``
 
+To delete the branch:
+
+git pull (to get the new origin with the merged branch. 
+
+git branch -d issue-674
+
 
 Design patterns following similar patterns as in [upheno](https://github.com/obophenotype/upheno/tree/master/src/patterns)
 
 For the ebi biomes, check out robot templates, alternatively we use yaml patterns. 
+
+# Feb.28
+
+FOr the EBI biomes we've decided to go with the [robot templates](http://robot.obolibrary.org/template)
