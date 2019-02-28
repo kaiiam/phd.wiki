@@ -701,3 +701,4 @@ click ``Merge Pull Request``
 
 Design patterns following similar patterns as in [upheno](https://github.com/obophenotype/upheno/tree/master/src/patterns)
 
+For the ebi biomes, check out robot templates, alternatively we use yaml patterns. 
