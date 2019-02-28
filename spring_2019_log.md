@@ -631,7 +631,7 @@ still having issues with ENVO,
 
 Ask seth about Noctua
 
-# Feb.28
+# Feb.27
 
 pmo.yaml
 ```
@@ -711,4 +711,21 @@ For the ebi biomes, check out robot templates, alternatively we use yaml pattern
 
 # Feb.28
 
-FOr the EBI biomes we've decided to go with the [robot templates](http://robot.obolibrary.org/template)
+For the EBI biomes we've decided to go with the [robot templates](http://robot.obolibrary.org/template)
+
+to run it, for whatever reason it didn't seem to be working from ODK so I'm trying to run it from Robot directly
+
+firstly install [robot](http://robot.obolibrary.org/) make sure to export to path and install java. 
+
+run it as: 
+
+``robot template --template modules/ebi_biomes.csv --output foo.owl -i imports/ro_import.owl``
+
+getting some errors, chris posted it to the [robot issue](https://github.com/ontodev/robot/issues/442)
+
+
+
+## chemical concentrations
+
+
+
