@@ -677,3 +677,17 @@ Folow your customized instructions here:
 
 ```
 
+workflow for patterns
+
+
+run this to change the line formatting from unix to CRLF
+``./unix2dos.sh ../modules/chemical_concentration.csv``
+
+commit/add a file (all files staged to commit) with a message
+``git commit -am 'added utility to convert files form unix line format to CRLF'``
+
+push my branch of an issue to origin to create a pull request 
+``git push origin issue-666``
+
+
+
