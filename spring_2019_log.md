@@ -737,4 +737,9 @@ We can now run the robot templates ebi_biomes.csv with the command (as it's in t
 ## chemical concentrations
 
 
+For the design patterns 
+
+assuming you have docker installed by doing through the dosdp instructions you can run:
+
+``sudo ./run.sh make all_modules``
 
