@@ -757,6 +757,15 @@ to prepare the release: in envo/src/envo (need at least 8gb memory)
 
 ``./run make prepare_release``
 
+to fix the error: 
+
+```
+docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.
+See 'docker run --help'.
+```
+
+I ran: ``systemctl start docker``
+
 
 Fun docker/java memory issues: ``Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded``
 
@@ -769,6 +778,12 @@ putting both together I try the run.sh file as:
 ```
 #!/bin/sh
 docker run -m 12g -e JAVA_OPTS='-XX:+UseConcMarkSweepGC' -v $PWD/../../:/work -w /work/src/envo --rm -ti obolibrary/odkfull  "$@"
+```
+
+this failed with error:
+
+```
+docker: Error response from daemon: OCI runtime create failed: container_linux.go:344: starting container process caused "exec: \"-m\": executable file not found in $PATH": unknown.
 ```
 
 ## for PMO to add To add new import ontologies
