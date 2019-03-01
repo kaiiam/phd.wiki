@@ -743,3 +743,26 @@ assuming you have docker installed by doing through the dosdp instructions you c
 
 ``sudo ./run.sh make all_modules``
 
+
+# Mar.01
+
+To build the release
+
+on linux I installed dsdp docker using sudo so it was making me do everything with sudo which could change file permissions in nefarious ways so I used from [here:](https://techoverflow.net/2017/03/01/solving-docker-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket/) ``sudo usermod -a -G docker $USER`` to get docker away form sudo 
+
+['ODK'](https://github.com/INCATools/ontology-development-kit) put a note about this in the ENVO readme editors.
+its the uber do everything you need for the ontology in one docker container. It has robot for the robot templates, owltools for releases and patterns. 
+
+to prepare the release: in envo/src/envo (need at least 8gb memory)
+
+``./run make prepare_release``
+
+
+## for PMO to add To add new import ontologies
+Inside the make file add 'foo' to the imports an additonal ontology to the list. 
+add new foo.terms.txt file. (seed with necessary terms) -> git add it
+Make imports foo_imports.obo
+git add the obo and owl files. 
+add foo to the catolog-voo1.xml file 
+add foo to envo-edit.owl 
+next time make release, git add the new files in the root/imports (which are not in the src) 
