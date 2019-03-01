@@ -758,6 +758,19 @@ to prepare the release: in envo/src/envo (need at least 8gb memory)
 ``./run make prepare_release``
 
 
+Fun docker/java memory issues: ``Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded``
+
+https://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html#par_gc.oom sugests to use the concurrent collector is enabled with the command line option -XX:+UseConcMarkSweepGC.
+
+from [here](https://stackoverflow.com/questions/42838720/cygnus-in-docker-how-to-fixe-the-outofmemoryerror) it says how to add a java arg to docker:
+
+putting both together I try the run.sh file as:
+
+```
+#!/bin/sh
+docker run -m 12g -e JAVA_OPTS='-XX:+UseConcMarkSweepGC' -v $PWD/../../:/work -w /work/src/envo --rm -ti obolibrary/odkfull  "$@"
+```
+
 ## for PMO to add To add new import ontologies
 Inside the make file add 'foo' to the imports an additonal ontology to the list. 
 add new foo.terms.txt file. (seed with necessary terms) -> git add it
