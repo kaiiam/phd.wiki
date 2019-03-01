@@ -698,6 +698,8 @@ push my branch of an issue to origin to create a pull request
 Finally on github an editor can view the pull request and if the build checks and everything is ok:
 click ``Merge Pull Request``
 
+``git checkout master``
+
 To delete the branch:
 
 git pull (to get the new origin with the merged branch. 
@@ -722,6 +724,13 @@ run it as:
 ``robot template --template modules/ebi_biomes.csv --output foo.owl -i imports/ro_import.owl``
 
 getting some errors, chris posted it to the [robot issue](https://github.com/ontodev/robot/issues/442)
+
+fixed that up.
+
+
+We can now run the robot templates ebi_biomes.csv with the command (as it's in the envo makefile):
+
+``make modules/ebi_biomes.owl``
 
 
 
