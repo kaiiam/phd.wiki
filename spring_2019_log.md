@@ -792,7 +792,7 @@ Changed it to
 docker run -m 8g -e ROBOT_JAVA_ARGS=-Xmx7G -v $PWD/../../:/work -w /work/src/envo --rm -ti obolibrary/odkfull  "$@"
 ```
 
-get a diff error due to reasoning, some earlier changes. installed ELK to check the thing over. 
+get a diff error due to reasoning, some earlier changes. installed [ELK](https://github.com/liveontologies/elk-reasoner/releases) (put .jar in plugins folder) to check the thing over. 
 
 can open the envo-edit-module-merge.owl, run the elk reasoner, change from asserted to inferred classes and look for ones which end up in the owl:no/null thing (in red), shows us the unsatisfied axioms, make issues and fix them. 
 
@@ -805,3 +805,26 @@ git add the obo and owl files.
 add foo to the catolog-voo1.xml file 
 add foo to envo-edit.owl 
 next time make release, git add the new files in the root/imports (which are not in the src) 
+
+
+# git workflow again:
+
+git checkout -b issue-686
+
+do stuff to a file (or more)
+
+git commit -am 'fixes #686'
+
+git push origin issue-686
+
+git checkout master
+
+On github: 
+
+compare pull-request (in yellow) -> create pull request 
+
+wait for checks
+
+merge pull request -> confirm merge
+
+delete branch
