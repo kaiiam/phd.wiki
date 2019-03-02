@@ -755,7 +755,7 @@ its the uber do everything you need for the ontology in one docker container. It
 
 to prepare the release: in envo/src/envo (need at least 8gb memory)
 
-``./run make prepare_release``
+``./run.sh make prepare_release``
 
 to fix the error: 
 
