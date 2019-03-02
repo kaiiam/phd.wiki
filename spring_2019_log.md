@@ -809,15 +809,15 @@ next time make release, git add the new files in the root/imports (which are not
 
 # git workflow again:
 
-git checkout -b issue-686
+``git checkout -b issue-686``
 
 do stuff to a file (or more)
 
-git commit -am 'fixes #686'
+``git commit -am 'fixes #686'`` **DON'T FORGET TO do the fixes!!!**
 
-git push origin issue-686
+``git push origin issue-686``
 
-git checkout master
+``git checkout master``
 
 On github: 
 
