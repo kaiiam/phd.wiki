@@ -785,6 +785,17 @@ this failed with error:
 ```
 docker: Error response from daemon: OCI runtime create failed: container_linux.go:344: starting container process caused "exec: \"-m\": executable file not found in $PATH": unknown.
 ```
+Changed it to 
+
+```
+#!/bin/sh
+docker run -m 8g -e ROBOT_JAVA_ARGS=-Xmx7G -v $PWD/../../:/work -w /work/src/envo --rm -ti obolibrary/odkfull  "$@"
+```
+
+get a diff error due to reasoning, some earlier changes. installed ELK to check the thing over. 
+
+can open the envo-edit-module-merge.owl, run the elk reasoner, change from asserted to inferred classes and look for ones which end up in the owl:no/null thing (in red), shows us the unsatisfied axioms, make issues and fix them. 
+
 
 ## for PMO to add To add new import ontologies
 Inside the make file add 'foo' to the imports an additonal ontology to the list. 
