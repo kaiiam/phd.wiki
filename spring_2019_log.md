@@ -25,6 +25,7 @@
 **March 2019**
 
 [Mar.01](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar01),
+[Mar.05](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar05),
 
 # Jan.07
 
@@ -833,3 +834,8 @@ wait for checks
 merge pull request -> confirm merge
 
 delete branch
+
+
+# Mar.05
+
+[Mungalls-Ontology-Design-Guidelines](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit?ts=5c76fc54)
