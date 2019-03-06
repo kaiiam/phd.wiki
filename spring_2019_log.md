@@ -26,6 +26,7 @@
 
 [Mar.01](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar01),
 [Mar.05](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar05),
+[Mar.06](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar06),
 
 # Jan.07
 
@@ -839,3 +840,11 @@ delete branch
 # Mar.05
 
 [Mungalls-Ontology-Design-Guidelines](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit?ts=5c76fc54)
+
+# Mar.06
+
+Making use of the [frictionlessdata](https://frictionlessdata.io/specs/table-schema/) schema types for the columns of type and Frictionless Format in our purl-mapping spreadsheets. 
+
+[Matts pm schema repo](https://github.com/hurwitzlab/pm-schemas), where we'll put the datasets. 
+
+[PM_datasets on basecamp](https://3.basecamp.com/3861925/buckets/5190807/vaults/1642704096) where we'll put the purl-mapping spreadsheets. 
