@@ -854,3 +854,12 @@ Making use of the [frictionlessdata](https://frictionlessdata.io/specs/table-sch
 [Matts pm schema repo](https://github.com/hurwitzlab/pm-schemas), where we'll put the datasets. 
 
 [PM_datasets on basecamp](https://3.basecamp.com/3861925/buckets/5190807/vaults/1642704096) where we'll put the purl-mapping spreadsheets. 
+
+Playing around with PMO. 
+
+``./run.sh make all_imports``
+
+```
+docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.
+See 'docker run --help'.
+```
