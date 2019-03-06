@@ -857,9 +857,16 @@ Making use of the [frictionlessdata](https://frictionlessdata.io/specs/table-sch
 
 Playing around with PMO. 
 
+added terms to the OBI terms.txt file in the imports/ folder
+
+then from the ontology folder ran:
+
 ``./run.sh make all_imports``
 
 ```
 docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.
 See 'docker run --help'.
 ```
+I had to turn docker on for this to work. 
+
+It worked and I now have the newly imported terms showing up in the ontology. 
