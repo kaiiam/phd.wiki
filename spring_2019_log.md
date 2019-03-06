@@ -806,11 +806,17 @@ can open the envo-edit-module-merge.owl, run the elk reasoner, change from asser
 
 ## for PMO to add To add new import ontologies
 Inside the make file add 'foo' to the imports an additonal ontology to the list. 
+
 add new foo.terms.txt file. (seed with necessary terms) -> git add it
+
 Make imports foo_imports.obo
+
 git add the obo and owl files. 
+
 add foo to the catolog-voo1.xml file 
+
 add foo to envo-edit.owl 
+
 next time make release, git add the new files in the root/imports (which are not in the src) 
 
 
