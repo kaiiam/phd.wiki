@@ -27,6 +27,8 @@
 [Mar.01](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar01),
 [Mar.05](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar05),
 [Mar.06](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar06),
+[Mar.07](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar07),
+
 
 # Jan.07
 
@@ -874,3 +876,20 @@ It worked and I now have the newly imported terms showing up in the ontology.
 From pier:
 
 add "templated request, no review required" message when adding to the design pattern csvs without need for PR revision. 
+
+# Mar.07
+
+I was able to finally make the pmo.json file by getting ``./run.sh make prepare_release`` to run by hacking the makefile to not  Generate Import Modules
+
+I had previously it normally then I deleted the ``comment on investigation`` class from the mirror/obi.owl file, the seed.txt file and the ontology.
+
+Then in the make file I commented out the lines:
+
+```
+#imports/%_import.owl: mirror/%.owl imports/%_terms_combined.txt
+#	$(ROBOT) extract -i $< -T imports/$*_terms_combined.txt --method BOT \
+		 annotate --ontology-iri $(ONTBASE)/$@ --version-iri $(ONTBASE)/releases/$(TODAY)/$@ --output $@
+#.PRECIOUS: imports/%_import.owl
+```
+
+which were importing the latest versions of the ``https://raw.githubusercontent.com/obi-ontology/obi/v2018-08-27/obi.owl`` files (which was importing the bad ``comment on investigation`` class which was making the build process fail by failing during the ELK reasoning step. All this hacking, allows me to prepare the release which builds the pmo.json file which Matt can use. 
