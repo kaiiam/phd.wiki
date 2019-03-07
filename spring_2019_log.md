@@ -870,3 +870,7 @@ See 'docker run --help'.
 I had to turn docker on for this to work. 
 
 It worked and I now have the newly imported terms showing up in the ontology. 
+
+From pier:
+
+add "templated request, no review required" message when adding to the design pattern csvs without need for PR revision. 
