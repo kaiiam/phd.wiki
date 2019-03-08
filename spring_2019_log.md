@@ -893,3 +893,12 @@ Then in the make file I commented out the lines:
 ```
 
 which were importing the latest versions of the ``https://raw.githubusercontent.com/obi-ontology/obi/v2018-08-27/obi.owl`` files (which was importing the bad ``comment on investigation`` class which was making the build process fail by failing during the ELK reasoning step. All this hacking, allows me to prepare the release which builds the pmo.json file which Matt can use. 
+
+
+Create RDF types for our schema table objects:
+
+runs
+experiment
+samples
+sampling events
+
