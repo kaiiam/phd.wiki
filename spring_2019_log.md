@@ -28,6 +28,7 @@
 [Mar.05](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar05),
 [Mar.06](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar06),
 [Mar.07](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar07),
+[Mar.11](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar11),
 
 
 # Jan.07
@@ -902,4 +903,6 @@ experiment
 samples
 sampling events
 
-# 
+# Mar.11
+
+https://github.com/jakevdp/PythonDataScienceHandbook
