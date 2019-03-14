@@ -910,3 +910,17 @@ https://github.com/jakevdp/PythonDataScienceHandbook
 # Mar.13
 
 [Link my presentation at LBNL](https://drive.google.com/drive/folders/16yg0d8wKHOTDmGtgJx_0wXNg8Nla7LXa)
+
+# Mar.14
+
+[post about owl to json](https://stackoverflow.com/questions/27552368/owl-to-json-converter#29386030)
+
+links to [webVOWL](http://vowl.visualdataweb.org/webvowl.html) trying the OWL2VOWL program. 
+
+``java -jar owl2vowl.jar -file pmo.owl``
+
+getting the error
+
+```
+Exception in thread "main" java.lang.UnsupportedClassVersionError: de/uni_stuttgart/vis/vowl/owl2vowl/ConsoleMain : Unsupported major.minor version 52.0
+```
