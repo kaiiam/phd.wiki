@@ -882,7 +882,7 @@ add "templated request, no review required" message when adding to the design pa
 
 I was able to finally make the pmo.json file by getting ``./run.sh make prepare_release`` to run by hacking the makefile to not  Generate Import Modules
 
-I had previously it normally then I deleted the ``comment on investigation`` class from the mirror/obi.owl file, the seed.txt file and the ontology.
+I had previously it normally then I deleted the ``comment on investigation`` http://purl.obolibrary.org/obo/OBI_0001898 class from the mirror/obi.owl file, the seed.txt file and the ontology.
 
 Then in the make file I commented out the lines:
 
