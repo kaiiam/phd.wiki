@@ -934,6 +934,8 @@ I'm making the schema json objects corresponding to the resource (csv's) in the 
 
 For now I need to establish a "final" template for this (one set of proprietary headers) which we'll use to create the json blobs, so that I can edit the files in .tsv format. 
 
+### headers for schema_tsv_to_json
+
 Here is (for now hopefully) the final version of the headers for the schema_tsv_to_json.py 
 ```
 parameter	rdf type purl label	rdf type purl	pm:searchable	units label	units purl	measurement source purl label	measurement source purl	pm:source category	pm:source url	frictionless type	frictionless format
