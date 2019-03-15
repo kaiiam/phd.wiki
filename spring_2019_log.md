@@ -940,3 +940,34 @@ Here is (for now hopefully) the final version of the headers for the schema_tsv_
 ```
 parameter	rdf type purl label	rdf type purl	pm:searchable	units label	units purl	measurement source purl label	measurement source purl	pm:source category	pm:source url	frictionless type	frictionless format
 ```
+
+
+## Protege entity creation preferences:
+
+Entity IRI:
+
+Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
+
+Followed by: (choose) ``/``
+
+End with: (choose) Auto-generated ID
+
+Entity Label (for use with Auto-generated ID)
+
+(choose) Same as label renderer 
+
+Auto-generated ID:
+
+(choose) Numeric (iterative)
+
+prefix: ``ENVO_``
+
+(no suffix)
+
+Digit count ``8``
+
+Start: ``3,000,000``
+
+End: ``3,100,000``
+
+Probably should check the **Remember last ID between Protege sessions** box
