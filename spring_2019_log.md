@@ -924,3 +924,17 @@ getting the error
 ```
 Exception in thread "main" java.lang.UnsupportedClassVersionError: de/uni_stuttgart/vis/vowl/owl2vowl/ConsoleMain : Unsupported major.minor version 52.0
 ```
+
+Got it to work. made util folder to run this and produce the pmo_owl.json for Matt to pull from. 
+
+
+
+Discussion with Matt:
+I'm making the schema json objects corresponding to the resource (csv's) in the overall data-packages for each project. Matt's script [schema_tsv_to_json.py](https://github.com/hurwitzlab/pm-schemas/blob/master/scripts/schema_tsv_to_json.py) will take in my Schema TSV from stdin and output a Frictionless Data Table Schema JSON template, which I can use to create the json objects to put into the project's (master overall) datapackage.json file. 
+
+For now I need to establish a "final" template for this (one set of proprietary headers) which we'll use to create the json blobs, so that I can edit the files in .tsv format. 
+
+Here is (for now hopefully) the final version of the headers for the schema_tsv_to_json.py 
+```
+parameter	rdf type purl label	rdf type purl	pm:searchable	units label	units purl	measurement source purl label	measurement source purl	pm:source category	pm:source url	frictionless type	frictionless format
+```
