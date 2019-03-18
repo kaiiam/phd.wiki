@@ -971,3 +971,7 @@ Start: ``3,000,000``
 End: ``3,100,000``
 
 Probably should check the **Remember last ID between Protege sessions** box
+
+# Mar.18
+
+remove the ``pm:source category`` from the ontology sheets and add ``measurement source protocol`` which links to the relevant protocol page (when possible). For example: [History of CTD Dissolved Oxygen Measurements during the Hawaii Ocean Time-series (HOT)](http://www.soest.hawaii.edu/HOT_WOCE/oxyhist/contents.html)
