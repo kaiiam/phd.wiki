@@ -975,3 +975,12 @@ Probably should check the **Remember last ID between Protege sessions** box
 # Mar.18
 
 remove the ``pm:source category`` from the ontology sheets and add ``measurement source protocol`` which links to the relevant protocol page (when possible). For example: [History of CTD Dissolved Oxygen Measurements during the Hawaii Ocean Time-series (HOT)](http://www.soest.hawaii.edu/HOT_WOCE/oxyhist/contents.html)
+
+# Mar.19
+
+responding to the [pull request 720](https://github.com/EnvironmentOntology/envo/pull/720/files), I did the following to check it out on my own computer and view it in protege. 
+
+``git checkout issue-719`` to switch to the branch
+
+``git pull origin issue-719`` to pull the changes from the branch to my computer (it's really hard for me to read owl diff files on github). 
+
