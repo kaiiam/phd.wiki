@@ -984,3 +984,14 @@ responding to the [pull request 720](https://github.com/EnvironmentOntology/envo
 
 ``git pull origin issue-719`` to pull the changes from the branch to my computer (it's really hard for me to read owl diff files on github). 
 
+# Mar.21
+
+Creating the OSD datpackage.json
+
+from ``~/Desktop/software/planet-microbe-datapackages/OSD/ontology$``
+I ran:
+
+```
+cat osd.tsv | ../../../pm-schemas/scripts/schema_tsv_to_json.py > ../datapackage.json
+```
+
