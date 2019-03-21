@@ -995,3 +995,4 @@ I ran:
 cat osd.tsv | ../../../pm-schemas/scripts/schema_tsv_to_json.py > ../datapackage.json
 ```
 
+Filling in the headers of the datapackage using Matt's example from [here](https://github.com/hurwitzlab/pm-schemas/blob/master/example_data_packages/osd/datapackage.json)
