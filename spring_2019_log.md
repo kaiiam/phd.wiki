@@ -996,3 +996,14 @@ cat osd.tsv | ../../../pm-schemas/scripts/schema_tsv_to_json.py > ../datapackage
 ```
 
 Filling in the headers of the datapackage using Matt's example from [here](https://github.com/hurwitzlab/pm-schemas/blob/master/example_data_packages/osd/datapackage.json)
+
+made some changes to my atom .config file added the following in order to have tabs be 2 spaces in .json files:
+
+```
+".js.source":
+  editor:
+    tabLength: 2
+```
+
+Read more about https://frictionlessdata.io/ 
+
