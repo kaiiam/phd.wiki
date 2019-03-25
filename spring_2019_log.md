@@ -1007,3 +1007,17 @@ made some changes to my atom .config file added the following in order to have t
 
 Read more about https://frictionlessdata.io/ 
 
+# Mar.25
+
+create new SSH key:
+
+``mkdir .ssh``
+
+``ssh-keygen``
+
+``pbcopy < ~/.ssh/id_rsa.pub``
+
+go to https://github.com/settings/keys
+
+``new SSH key`` paste the key into the main box (and add a title).
+
