@@ -1042,3 +1042,12 @@ Host hpc
 Hostname hpc.arizona.edu
 User <NetID>
 ```
+
+### bash_completion on mac
+
+brew install bash-completion
+
+### Setting remote for github fork
+
+Post on [configuring-a-remote-for-a-fork](https://help.github.com/en/articles/configuring-a-remote-for-a-fork)
+
