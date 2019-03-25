@@ -1009,15 +1009,36 @@ Read more about https://frictionlessdata.io/
 
 # Mar.25
 
-create new SSH key:
+### create new SSH key:
 
-``mkdir .ssh``
+``cd``
 
-``ssh-keygen``
+if you don't have a .ssh create one ``mkdir .ssh``
 
-``pbcopy < ~/.ssh/id_rsa.pub``
+``ssh-keygen`` run keygen to generate a public key
+
+``pbcopy < ~/.ssh/id_rsa.pub`` copy the public key to the buffer (mac) otherwise cat it out. 
 
 go to https://github.com/settings/keys
 
 ``new SSH key`` paste the key into the main box (and add a title).
 
+
+
+### Connect to UA hpc
+
+``pbcopy < ~/.ssh/id_rsa.pub``
+
+``vi ~/.ssh/authorized_keys`` add the line of text from the 'id_rsa.pub.'  
+
+If the file does not exist, create it.  Ensure that the permissions on the file are 600 ('chmod 600').
+
+ssh <NetID>@hpc.arizona.edu
+
+In your local terminal, open '~/.ssh/config' and add the following lines:
+
+```
+Host hpc
+Hostname hpc.arizona.edu
+User <NetID>
+```
