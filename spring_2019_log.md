@@ -1051,3 +1051,6 @@ brew install bash-completion
 
 Post on [configuring-a-remote-for-a-fork](https://help.github.com/en/articles/configuring-a-remote-for-a-fork)
 
+### UA VPN
+
+[link to doccumentation about how to download and install](https://it.arizona.edu/documentation/ua-vpn-download-and-installation-instructions-macs)
