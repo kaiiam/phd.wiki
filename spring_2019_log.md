@@ -1054,3 +1054,24 @@ Post on [configuring-a-remote-for-a-fork](https://help.github.com/en/articles/co
 ### UA VPN
 
 [link to doccumentation about how to download and install](https://it.arizona.edu/documentation/ua-vpn-download-and-installation-instructions-macs)
+
+# Mar.26
+
+example better way of printing strings in pythong (right justify) based on War.py hw asg
+
+```
+a = 'ab'
+print('{:>3}'.format(a))
+```
+will print `` ab``
+
+can also use an idex into a list:
+
+```
+vals = ['2','3','4']
+vals.index('3')
+```
+prints 1 (the 1th position in the list) could have used this instead of a dict for the card values. 
+
+
+instead of ``while len(deck) > 0:`` more pythonic to do ``while deck:``
