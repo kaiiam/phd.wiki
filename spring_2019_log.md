@@ -1075,3 +1075,7 @@ prints 1 (the 1th position in the list) could have used this instead of a dict f
 
 
 instead of ``while len(deck) > 0:`` more pythonic to do ``while deck:``
+
+regex:
+
+can also write ``print(re.match('\d{1,4}', '1234567890'))`` as ``print(re.search('^\d{1,4}', '1234567890'))``
