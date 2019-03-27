@@ -1079,3 +1079,14 @@ instead of ``while len(deck) > 0:`` more pythonic to do ``while deck:``
 regex:
 
 can also write ``print(re.match('\d{1,4}', '1234567890'))`` as ``print(re.search('^\d{1,4}', '1234567890'))``
+
+
+# Mar.27
+
+1:1 Meeting with Bonnie:
+
+Follow up from LBNL presentation there is scope based on need for an ontology biome term suggestion/annotation tool, people form KBASE/JGI say. Hence it would be presumably low hanging fruit for me to develop in conjunction with the creation of the EBI biome terms. Bonnie strongly suggestes kmer (information theory) based approaches are superior to protein clustring/ orf annotation. Workflow where we'd suggest a biome annotation term for new WGS metagenomic data. I could rework the setup idea from Tax-E interm of the curration of starting biomes. Bonnie suggests I use Libra or at least the cosine similarty of kmer frequencies. I could potentially have centroids of "canonical" metagenomes representing an ontology biome term, against which new metagenomes are computed all vs all, which we'd assign to a group by it's greatest cosine similarity. Bonnie suggests we could perhaps have a first small proof of concept paper, then perhaps try to shoot for a second larger higher impact paper using all of ebi to train and a bunch of metagenomes from NMDC: JGI whichever source we can access. Implement everything as a pm (or later kbase workflow). 
+
+I need figure out how I could use the cosine similarity of kmer frequencies to develop ml model. Perhaps using a mash index for the first step of all vs all comparison, then using libre libre on the result from mash and suggest ontology terms. Start with just using libra on a small number of datasets. New project idea for the summer. 
+
+ 
