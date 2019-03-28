@@ -1114,3 +1114,7 @@ trying to install java 8 from here: https://java.com/en/download/ did it didn't 
 trying [java sdk](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (I think this is what solved the issue last time) now when I source the bashprofile I don't get the error. but the java script isn't working. try restarting the computer?
 
 The latter java sdk link fixed the issue, I was getting a different error as I hadn't ran the make prepare_release step which creates the file my mini java pipeline takes as input (which was the error I was getting). 
+
+# Mar.28
+
+solved the pandoc pdflatex issue by running ``brew cask install basictex``
