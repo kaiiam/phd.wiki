@@ -1095,3 +1095,21 @@ I need figure out how I could use the cosine similarity of kmer frequencies to d
 
 to managae ontologies via ODK see this [ontology-development-kit](https://github.com/INCATools/ontology-development-kit) repo. Clone it then ``docker pull obolibrary/odkfull`` On a mac it just works, for example running the makefile for pmo. This container included robot and owltools. 
 
+### java
+
+download latest Java SE from [here](https://www.oracle.com/technetwork/java/javase/downloads/index.html) didn't seem to work alone to run the java script in pmo
+
+tried ``brew cask install java``
+
+on my previous computer I had the following in my .bash_profile
+
+```
+#Java
+export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
+```
+when I source the bashprofile I get ``Unable to find any JVMs matching version "1.8".``
+
+trying to install java 8 from here: https://java.com/en/download/ did it didn't fix the issue. 
+
+trying [java sdk](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (I think this is what solved the issue last time) now when I source the bashprofile I don't get the error. but the java script isn't working. try restarting the computer?
+
