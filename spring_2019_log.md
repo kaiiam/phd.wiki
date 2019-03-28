@@ -1089,3 +1089,9 @@ Follow up from LBNL presentation there is scope based on need for an ontology bi
 
 I need figure out how I could use the cosine similarity of kmer frequencies to develop ml model. Perhaps using a mash index for the first step of all vs all comparison, then using libre libre on the result from mash and suggest ontology terms. Start with just using libra on a small number of datasets. New project idea for the summer.  [Libra: scalable k-mer–based tool for massive all-vs-all metagenome comparisons](https://academic.oup.com/gigascience/article/8/2/giy165/5266304)
  
+[Raskin scholarship](https://www.esipfed.org/get-involved/student-opportunities/raskin-scholarship)
+
+### ODK and docker
+
+to managae ontologies via ODK see this [ontology-development-kit](https://github.com/INCATools/ontology-development-kit) repo. Clone it then ``docker pull obolibrary/odkfull`` On a mac it just works, for example running the makefile for pmo. This container included robot and owltools. 
+
