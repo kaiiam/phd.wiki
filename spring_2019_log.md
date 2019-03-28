@@ -1117,4 +1117,10 @@ The latter java sdk link fixed the issue, I was getting a different error as I h
 
 # Mar.28
 
-solved the pandoc pdflatex issue by running ``brew cask install basictex``
+solved the pandoc pdflatex issue 
+
+```
+pdflatex not found. Please select a different --pdf-engine or install pdflatex pandoc
+```
+
+by running ``brew cask install basictex``
