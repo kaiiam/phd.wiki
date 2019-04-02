@@ -1144,3 +1144,7 @@ tried ``git push`` and it told me push as:
 ``git push --set-upstream origin kaiiam-patch-1-1``
 
 back on github pr page I clicked ``Re-request review``
+
+# Apr.01 
+
+``jupyter notebook re.ipynb`` to open a jupyter notebook
