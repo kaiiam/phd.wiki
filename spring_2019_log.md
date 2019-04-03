@@ -1163,9 +1163,9 @@ A paper (or papers) could involve:
 
 * tests comparing kmer profile (only) vs kmer profile + frequency in order to cluster and retrieve from the test sets. 
 
-* Determine if we can actually get a signal out of noise based on sequencing type. Set up tests determine the extent to which sequencing platform type affects what is retrieved. For example set up a test in which we choose a couple of biomes in which for the same biome annotation for which we have data that was sequenced with different platforms to see if we get clusters based on biome or just by sequencing type. 
+* Determine if we can actually get a signal out of noise based on sequencing type. Set up tests determine the extent to which sequencing platform type affects what is retrieved. For example set up a test in which we choose a couple of biomes which each been sequnced on two seperate platforms, to see if we retrieve clusters based on biome or just by sequencing type. 
 
-* Determination if kmer profile and or frequency methods work for amplicon data as well (I'm not certain it will be as clearn considering the large variation in amplicon types 16S vs 18S, variable regions etc. would we need seperate models for 16 and 18S? 
+* Determine if kmer profile and or frequency methods work for amplicon data as well (I'm not certain it will be as clearn considering the large variation in amplicon types 16S vs 18S, variable regions etc. would we need seperate models for 16 and 18S? 
 
 * We could maybe also look into the related question of the comparison biome classification based on kmers, 16s Taxonomic annotations and Functional annotations. Do we get different results is one method faster ... . Or to try some actual machine learning methods to cluster the biomes ... . 
 
