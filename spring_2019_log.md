@@ -1148,3 +1148,37 @@ back on github pr page I clicked ``Re-request review``
 # Apr.01 
 
 ``jupyter notebook re.ipynb`` to open a jupyter notebook
+
+# Apr.03
+
+Meeting with Alise:
+
+Check with Chris / Elisha + perhaps someone from NCBI and or EBI to determine if the retrieval and annotation of biomes is truly of scope. 
+
+First pass at the project: Build a test dataset from EBI with the biome terms. Use a kmer-based method like SIMCA to calculate distances, cluster the biomes by distance and check if the clusters match the labels. Try to do this for the summer. I could also try to use libra or the distance derived therefrom to get the distances. Drawing form Alise's work on her review investigating if kmers correspond to beta-diversity, her work suggest it maybe does at least for Jaccard-Distance, we try to optimize a method from which we can retrieve the distances from a new sample to an existing matrix built from the test set. We'd filter the test set's kmers down to remove redundant kmers to make it run faster. Using a tool like MASH (I believe) only takes kmer profiles into account, not frequencies as does Libra. Hence, we'd need to test how both methods work to retrieve biome-metagenomes at various hierarchical depth levels. We'd want to explore if it's possible to retrieve and cluster based only on kmer profiles instead of frequences, as that would significanly decrease computation time. If we used long kmers ~20bp, their profiles may function similarly to beta diversity using a Jaccard-Distance which only deals with presence/absence data. Comparing Libra's cosine-similarity based approach with a Jaccard-like kmer profile based approach makes a lot of sense thematically form my comprehensive exam as to really leverage Dr. Jana U'Ren and Dr. Clay Morrison's expertise and draw them into a deeper comparison. 
+
+A paper (or papers) could involve:
+
+* A final pipeline putting in all together, allowing for either automated (lower biome-taxonomic resolution) legacy dataset annotation, or to help suggest biome-annotation terms to users, perhaps as a tool plugged into EBI. 
+
+* tests comparing kmer profile (only) vs kmer profile + frequency in order to cluster and retrieve from the test sets. 
+
+* Determine if we can actually get a signal out of noise based on sequencing type. Set up tests determine the extent to which sequencing platform type affects what is retrieved. For example set up a test in which we choose a couple of biomes in which for the same biome annotation for which we have data that was sequenced with different platforms to see if we get clusters based on biome or just by sequencing type. 
+
+* Determination if kmer profile and or frequency methods work for amplicon data as well (I'm not certain it will be as clearn considering the large variation in amplicon types 16S vs 18S, variable regions etc. would we need seperate models for 16 and 18S? 
+
+* We could maybe also look into the related question of the comparison biome classification based on kmers, 16s Taxonomic annotations and Functional annotations. Do we get different results is one method faster ... . Or to try some actual machine learning methods to cluster the biomes ... . 
+
+**Pipeline:**
+
+0) users upload metagenome(s)
+
+1) Use [PARTIE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860118/) to seperate amplicon and WGS data. 
+
+2a) if Amplicon   proceed with Amplicon dataset       2b) if WGS proceed with WGS dataset
+
+3) compute kmer distance for new sample 
+
+4) compare new distance to precomputed SIMCA or libra distance matrix and retrieve closest matching cluster(s) 
+
+5) prompt user with suggested annotation term, (or list if multiple from different clusters), while displaying it in context within the ENVO biome hierarchy. The user could then accept the suggested term or search the hierarchy starting at the suggested one to find an appropriate one. If no appropriate term exists there could be a button which links to the ENVO issue tracker helping to automate the creation of a message for the creation of  term request. 
