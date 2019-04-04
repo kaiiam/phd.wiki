@@ -1186,3 +1186,12 @@ A paper (or papers) could involve:
 # apr.04
 
 [Jeff Oliver learn-r](https://github.com/jcoliver/learn-r)
+
+read the GNU make documentation to try and better understand all that can be done with make. 
+
+For Biosys hw 12-unclustered-proteins:
+
+parse line by line
+use regex make a capture group could use re.search  want the >gi|
+datastruct to hold what clustered use a dict? perhaps set is better.
+
