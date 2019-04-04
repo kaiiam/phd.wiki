@@ -1182,3 +1182,7 @@ A paper (or papers) could involve:
 4) compare new distance to precomputed SIMCA or libra distance matrix and retrieve closest matching cluster(s) 
 
 5) prompt user with suggested annotation term, (or list if multiple from different clusters), while displaying it in context within the ENVO biome hierarchy. The user could then accept the suggested term or search the hierarchy starting at the suggested one to find an appropriate one. If no appropriate term exists there could be a button which links to the ENVO issue tracker helping to automate the creation of a message for the creation of  term request. 
+
+# apr.04
+
+[Jeff Oliver learn-r](https://github.com/jcoliver/learn-r)
