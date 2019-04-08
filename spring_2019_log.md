@@ -1195,3 +1195,6 @@ parse line by line
 use regex make a capture group could use re.search  want the >gi|
 datastruct to hold what clustered use a dict? perhaps set is better.
 
+# apr.08
+
+[Amazon continuum metagenomes paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/2049-2618-2-17) perhaps Alise and I can do something with this. 
