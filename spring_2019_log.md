@@ -1198,3 +1198,50 @@ datastruct to hold what clustered use a dict? perhaps set is better.
 # apr.08
 
 [Amazon continuum metagenomes paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/2049-2618-2-17) perhaps Alise and I can do something with this. 
+
+
+# apl.09
+
+## 1st talk AquaDiv
+
+make use of Joyce to select for ontologies talk to the guy. Germany. Talked to them and send email. 
+
+
+## 2nd talk EDMED
+
+(talk to her as well Spanish woman working in Ireland)
+
+search env data from edmed.seadatanet.org
+
+have their Data catologue maping vocap
+
+using schema.org
+
+## 3rd talk Ontogeonous
+
+ontology for geoscienes. Alizia Mantovani
+
+makes use of SWEET, and GeoSciML
+
+how do they map between their ontology and database?
+
+uses [CGI vocabularies](http://www.cgi-iugs.org/tech_collaboration/geoscience_terminology_working_group.html)
+
+
+## Geosciences knowledge management
+
+GFZ helmholtz centre potsdam
+
+uses the Semantic Network Ontology (is this the same as the semantic sensor network ontology?) Loos like it as well as using SWEET.
+
+
+## semantic challanges facing Ai appliations in Earth Geosciences
+Stephan Richards, minerva intelligence in Vancouver BC.
+
+how to use human obs in AI appliations
+
+built on HILUCS from the INSPIRE vocabulary. (which is maybe connected to the CGI vocabularies from the questions?)
+
+## Ont based reasoning and AI
+
+also from minerva intelligence in Vancouver BC.
