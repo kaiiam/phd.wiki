@@ -1245,3 +1245,13 @@ built on HILUCS from the INSPIRE vocabulary. (which is maybe connected to the CG
 ## Ont based reasoning and AI
 
 also from minerva intelligence in Vancouver BC.
+
+# apr.10
+
+Notes from Pier:
+
+[Mseqs2](https://github.com/soedinglab/MMseqs2) repo to checkout maybe useful for clustering/retrieval of metagenomes (maybe). 
+
+He believes there is a rational for the retrieval of ontology terms idea, it would help encourage people to annotate at deeper hierarchical levels be less sloppy (epipelagic instead of marine biome). Also good for people dealing with their center's or collaborators data of which they aren't sure about. Could maybe even turn it around and suggest ontology terms for things which don't cluster well, could be a new type of marine biome. 
+
+Biomes: make a sublcass of biome (for now) like microbial biome, with relation to PCO:microbial community. Some editors notes about the semantics of biome the issues therein etc microbial adaptation vs just habitation. Have all the ebi biome classes be subclasses thereof. 
