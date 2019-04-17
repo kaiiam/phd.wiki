@@ -1259,3 +1259,13 @@ Biomes: make a sublcass of biome (for now) like microbial biome, with relation t
 # apr.17
 
 jellyfish Kraken centrifuge. Matt thinks the kmer based retrieval should work. 
+
+### From chris:
+
+stuff he's up to today: trying to integrate the semantics from a bunch of systems for samples and specimens [Extensible standardized representation of samples in RDF and JSON-LD](https://docs.google.com/document/d/1ExjXV5Y42SwH18cV91C9NbWkHooNjPpwL960lbT6eZ4/edit)
+
+[“Standards” for sample information](https://docs.google.com/presentation/d/1j2uRZ8aAQImgmcJ6MkNKtrzAi7QSY-mJd5jWWGjjR98/edit#slide=id.g265a3b0a90_0_38)
+
+[International Geo Sample Number IGSN](https://github.com/IGSN/metadata/wiki)
+
+[Experimental-OBO-Core](https://github.com/OBOFoundry/Experimental-OBO-Core)
