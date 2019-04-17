@@ -1255,3 +1255,7 @@ Notes from Pier:
 He believes there is a rational for the retrieval of ontology terms idea, it would help encourage people to annotate at deeper hierarchical levels be less sloppy (epipelagic instead of marine biome). Also good for people dealing with their center's or collaborators data of which they aren't sure about. Could maybe even turn it around and suggest ontology terms for things which don't cluster well, could be a new type of marine biome. 
 
 Biomes: make a sublcass of biome (for now) like microbial biome, with relation to PCO:microbial community. Some editors notes about the semantics of biome the issues therein etc microbial adaptation vs just habitation. Have all the ebi biome classes be subclasses thereof. 
+
+# apr.17
+
+jellyfish Kraken centrifuge. Matt thinks the kmer based retrieval should work. 
