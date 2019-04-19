@@ -1,8 +1,8 @@
-[GO daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
-
 Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
-First on github start an issue, then get an issue number from example 666
+1) Start or address an issue on github , 
+
+then get an issue number from example 666
 
 Next checkout a branch corresponding to that issue. 
 ``git checkout -b issue-666``
