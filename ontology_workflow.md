@@ -1,61 +1,39 @@
 Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
-1) Start or address an issue on github , 
+1) Start or address an [issue on envo github](https://github.com/environmentontology/envo/issues) 
 
-then get an issue number from example 666
+e.g. ``issue 666``
 
-Next checkout a branch corresponding to that issue. 
+2) checkout a branch corresponding to that issue. 
+
 ``git checkout -b issue-666``
 
-workflow for patterns
-run this to change the line formatting from unix to CRLF
-``./unix2dos.sh ../modules/chemical_concentration.csv``
+3) Make changes
 
-commit/add a file (all files staged to commit) with a message
-``git commit -am 'added utility to convert files form unix line format to CRLF'``
+4) Add/commit changes (-a for all files staged to commit) with a message
 
-push my branch of an issue to origin to create a pull request 
+``git commit -am 'Add utility to convert file format fixes #666'``
+
+5) Push branch to origin to create a pull request 
+
 ``git push origin issue-666``
 
-Finally on github an editor can view the pull request and if the build checks and everything is ok:
+6) Switch from branch back to master
+
+``git checkout master``
+
+7) On [envo pull requests page](https://github.com/environmentontology/envo/pulls) editors can view the pull request and check if the build passes.
+
+8) Request reviews of pull request and or make changes as necessary
+
 click ``Merge Pull Request``
 
-``git checkout master``
 
-To delete the branch:
+9) Delete the branch
 
-git pull (to get the new origin with the merged branch. 
+``git pull`` (to get the new origin with the merged branch. 
 
-git branch -d issue-674
-
-
-
-# git workflow again:
-
-``git checkout -b issue-686``
-
-do stuff to a file (or more)
-
-``git commit -am 'fixes #686'`` **DON'T FORGET TO do the fixes!!!**
-
-``git push origin issue-686``
-
-``git checkout master``
-
-On github: 
-
-compare pull-request (in yellow) -> create pull request 
-
-wait for checks
-
-merge pull request -> confirm merge
-
-delete branch
+``git branch -d issue-666``
 
 
 
-# make
-
-``make modules/ebi_biomes.owl``
-
-``sudo ./run.sh make all_modules``
