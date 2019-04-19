@@ -1,5 +1,9 @@
 Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
+0) Make sure you're up to date
+
+``git pull``
+
 1) Start or address an [issue on envo github](https://github.com/environmentontology/envo/issues) 
 
 e.g. ``issue 666``
