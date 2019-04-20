@@ -22,9 +22,9 @@ e.g. ``issue 666``
 
 ``git push origin issue-666``
 
-6) Switch from branch back to master
+6) On [envo pull requests page](https://github.com/environmentontology/envo/pulls)
+click on ``Compare and Create Pull Request``
 
-``git checkout master``
 
 7) On [envo pull requests page](https://github.com/environmentontology/envo/pulls) editors can view the pull request and check if the build passes.
 
@@ -32,8 +32,11 @@ e.g. ``issue 666``
 
 click ``Merge Pull Request``
 
+9) Switch from branch back to master
 
-9) Delete the branch
+``git checkout master``
+
+10) Delete the branch after the changes are merged
 
 ``git pull`` (to get the new origin with the merged branch. 
 
