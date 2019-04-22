@@ -52,6 +52,6 @@ click ``Merge Pull Request``
 
 commit 
 
-git push --set-upstream origin issue-721
+git push --set-upstream origin issue-666
 
 
