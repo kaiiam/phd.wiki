@@ -44,3 +44,14 @@ click ``Merge Pull Request``
 
 
 
+# Update PR
+
+``git checkout issue-666``
+
+* Make changes
+
+commit 
+
+git push --set-upstream origin issue-721
+
+
