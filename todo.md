@@ -1,8 +1,8 @@
 # Short Term
 
-* Read NMDC grant form bonnie + other papers 
+* make Hot-delong datapackage
 
-* Check out Ramona's resources and try to remake the schema making proper use of occurents and continuants. 
+* Read NMDC grant form bonnie + other papers 
 
 * check out [Matt's pm repo](https://github.com/hurwitzlab/pm-schemas)
 
