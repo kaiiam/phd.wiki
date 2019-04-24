@@ -1286,6 +1286,6 @@ See this post about [Topic Modeling with Gensim (Python)](https://www.machinelea
 
 [Here is another one that's even simpler](https://www.analyticsvidhya.com/blog/2016/08/beginners-guide-to-topic-modeling-in-python/). I think starting with this maybe easiest. 
 
-Here is the [Original gensim site](https://radimrehurek.com/gensim/models/ldamodel.html) and [homepage](https://radimrehurek.com/gensim/)
+Here is the [Original gensim site](https://radimrehurek.com/gensim/models/ldamodel.html) and [homepage](https://radimrehurek.com/gensim/) as well as their [github page](https://github.com/rare-technologies/gensim) which also has links to getting started and tutorials which would be good to start with. 
 
 [Here is an older one from 2016](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/topic_modeling_Gensim.ipynb)
