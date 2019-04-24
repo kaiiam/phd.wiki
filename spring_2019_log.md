@@ -1269,3 +1269,23 @@ stuff he's up to today: trying to integrate the semantics from a bunch of system
 [International Geo Sample Number IGSN](https://github.com/IGSN/metadata/wiki)
 
 [Experimental-OBO-Core](https://github.com/OBOFoundry/Experimental-OBO-Core)
+
+# apr.23
+
+LDA
+
+We had discussed using LDA to do topic modeling of genes from metagenomes. There are some good metagenomic datasets have lots of accompanying environmental metadata, some of which exist along an ecological gradient. Typically ecologists would do something like a principal coordinant analysis to see how the sites ordinate relative to one another based on their metadata.
+
+I was thinking of trying to do both on the same data and comparing the relative distances between samples. Comparing how the DNA as a bag of genes LDA ordinates in the topics space as well as how the samples ordinate in ecological metadata space. 
+
+Resources: [great video](https://www.youtube.com/watch?v=3mHy4OSyRf0) explaining LDA
+
+[Python implemetation of LDA](https://towardsdatascience.com/topic-modeling-and-latent-dirichlet-allocation-in-python-9bf156893c24) which I think I could get working realtively quickly see the author's code [here](https://github.com/susanli2016/NLP-with-Python/blob/master/LDA_news_headlines.ipynb). From May 2018.
+
+See this post about [Topic Modeling with Gensim (Python)](https://www.machinelearningplus.com/nlp/topic-modeling-gensim-python/) for a bit more sophisticated implementation including topic visulalization and Mallet Model for cleaner topics. Perhaps try this one after? 
+
+[Here is another one that's even simpler](https://www.analyticsvidhya.com/blog/2016/08/beginners-guide-to-topic-modeling-in-python/). I think starting with this maybe easiest. 
+
+Here is the [Original gensim site](https://radimrehurek.com/gensim/models/ldamodel.html)
+
+[Here is an older one from 2016](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/topic_modeling_Gensim.ipynb)
