@@ -1294,3 +1294,6 @@ Here is the [Original gensim site](https://radimrehurek.com/gensim/models/ldamod
 
 [Malaspina project site](http://www.expedicionmalaspina.es/) and [publication](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lob.10008)
 
+# may.02
+
+From Alise Illyong's [Biospectra](https://docs.google.com/document/d/1ohmx6jgNFwWY86o1XAySHFkk1Qv_mKj3_3zksmYLTLA/edit?ts=5cca40ee) writeup. Probably not useful for what I want to do, go with [simka](https://github.com/GATB/simka) instead. 
