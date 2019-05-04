@@ -1315,3 +1315,13 @@ First pass could manually get biome samples like with TaxE, for future iteration
 Would be good to test how well it performs at different hierarchical levels soil vs marine vs human etc vs within marine hierarchy like I did for taxe. Also test how well it does when the samples are from different sequencing technologies illunina only vs mix of technologies. Also test the use of different ecological distance metrics jaccard vs bray curtis. Maybe also test different clustering methods to retrieve from the clusters centroids is the first way I can think of but look into this I'm sure this exists.
 
 If these initial tests don't seem to pan out, ditch the idea and move on. If all this works then we'd consider writing our own version which selects only subsets of kmers (statistically determined to be relevant) to speed things up, final version would have the precomputed kmer spectra and for a new metagenome it would simply be a matter of scanning for those kmers and calculating a distance.
+
+# may.04
+
+[A call for standardized classification of metagenome projects](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2010.02270.x) paper which describes the original metagenomes ontology which both the EBI and JGI use for their metagenomes. This is effectively what I'm ontologizing (rather than just ebi). But I need to to find an updated list of these terms if it exists the http://www.genomesonline.org/pdf/MetagenomesOntology.pdf link is down.
+
+Citation for JGI IMG: [IMG/M: a data management and analysissystem for metagenomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2238950/)
+
+should also cite [FOAM (Functional Ontology Assignments for Metagenomes): a Hidden Markov Model (HMM) database with environmental focus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4231724/) for ch2 work, similar thing that's been done. Probably also cite this paper [](https://www.sciencedirect.com/science/article/pii/S1369848607000453)
+
+Should cite this for ch1 for similar projects to PM http://metagenomesonline.org/
