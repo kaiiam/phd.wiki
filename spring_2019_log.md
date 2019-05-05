@@ -1318,9 +1318,11 @@ If these initial tests don't seem to pan out, ditch the idea and move on. If all
 
 # may.04
 
-[A call for standardized classification of metagenome projects](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2010.02270.x) paper which describes the original metagenomes ontology which both the EBI and JGI use for their metagenomes. This is effectively what I'm ontologizing (rather than just ebi). But I need to to find an updated list of these terms if it exists the http://www.genomesonline.org/pdf/MetagenomesOntology.pdf link is down.
+[A call for standardized classification of metagenome projects](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2010.02270.x) paper which describes the original metagenomes ontology which both the EBI and JGI use for their metagenomes. This is effectively what I'm ontologizing (rather than just ebi). But I need to to find an updated list of these terms if it exists the http://www.genomesonline.org/pdf/MetagenomesOntology.pdf link is down. I found this [GOLD Ecosystems Tree View](https://gold.jgi.doe.gov/cgi-bin/GOLD/bin/distribution#Classification) however it takes forever to load. 
 
-Citation for JGI IMG: [IMG/M: a data management and analysissystem for metagenomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2238950/)
+Citation for JGI IMG: [IMG/M: a data management and analysissystem for metagenomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2238950/). Newer paper for GOLD: [Genomes OnLine database (GOLD) v.7: updates and new features](https://academic.oup.com/nar/article/47/D1/D649/5144132)
+
+
 
 should also cite [FOAM (Functional Ontology Assignments for Metagenomes): a Hidden Markov Model (HMM) database with environmental focus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4231724/) for ch2 work, similar thing that's been done. Probably also cite this paper [](https://www.sciencedirect.com/science/article/pii/S1369848607000453)
 
