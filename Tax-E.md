@@ -19,3 +19,6 @@ From this are we to understand that an environmental zone, subclass of an immate
 2) Can I use the ``part of`` relation defined in the robot template intended for ``environmental system`` to add an axiom for zones for example in the case of adding ``part of some `` [freshwater littoral zone](http://purl.obolibrary.org/obo/ENVO_01000409) to the EBI axiom: ``root > Environmental > Aquatic > Freshwater > Lentic > Littoral zone`` 
 
 3) If yes to #2, create ENVO zone term for ``Limnetic zone`` see [wiki page](https://en.wikipedia.org/wiki/Limnetic_zone)
+
+3) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
+
