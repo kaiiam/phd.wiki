@@ -39,3 +39,11 @@ Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODO
 8) aquaculture
 
 Is it ok to use FOODON [aquaculture](http://purl.obolibrary.org/obo/FOODON_03520111) as it's a subclass of geographic places and regions (subclass of material entity)?
+
+9) Diffuse flow
+
+According to this [article](https://www.tos.org/oceanography/article/diffuse-flow-on-and-around-hydrothermal-vents-at-mid-ocean-ridges):
+
+>  “Diffuse flow” is a catchall term to describe low-temperature (< 0.2° to ~ 100°C) fluids that slowly discharge through sulfide mounds, fractured lava flows, and assemblages of bacterial mats and macrofauna. Diffuse-flow fluids are generally mixtures of cold seawater and either magmatically heated fluids, conductively heated seawater, or both. 
+
+Will probably need to add a term for diffuse flow to envo, and link it to EBI ``Diffuse flow``. 
