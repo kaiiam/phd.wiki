@@ -27,3 +27,7 @@ From this are we to understand that an environmental zone, subclass of an immate
 > Microbialites are “organosedimentary deposits that have accreted as a result of a benthic microbial community trapping and binding detrital sediment and/or forming the locus of mineral precipitation” (Burne and Moore, 1987, pp. 241–242). 
 
 Maybe this can be a subclass of [mass of biological material](http://purl.obolibrary.org/obo/ENVO_01000549) and maybe move [stromatolite mat](http://purl.obolibrary.org/obo/ENVO_00002157) as subclass and give it a definition  (currently missing one). Maybe add sister class ``thrombolites`` as well. 
+
+6) bog
+
+have mire and peatland and types of bogs but the hierarchy isn't clear. see [wiki bog page](https://en.wikipedia.org/wiki/Bog) [iucn-uk-peatland](http://www.iucn-uk-peatlandprogramme.org/sites/www.iucn-uk-peatlandprogramme.org/files/1-10%20Peatland%20Briefings%20-%205th%20November%202014.pdf) as well as [Soros funded Central European University page on bogs](http://www.personal.ceu.hu/students/03/nature_conservation/wwddetail/Types_classif.html)
