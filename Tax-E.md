@@ -20,5 +20,10 @@ From this are we to understand that an environmental zone, subclass of an immate
 
 3) If yes to #2, create ENVO zone term for ``Limnetic zone`` see [wiki page](https://en.wikipedia.org/wiki/Limnetic_zone)
 
-3) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
+4) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
 
+5) create envo microbialite see [wiki](https://en.wikipedia.org/wiki/Microbialite) or better this definition [from here](https://link.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_196) 
+
+> Microbialites are “organosedimentary deposits that have accreted as a result of a benthic microbial community trapping and binding detrital sediment and/or forming the locus of mineral precipitation” (Burne and Moore, 1987, pp. 241–242). 
+
+Maybe this can be a subclass of [mass of biological material](http://purl.obolibrary.org/obo/ENVO_01000549) and maybe move [stromatolite mat](http://purl.obolibrary.org/obo/ENVO_00002157) as subclass and give it a definition  (currently missing one). Maybe add sister class ``thrombolites`` as well. 
