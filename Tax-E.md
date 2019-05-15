@@ -31,3 +31,7 @@ Maybe this can be a subclass of [mass of biological material](http://purl.obolib
 6) bog
 
 have mire and peatland and types of bogs but the hierarchy isn't clear. see [wiki bog page](https://en.wikipedia.org/wiki/Bog) [iucn-uk-peatland](http://www.iucn-uk-peatlandprogramme.org/sites/www.iucn-uk-peatlandprogramme.org/files/1-10%20Peatland%20Briefings%20-%205th%20November%202014.pdf) as well as [Soros funded Central European University page on bogs](http://www.personal.ceu.hu/students/03/nature_conservation/wwddetail/Types_classif.html). As well as the [wiki mire page](https://en.wikipedia.org/wiki/Mire)
+
+7) Chlorinated (drinking water)
+
+Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODON_03301647), however that's less specific (could be any type of treatment). Should we perhaps create a foodon class for chlorinated water, or perhaps a pato quality for chemically treated with subclass chlorinated? 
