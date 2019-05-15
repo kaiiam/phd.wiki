@@ -35,3 +35,7 @@ have mire and peatland and types of bogs but the hierarchy isn't clear. see [wik
 7) Chlorinated (drinking water)
 
 Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODON_03301647), however that's less specific (could be any type of treatment). Should we perhaps create a foodon class for chlorinated water, or perhaps a pato quality for chemically treated with subclass chlorinated? 
+
+8) aquaculture
+
+Is it ok to use FOODON [aquaculture](http://purl.obolibrary.org/obo/FOODON_03520111) as it's a subclass of geographic places and regions (subclass of material entity)?
