@@ -63,3 +63,8 @@ The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has ex
 **ISSUE POSTED**
 
 The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
+
+13) athalassic saline lake, epilimnion and hypolimnion 
+
+For the ``athalassic saline lake microbiome`` as well as for the epilimnion and hypolimnion class, I'm making the assumption that this was intended to be in a lake as opposed to more general non-marine saline water bodies. I'm not sure if this is correct the few existing instances of annotated data are of lakes. In principle there could be a non-lake, non-marine saline water body, which isn't also covered by the ``Salt crystallizer pond`` but I guess the chances are low? 
+
