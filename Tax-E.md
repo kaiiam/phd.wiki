@@ -51,3 +51,7 @@ Will probably need to add a term for diffuse flow to envo, and link it to EBI ``
 10) bore hole water
 
 [bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. Add axiom linking to [borehole](http://purl.obolibrary.org/obo/ENVO_00002226) which is also missing a definition. 
+
+11) seamount and submarine volcano
+
+The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but aren't active. Hence I think we should change the exact synonym in seamount away from ``submarine volcano`` and make a new class for it. 
