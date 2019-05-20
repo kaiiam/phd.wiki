@@ -54,7 +54,9 @@ Will probably need to add a term for diffuse flow to envo, and link it to EBI ``
 
 11) seamount and submarine volcano
 
-The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but aren't active. Hence I think we should change the exact synonym in seamount away from ``submarine volcano`` and make a new class for it. 
+**ISSUE POSTED**
+
+The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but (as far as I can tell) aren't active. Should we perhaps change the exact synonym in seamount away from ``submarine volcano`` and make a new ``submarine volcano`` class? 
 
 12) epilimnion and hypolimnion
 
