@@ -58,4 +58,6 @@ The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has ex
 
 12) epilimnion and hypolimnion
 
+**ISSUE POSTED**
+
 The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
