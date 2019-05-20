@@ -47,3 +47,7 @@ According to this [article](https://www.tos.org/oceanography/article/diffuse-flo
 >  “Diffuse flow” is a catchall term to describe low-temperature (< 0.2° to ~ 100°C) fluids that slowly discharge through sulfide mounds, fractured lava flows, and assemblages of bacterial mats and macrofauna. Diffuse-flow fluids are generally mixtures of cold seawater and either magmatically heated fluids, conductively heated seawater, or both. 
 
 Will probably need to add a term for diffuse flow to envo, and link it to EBI ``Diffuse flow``. Maybe as subclass of [hydrothermal fluid](http://purl.obolibrary.org/obo/ENVO_01000134)
+
+10) bore hole water
+
+[bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. 
