@@ -68,3 +68,6 @@ The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypo
 
 For the ``athalassic saline lake microbiome`` as well as for the epilimnion and hypolimnion class, I'm making the assumption that this was intended to be in a lake as opposed to more general non-marine saline water bodies. I'm not sure if this is correct the few existing instances of annotated data are of lakes. In principle there could be a non-lake, non-marine saline water body, which isn't also covered by the ``Salt crystallizer pond`` but I guess the chances are low? 
 
+14) Non-marine Saline and Alkaline > Saline > Thalassic
+
+A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](http://purl.obolibrary.org/obo/ENVO_00000038) is the obvious example, however, they are probably more such of environments and perhaps a term describing such broader set of environments is in order. 
