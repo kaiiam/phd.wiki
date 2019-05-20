@@ -50,4 +50,4 @@ Will probably need to add a term for diffuse flow to envo, and link it to EBI ``
 
 10) bore hole water
 
-[bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. 
+[bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. Add axiom linking to [borehole](http://purl.obolibrary.org/obo/ENVO_00002226) 
