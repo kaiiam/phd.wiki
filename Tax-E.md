@@ -75,3 +75,8 @@ For the ``athalassic saline lake microbiome`` as well as for the epilimnion and 
 **WORKED INTO SEPARATELY POSTED ISSUE**
 
 A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](http://purl.obolibrary.org/obo/ENVO_00000038) is the obvious example, however, they are probably more such of environments and perhaps a term describing such broader set of environments is in order. 
+
+15) extend logical gaps in term coverage?
+
+I see various examples of where I could help to fill out the hierarchy by creating semantics for missing cases. For example in the ``thermal springs`` hierarchy under the ``Hot (42-90C)`` sub-hierarchy we have classes for ``Acidic``, ``Alkaline`` ``Neutral``, and ``Sediment``. Under the ``Tepid (25-34C)`` sub-hierarchy we only have classes for ``Sediment`` not the others. There are many examples of this throughout. Should I go ahead and fill such gaps? 
+Sediment
