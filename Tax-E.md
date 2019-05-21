@@ -78,5 +78,8 @@ A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](htt
 
 15) extend logical gaps in term coverage?
 
-I see various examples of where I could help to fill out the hierarchy by creating semantics for missing cases. For example in the ``thermal springs`` hierarchy under the ``Hot (42-90C)`` sub-hierarchy we have classes for ``Acidic``, ``Alkaline`` ``Neutral``, and ``Sediment``. Under the ``Tepid (25-34C)`` sub-hierarchy we only have classes for ``Sediment`` not the others. There are many examples of this throughout. Should I go ahead and fill such gaps? 
-Sediment
+I see various examples of where I could help to fill out the hierarchy by creating semantics for missing cases. For example in the ``thermal springs`` hierarchy under the ``Hot (42-90C)`` sub-hierarchy we have classes for ``Acidic``, ``Alkaline`` ``Neutral``, and ``Sediment``. Under the ``Tepid (25-34C)`` sub-hierarchy we only have classes for ``Sediment`` not the others. There are many examples of this throughout. Should I go ahead and fill such gaps? If so should I also add the ``synonym`` and ``EBI Biome Path`` axioms even if they do not yet exist in EBI or GOLD?
+
+16) Deep subsurface
+
+could use the site class [continental subsurface zone](http://purl.obolibrary.org/obo/ENVO_01000942) if it's cool to use the relation ``part of`` a zone like in issue 2. 
