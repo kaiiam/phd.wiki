@@ -83,3 +83,9 @@ I see various examples of where I could help to fill out the hierarchy by creati
 16) Deep subsurface
 
 could use the site class [continental subsurface zone](http://purl.obolibrary.org/obo/ENVO_01000942) if it's cool to use the relation ``part of`` a zone like in issue 2. 
+
+17) Viriome
+
+**SENT TO BONNIE**
+
+In EBI there currently exist three Viriome classes ``root > Environmental > Terrestrial > Soil > Viriome``, ``root > Host-associated > Human > Respiratory system > Pulmonary system > Viriome`` and ``root > Host-associated > Mammals > Respiratory system > Pulmonary system > Viriome`` (no marine or others). You'd think EBI/JGI GOLD would have some systematic way of organizing their omics where you could search just on virome. Unless I'm missing something, as far as I can tell there isn't. Which leads me think that perhaps I could create a bunch of Viriome classes in addition to the regular biomes I'm creating ENVO terms for. Do you know if there is some GSC sanctioned way of differentiating viral from other omics data? In the original Ivanova_et_al-2010-Environmental_Microbiology paper (where this EBI/GOLD classification schema was originally conceived) they talk about working to standardize on community type (e.g. microbial or viral), but I'm unsure if the has actually been done. Perhaps a niche for us to fill, especially with your viral background? 
