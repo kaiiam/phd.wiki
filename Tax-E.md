@@ -124,3 +124,9 @@ https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Di
 https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mollusca:Digestive%20system:Ceca:Uncharacterized
 
 None of which have any associated samples in EBI, however the Mollusca Digestive system:Ceca has an ``Uncharacterized`` in JGI GOLD with one sample ``Bankia setacea gill microbial communities from Puget Sound Washington USA - Caecum Enriched`` Hence I'm unsure what to do about these Uncharacterized samples. 
+
+22) epiphyte
+
+maybe add to ECOCORE? They have [endophyte](http://purl.obolibrary.org/obo/ECOCORE_00000046). 
+
+There exists epiphyte http://purl.obolibrary.org/obo/FLOPO_0900030 in FLOPO but I'm not convinced about this ontology. 
