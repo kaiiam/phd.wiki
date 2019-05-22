@@ -142,3 +142,11 @@ Perhaps create an ECOCORE class?
 24) symbiont classes
 
 We'll need classes for the following: ``Ectosymbionts``, ``Extracellular symbionts``, ``Intracellular endosymbionts`` (including primary and secondary). Infectious Disease Ontology IDO currently has a [symbiont](http://purl.obolibrary.org/obo/IDO_0000522) class. Could this be used, or could this be imported into ECOCORE and then make subclasses for the others? 
+
+25) Fish
+
+acording to the [wiki page](https://en.wikipedia.org/wiki/Fish) 
+
+> Fish are a paraphyletic group: that is, any clade containing all fish also contains the tetrapods, which are not fish. For this reason, groups such as the "Class Pisces" seen in older reference works are no longer used in formal classifications. 
+
+Hence there is no one NCBItaxon class there are several: including [Actinopterygii](http://purl.obolibrary.org/obo/NCBITaxon_7898), [Hyperotreti](http://purl.obolibrary.org/obo/NCBITaxon_117565), [Hyperoartia](http://purl.obolibrary.org/obo/NCBITaxon_117569) etc. It maybe a bit silly but perhaps we could use the FOODON [fish](http://purl.obolibrary.org/obo/FOODON_03411222) as it gives a good definition of how humans commonly refer to fish. 
