@@ -115,7 +115,7 @@ see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ inse
 
 21) Uncharacterized
 
-Similarly (I assume) to the JGI's Unclassified, EBI has 3 terms for Uncharacterized:
+Perhaps similar to the JGI's Unclassified, EBI has 3 terms for Uncharacterized:
 
 https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Fish:Digestive%20system:Foregut:Uncharacterized
 
@@ -123,4 +123,4 @@ https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Di
 
 https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mollusca:Digestive%20system:Ceca:Uncharacterized
 
- 
+None of which have any associated samples in EBI, however the Mollusca Digestive system:Ceca has an ``Uncharacterized`` in JGI GOLD with one sample ``Bankia setacea gill microbial communities from Puget Sound Washington USA - Caecum Enriched`` Hence I'm unsure what to do about these Uncharacterized samples. 
