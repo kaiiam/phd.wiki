@@ -153,7 +153,7 @@ Hence there is no one NCBItaxon class there are several: including [Actinopteryg
 
 26) NCBITaxon metagenomes hierarchy
 
-the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. 
+the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. In the example they show the NCBITaxon_646099 [human metagenome](http://purl.obolibrary.org/obo/NCBITaxon_646099) (so I know it's that same hierarchy).
 
 27) invertebrate 
 
