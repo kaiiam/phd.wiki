@@ -157,4 +157,6 @@ the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NC
 
 27) invertebrate 
 
-There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999)
+There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999).
+
+Same issue with coral 
