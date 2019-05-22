@@ -130,3 +130,11 @@ None of which have any associated samples in EBI, however the Mollusca Digestive
 maybe add to ECOCORE? They have [endophyte](http://purl.obolibrary.org/obo/ECOCORE_00000046). 
 
 There exists epiphyte http://purl.obolibrary.org/obo/FLOPO_0900030 in FLOPO but I'm not convinced about this ontology. 
+
+23) green algae 
+
+There is no obvious class for green algaea unlike brown it's not just one phylogenetic clade. According to the [wiki page](https://en.wikipedia.org/wiki/Green_algae):
+
+> The green algae (singular: green alga) are a large, informal grouping of algae consisting of the Chlorophyta and Charophyta/Streptophyta, which are now placed in separate divisions, as well as the potentially more basal Mesostigmatophyceae, Chlorokybophyceae and Spirotaenia.
+
+Perhaps create an ECOCORE class?
