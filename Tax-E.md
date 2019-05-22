@@ -138,3 +138,7 @@ There is no obvious class for green algaea unlike brown it's not just one phylog
 > The green algae (singular: green alga) are a large, informal grouping of algae consisting of the Chlorophyta and Charophyta/Streptophyta, which are now placed in separate divisions, as well as the potentially more basal Mesostigmatophyceae, Chlorokybophyceae and Spirotaenia.
 
 Perhaps create an ECOCORE class?
+
+24) symbiont classes
+
+We'll need classes for the following: ``Ectosymbionts``, ``Extracellular symbionts``, ``Intracellular endosymbionts`` (including primary and secondary). Infectious Disease Ontology IDO currently has a [symbiont](http://purl.obolibrary.org/obo/IDO_0000522) class. Could this be used, or could this be imported into ECOCORE and then make subclasses for the others? 
