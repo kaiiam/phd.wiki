@@ -150,3 +150,11 @@ acording to the [wiki page](https://en.wikipedia.org/wiki/Fish)
 > Fish are a paraphyletic group: that is, any clade containing all fish also contains the tetrapods, which are not fish. For this reason, groups such as the "Class Pisces" seen in older reference works are no longer used in formal classifications. 
 
 Hence there is no one NCBItaxon class there are several: including [Actinopterygii](http://purl.obolibrary.org/obo/NCBITaxon_7898), [Hyperotreti](http://purl.obolibrary.org/obo/NCBITaxon_117565), [Hyperoartia](http://purl.obolibrary.org/obo/NCBITaxon_117569) etc. It maybe a bit silly but perhaps we could use the FOODON [fish](http://purl.obolibrary.org/obo/FOODON_03411222) as it gives a good definition of how humans commonly refer to fish. 
+
+26) NCBITaxon metagenomes hierarchy
+
+the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. 
+
+27) invertebrate 
+
+There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999)
