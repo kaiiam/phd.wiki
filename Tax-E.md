@@ -108,3 +108,15 @@ However I'm confused that there is also the ``root > Host-associated > Arthropod
 19) JGI classes not in EBI set
 
 I notice that on the [JGI GOLD](https://gold.jgi.doe.gov/distribution) (see ``Biosample Ecosystem Classification`` and ``Ecosystem Tree``) there are some classes which don't exist in EBI, for example in ``Host-associated, Arthropoda`` there are terms like ``Ant dump``, ``Beetle``, ``Mosquito`` etc which aren't in EBI, however these examples have no associated data. They also have various levels of ``Unclassified`` which itself have samples such as ``Host-associated microbial communities from haemolymph of Banana aphid from Africa - Burundi``. I wonder if this is the next phase of the project, after completing what's in EBI's hierarchy to go and make the JGI terms, I'd have to manually crawl through their website but it's doable. It would be a bit more involved to go and make terms for all the unclassified metagenomes. 
+
+20) Bacteriome
+
+see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ insects have to host bacterial symbionts. Make and push UBERON term for this. 
+
+21) Uncharacterized
+
+Similarly (I assume) to the JGI's Unclassified, EBI has 3 terms for Uncharacterized:
+
+https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Fish:Digestive%20system:Foregut:Uncharacterized, https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal:Uncharacterized, https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mollusca:Digestive%20system:Ceca:Uncharacterized
+
+ 
