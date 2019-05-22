@@ -89,3 +89,17 @@ could use the site class [continental subsurface zone](http://purl.obolibrary.or
 **SENT TO BONNIE**
 
 In EBI there currently exist three Viriome classes ``root > Environmental > Terrestrial > Soil > Viriome``, ``root > Host-associated > Human > Respiratory system > Pulmonary system > Viriome`` and ``root > Host-associated > Mammals > Respiratory system > Pulmonary system > Viriome`` (no marine or others). You'd think EBI/JGI GOLD would have some systematic way of organizing their omics where you could search just on virome. Unless I'm missing something, as far as I can tell there isn't. Which leads me think that perhaps I could create a bunch of Viriome classes in addition to the regular biomes I'm creating ENVO terms for. Do you know if there is some GSC sanctioned way of differentiating viral from other omics data? In the original Ivanova_et_al-2010-Environmental_Microbiology paper (where this EBI/GOLD classification schema was originally conceived) they talk about working to standardize on community type (e.g. microbial or viral), but I'm unsure if the has actually been done. Perhaps a niche for us to fill, especially with your viral background? 
+
+18) Arthropoda gut segments
+
+``root > Host-associated > Arthropoda > Digestive system > Gut > P3 segment``
+
+The term must be sourced from the description given in this paper [Cellulolytic Systems in Insects](https://www.annualreviews.org/doi/10.1146/annurev-ento-112408-085319) (Arthropoda include termites).
+
+Where they describe the five segments of the termite hindgut (from front to back): ileum (P1), enteric valve (P2), paunch (P3), colon (P4, this region is sub-divided into P4a and P4b in some cases), andrectum (P5).
+
+> Paunch: an enlarged part of the termite hindgut specifically developed to harbor symbiotic protozoa, bacteria, and archaea.
+
+According to this paper [Internal ornamentation of the first proctodeal segment of the digestive tube of Syntermitinae (Isoptera, Termitidae)](http://zoobank.org/9861480D-4CBF-4B33-B08A-80F10E3C9D6F) in a logical extension of whats described in the other paper those 5 segments are refereed to as ``proctodeal segments`` which gives us the ``root > Host-associated > Arthropoda > Digestive system > Gut > Proctodeal segment``
+
+However I'm confused that there is also the ``root > Host-associated > Arthropoda > Digestive system > Hindgut > P3 segment`` perhaps what I found earlier was the hindgut p3 and there's a different gut p3? or maybe the two terms refer to the same thing and are duplicates? Neither hindgut p3 or gut p3 have any samples in EBI. On JGI gold both classifications hindgut p3 and gut p3 lead to the same samples hence I suspect it's simply term duplication. 
