@@ -139,9 +139,9 @@ There is no obvious class for green algaea unlike brown it's not just one phylog
 
 Perhaps create an ECOCORE class?
 
-24) symbiont classes
+24) symbiosis-related classes
 
-We'll need classes for the following: ``Ectosymbionts``, ``Extracellular symbionts``, ``Intracellular endosymbionts`` (including primary and secondary). Infectious Disease Ontology IDO currently has a [symbiont](http://purl.obolibrary.org/obo/IDO_0000522) class. Could this be used, or could this be imported into ECOCORE and then make subclasses for the others? 
+We'll need classes for the following: ``Ectosymbionts``, ``Extracellular symbionts``, ``Intracellular endosymbionts`` (including primary and secondary), as well as ``Epibionts``. Infectious Disease Ontology IDO currently has a [symbiont](http://purl.obolibrary.org/obo/IDO_0000522) class. Could this be used, or could this be imported into ECOCORE and then make subclasses for the others? 
 
 25) Fish
 
