@@ -160,3 +160,7 @@ the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NC
 There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999).
 
 Same issue with ``coral`` and ``Microbial``
+
+28) ceca cecum 
+
+check if ``root > Host-associated > Birds > Digestive system > Ceca`` and ``root > Host-associated > Birds > Digestive system > Digestive tube > Cecum`` aren't duplicates. 
