@@ -172,3 +172,7 @@ likely more similar example with intestines
 29) Protists and Protozoa
 
 Neither are proper phylogenetic clades, perhaps additions to ECOCORE? have [Protozoa](http://purl.obolibrary.org/obo/VO_0000333) in Vaccine Ontology. Protozoa apear to be a subclass of Protists, have a NCI Thesauraus purl for [Protista](http://purl.obolibrary.org/obo/NCIT_C77914)
+
+30) reptiles
+
+reptilia are not a monophyletic clade there are three main groups [Crocodylia](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1294634) (crocodyles), [Lepidosauria](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8504) (lizards), and [Testudines](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8459) which we think of as reptilia. The highest common ancestor [Sauria](https://en.wikipedia.org/wiki/Sauria) also includes birds. 
