@@ -164,3 +164,11 @@ Same issue with ``coral`` and ``Microbial``
 28) ceca cecum 
 
 check if ``root > Host-associated > Birds > Digestive system > Ceca`` and ``root > Host-associated > Birds > Digestive system > Digestive tube > Cecum`` aren't duplicates. 
+
+also check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
+
+likely more similar example with intestines 
+
+29) Protists and Protozoa
+
+Neither are proper phylogenetic clades, perhaps additions to ECOCORE? have [Protozoa](http://purl.obolibrary.org/obo/VO_0000333) in Vaccine Ontology. Protozoa apear to be a subclass of Protists, have a NCI Thesauraus purl for [Protista](http://purl.obolibrary.org/obo/NCIT_C77914)
