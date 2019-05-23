@@ -180,3 +180,11 @@ reptilia are not a monophyletic clade there are three main groups [Crocodylia](h
 31) Spiralia
 
 [Spiralia](https://en.wikipedia.org/wiki/Spiralia) are an unranked group including annelids and molluscs. Perhaps This is too broad or I should look at the data examples of what Spiralia microbomes have actually been sequenced. 
+
+32) fungus gardens
+
+Ants such as termites and leaf cutter ants (as well as some beetles) cultivate fungal gardens see [encyclopedia Britannica page](https://www.britannica.com/animal/termite#ref196161) as well as this [page by Dr. Scott Turner](https://www.esf.edu/efb/turner/termitePages/termiteFungSym.html), and the [merriam-webster page](https://www.merriam-webster.com/dictionary/fungus%20garden).
+
+For termites worker ants will make ``fungus combs`` by masticating woody material evacute it (out of their bodies) by semi-digesting it and using the resulting pseudofeces, which is then molded into ``fungus combs``. The ``fungus combs`` are innoculated with fungal spores, which grow into hyphae and digest the woody cellulose material. A termite colony will amasses a large number of fungus combs, which they will gather into a series of galleries (fungal galleries) atop the nest called a fungus garden. Amazing. 
+
+Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
