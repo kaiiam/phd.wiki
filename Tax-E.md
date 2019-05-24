@@ -167,6 +167,8 @@ check if ``root > Host-associated > Birds > Digestive system > Ceca`` and ``root
 
 also check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
 
+They appear to be the same term, should collapse this into one term. 
+
 likely more similar example with intestines 
 
 29) Protists and Protozoa
