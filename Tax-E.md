@@ -169,7 +169,7 @@ also check ``root > Host-associated > Mammals > Digestive system > Fecal`` and `
 
 They appear to be the same term, should collapse this into one term. 
 
-likely more similar example with intestines 
+likely more similar example with intestines etc, perhaps I could have multiple ``hasDbXref`` columns so that one ENVO term can link to multiple EBI links. I could maybe also use these for the reference to JGI if/when they had links for us to add as ``hasDbXref``.
 
 29) Protists and Protozoa
 
