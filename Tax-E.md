@@ -12,10 +12,15 @@ First take at the project, classifying ecosystem taxonomy via clustering functio
 # issues:
 
 [structural issues](https://github.com/kaiiam/phd/wiki/Tax-E#structural-issues)
-[ENVO]()
-[FOODON]()
-[ECOCORE]()
-[UBERON]()
+
+[ENVO](https://github.com/kaiiam/phd/wiki/Tax-E#envo)
+
+[FOODON](https://github.com/kaiiam/phd/wiki/Tax-E#foodon)
+
+[ECOCORE](https://github.com/kaiiam/phd/wiki/Tax-E#ecocore)
+
+[UBERON](https://github.com/kaiiam/phd/wiki/Tax-E#uberon)
+
 
 ## structural issues 
 
