@@ -11,6 +11,13 @@ First take at the project, classifying ecosystem taxonomy via clustering functio
 
 # issues:
 
+[structural issues](https://github.com/kaiiam/phd/wiki/Tax-E#structuralIssues)
+
+
+
+## structural issues 
+
+
 1) I notice that in the editors note of the relation [part of](http://purl.obolibrary.org/obo/BFO_0000050) it says:
 
 > only an independent continuant can be part of an independent continuant; only an immaterial entity can be part of an immaterial entity ...
