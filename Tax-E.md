@@ -191,6 +191,16 @@ For termites worker ants will make ``fungus combs`` by masticating woody materia
 
 Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
 
-* UBERON
+# ECOCORE
 
-[anterior naris](http://purl.obolibrary.org/obo/UBERON_2001427) has no definition. Comment saying term was sourced from another ontology needs to be checked for compatibility with uberon. 
+
+
+# UBERON
+
+* [anterior naris](http://purl.obolibrary.org/obo/UBERON_2001427) 
+
+has no definition. Comment saying term was sourced from another ontology needs to be checked for compatibility with uberon. 
+
+* [periodontal pocket](http://purl.obolibrary.org/obo/MP_0030490)
+
+in Mammalian Phenotype Ontology not in UBERON maybe ask them to take it in?
