@@ -25,31 +25,33 @@ First take at the project, classifying ecosystem taxonomy via clustering functio
 ## structural issues 
 
 
-1) I notice that in the editors note of the relation [part of](http://purl.obolibrary.org/obo/BFO_0000050) it says:
+* I notice that in the editors note of the relation [part of](http://purl.obolibrary.org/obo/BFO_0000050) it says:
 
 > only an independent continuant can be part of an independent continuant; only an immaterial entity can be part of an immaterial entity ...
 
 From this are we to understand that an environmental zone, subclass of an immaterial entity can't be part of an environmental system? This is contradicted by the axiom of the class [littoral zone](http://purl.obolibrary.org/obo/ENVO_01000407): ``part of some aquatic environment``. Is this an inconsistency or is this ok? 
 
-2) Can I use the ``part of`` relation defined in the robot template intended for ``environmental system`` to add an axiom for zones for example in the case of adding ``part of some `` [freshwater littoral zone](http://purl.obolibrary.org/obo/ENVO_01000409) to the EBI axiom: ``root > Environmental > Aquatic > Freshwater > Lentic > Littoral zone`` 
+* Can I use the ``part of`` relation defined in the robot template intended for ``environmental system`` to add an axiom for zones for example in the case of adding ``part of some `` [freshwater littoral zone](http://purl.obolibrary.org/obo/ENVO_01000409) to the EBI axiom: ``root > Environmental > Aquatic > Freshwater > Lentic > Littoral zone`` 
 
-3) If yes to #2, create ENVO zone term for ``Limnetic zone`` see [wiki page](https://en.wikipedia.org/wiki/Limnetic_zone)
+* If yes to above, create ENVO zone term for ``Limnetic zone`` see [wiki page](https://en.wikipedia.org/wiki/Limnetic_zone)
 
-15) extend logical gaps in term coverage?
+* extend logical gaps in term coverage?
 
 I see various examples of where I could help to fill out the hierarchy by creating semantics for missing cases. For example in the ``thermal springs`` hierarchy under the ``Hot (42-90C)`` sub-hierarchy we have classes for ``Acidic``, ``Alkaline`` ``Neutral``, and ``Sediment``. Under the ``Tepid (25-34C)`` sub-hierarchy we only have classes for ``Sediment`` not the others. There are many examples of this throughout. Should I go ahead and fill such gaps? If so should I also add the ``synonym`` and ``EBI Biome Path`` axioms even if they do not yet exist in EBI or GOLD?
 
-16) Deep subsurface
+* Deep subsurface
 
 could use the site class [continental subsurface zone](http://purl.obolibrary.org/obo/ENVO_01000942) if it's cool to use the relation ``part of`` a zone like in issue 2. 
 
-17) Viriome
+* Viriome
 
 **SENT TO BONNIE**
 
 In EBI there currently exist three Viriome classes ``root > Environmental > Terrestrial > Soil > Viriome``, ``root > Host-associated > Human > Respiratory system > Pulmonary system > Viriome`` and ``root > Host-associated > Mammals > Respiratory system > Pulmonary system > Viriome`` (no marine or others). You'd think EBI/JGI GOLD would have some systematic way of organizing their omics where you could search just on virome. Unless I'm missing something, as far as I can tell there isn't. Which leads me think that perhaps I could create a bunch of Viriome classes in addition to the regular biomes I'm creating ENVO terms for. Do you know if there is some GSC sanctioned way of differentiating viral from other omics data? In the original Ivanova_et_al-2010-Environmental_Microbiology paper (where this EBI/GOLD classification schema was originally conceived) they talk about working to standardize on community type (e.g. microbial or viral), but I'm unsure if the has actually been done. Perhaps a niche for us to fill, especially with your viral background? 
 
-18) Arthropoda gut segments
+* Arthropoda gut segments
+
+maybe duplicated terms?
 
 ``root > Host-associated > Arthropoda > Digestive system > Gut > P3 segment``
 
@@ -63,12 +65,12 @@ According to this paper [Internal ornamentation of the first proctodeal segment 
 
 However I'm confused that there is also the ``root > Host-associated > Arthropoda > Digestive system > Hindgut > P3 segment`` perhaps what I found earlier was the hindgut p3 and there's a different gut p3? or maybe the two terms refer to the same thing and are duplicates? Neither hindgut p3 or gut p3 have any samples in EBI. On JGI gold both classifications hindgut p3 and gut p3 lead to the same samples hence I suspect it's simply term duplication. 
 
-19) JGI classes not in EBI set
+* JGI classes not in EBI set
 
 I notice that on the [JGI GOLD](https://gold.jgi.doe.gov/distribution) (see ``Biosample Ecosystem Classification`` and ``Ecosystem Tree``) there are some classes which don't exist in EBI, for example in ``Host-associated, Arthropoda`` there are terms like ``Ant dump``, ``Beetle``, ``Mosquito`` etc which aren't in EBI, however these examples have no associated data. They also have various levels of ``Unclassified`` which itself have samples such as ``Host-associated microbial communities from haemolymph of Banana aphid from Africa - Burundi``. I wonder if this is the next phase of the project, after completing what's in EBI's hierarchy to go and make the JGI terms, I'd have to manually crawl through their website but it's doable. It would be a bit more involved to go and make terms for all the unclassified metagenomes. 
 
 
-21) Uncharacterized
+* Uncharacterized
 
 Perhaps similar to the JGI's Unclassified, EBI has 3 terms for Uncharacterized:
 
@@ -82,14 +84,13 @@ None of which have any associated samples in EBI, however the Mollusca Digestive
 
 
 
-26) NCBITaxon metagenomes hierarchy
+* NCBITaxon metagenomes hierarchy
 
 the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. In the example they show the NCBITaxon_646099 [human metagenome](http://purl.obolibrary.org/obo/NCBITaxon_646099) (so I know it's that same hierarchy).
 
+* check for duplicates of EBI terms 
 
-28) check for duplicates
-
-check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
+for example the ceca cecum were duplicates, check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
 
 They appear to be the same term, should collapse this into one term likely more similar example with intestines etc.
 
@@ -98,20 +99,24 @@ They appear to be the same term, should collapse this into one term likely more 
 
 ## ENVO
 
-4) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
+* upland, lowland
 
-5) create envo microbialite see [wiki](https://en.wikipedia.org/wiki/Microbialite) or better this definition [from here](https://link.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_196) 
+Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
+
+* microbialite
+
+create envo microbialite see [wiki](https://en.wikipedia.org/wiki/Microbialite) or better this definition [from here](https://link.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_196) 
 
 > Microbialites are “organosedimentary deposits that have accreted as a result of a benthic microbial community trapping and binding detrital sediment and/or forming the locus of mineral precipitation” (Burne and Moore, 1987, pp. 241–242). 
 
 Maybe this can be a subclass of [mass of biological material](http://purl.obolibrary.org/obo/ENVO_01000549) and maybe move [stromatolite mat](http://purl.obolibrary.org/obo/ENVO_00002157) as subclass and give it a definition  (currently missing one). Maybe add sister class ``thrombolites`` as well. 
 
-6) bog
+* bog
 
 have mire and peatland and types of bogs but the hierarchy isn't clear. see [wiki bog page](https://en.wikipedia.org/wiki/Bog) [iucn-uk-peatland](http://www.iucn-uk-peatlandprogramme.org/sites/www.iucn-uk-peatlandprogramme.org/files/1-10%20Peatland%20Briefings%20-%205th%20November%202014.pdf) as well as [Soros funded Central European University page on bogs](http://www.personal.ceu.hu/students/03/nature_conservation/wwddetail/Types_classif.html). As well as the [wiki mire page](https://en.wikipedia.org/wiki/Mire)
 
 
-9) Diffuse flow
+* Diffuse flow
 
 According to this [article](https://www.tos.org/oceanography/article/diffuse-flow-on-and-around-hydrothermal-vents-at-mid-ocean-ridges):
 
@@ -119,36 +124,35 @@ According to this [article](https://www.tos.org/oceanography/article/diffuse-flo
 
 Will probably need to add a term for diffuse flow to envo, and link it to EBI ``Diffuse flow``. Maybe as subclass of [hydrothermal fluid](http://purl.obolibrary.org/obo/ENVO_01000134)
 
-10) bore hole water
+* bore hole water
 
 [bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. Add axiom linking to [borehole](http://purl.obolibrary.org/obo/ENVO_00002226) which is also missing a definition. 
 
-11) seamount and submarine volcano
+* seamount and submarine volcano
 
 **ISSUE POSTED**
 
 The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but (as far as I can tell) aren't active. Should we perhaps change the exact synonym in seamount away from ``submarine volcano`` and make a new ``submarine volcano`` class? 
 
-12) epilimnion and hypolimnion
+* epilimnion and hypolimnion
 
 **ISSUE POSTED**
 
 The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
 
-13) athalassic saline lake, epilimnion and hypolimnion 
+* athalassic saline lake, epilimnion and hypolimnion 
 
 **WORKED INTO SEPARATELY POSTED ISSUE**
 
 For the ``athalassic saline lake microbiome`` as well as for the epilimnion and hypolimnion class, I'm making the assumption that this was intended to be in a lake as opposed to more general non-marine saline water bodies. I'm not sure if this is correct the few existing instances of annotated data are of lakes. In principle there could be a non-lake, non-marine saline water body, which isn't also covered by the ``Salt crystallizer pond`` but I guess the chances are low? 
 
-14) Non-marine Saline and Alkaline > Saline > Thalassic
+* Non-marine Saline and Alkaline > Saline > Thalassic
 
 **WORKED INTO SEPARATELY POSTED ISSUE**
 
 A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](http://purl.obolibrary.org/obo/ENVO_00000038) is the obvious example, however, they are probably more such of environments and perhaps a term describing such broader set of environments is in order. 
 
-
-32) fungus gardens
+* fungus gardens
 
 Ants such as termites and leaf cutter ants (as well as some beetles) cultivate fungal gardens see [encyclopedia Britannica page](https://www.britannica.com/animal/termite#ref196161) as well as this [page by Dr. Scott Turner](https://www.esf.edu/efb/turner/termitePages/termiteFungSym.html), and the [merriam-webster page](https://www.merriam-webster.com/dictionary/fungus%20garden).
 
@@ -163,25 +167,24 @@ Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/c
 
 ## FOODON
 
-7) Chlorinated (drinking water)
+* Chlorinated (drinking water)
 
 Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODON_03301647), however that's less specific (could be any type of treatment). Should we perhaps create a foodon class for chlorinated water, or perhaps a pato quality for chemically treated with subclass chlorinated? 
 
-8) aquaculture
+* aquaculture
 
 Is it ok to use FOODON [aquaculture](http://purl.obolibrary.org/obo/FOODON_03520111) as it's a subclass of geographic places and regions (subclass of material entity)?
 
 
 ## ECOCORE
 
-
-22) epiphyte
+* epiphyte
 
 maybe add to ECOCORE? They have [endophyte](http://purl.obolibrary.org/obo/ECOCORE_00000046). 
 
 There exists epiphyte http://purl.obolibrary.org/obo/FLOPO_0900030 in FLOPO but I'm not convinced about this ontology. 
 
-23) green algae 
+* green algae 
 
 There is no obvious class for green algaea unlike brown it's not just one phylogenetic clade. According to the [wiki page](https://en.wikipedia.org/wiki/Green_algae):
 
@@ -189,11 +192,11 @@ There is no obvious class for green algaea unlike brown it's not just one phylog
 
 Perhaps create an ECOCORE class?
 
-24) symbiosis-related classes
+* symbiosis-related classes
 
 We'll need classes for the following: ``Ectosymbionts``, ``Extracellular symbionts``, ``Intracellular endosymbionts`` (including primary and secondary), as well as ``Epibionts``. Infectious Disease Ontology IDO currently has a [symbiont](http://purl.obolibrary.org/obo/IDO_0000522) class. Could this be used, or could this be imported into ECOCORE and then make subclasses for the others? 
 
-25) Fish
+* Fish
 
 acording to the [wiki page](https://en.wikipedia.org/wiki/Fish) 
 
@@ -202,21 +205,27 @@ acording to the [wiki page](https://en.wikipedia.org/wiki/Fish)
 Hence there is no one NCBItaxon class there are several: including [Actinopterygii](http://purl.obolibrary.org/obo/NCBITaxon_7898), [Hyperotreti](http://purl.obolibrary.org/obo/NCBITaxon_117565), [Hyperoartia](http://purl.obolibrary.org/obo/NCBITaxon_117569) etc. It maybe a bit silly but perhaps we could use the FOODON [fish](http://purl.obolibrary.org/obo/FOODON_03411222) as it gives a good definition of how humans commonly refer to fish. 
 
 
-27) invertebrate 
+* invertebrate 
 
 There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999).
 
-Same issue with ``coral`` and ``Microbial``
+* coral
 
-29) Protists and Protozoa
+No single clade to describe group
+
+* Microbial
+
+No single clade to describe group
+
+* Protists and Protozoa
 
 Neither are proper phylogenetic clades, perhaps additions to ECOCORE? have [Protozoa](http://purl.obolibrary.org/obo/VO_0000333) in Vaccine Ontology. Protozoa apear to be a subclass of Protists, have a NCI Thesauraus purl for [Protista](http://purl.obolibrary.org/obo/NCIT_C77914)
 
-30) reptiles
+* reptiles
 
 reptilia are not a monophyletic clade there are three main groups [Crocodylia](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1294634) (crocodyles), [Lepidosauria](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8504) (lizards), and [Testudines](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8459) which we think of as reptilia. The highest common ancestor [Sauria](https://en.wikipedia.org/wiki/Sauria) also includes birds. 
 
-31) Spiralia
+* Spiralia
 
 [Spiralia](https://en.wikipedia.org/wiki/Spiralia) are an unranked group including annelids and molluscs. Perhaps This is too broad or I should look at the data examples of what Spiralia microbomes have actually been sequenced. 
 
@@ -233,6 +242,6 @@ has no definition. Comment saying term was sourced from another ontology needs t
 in Mammalian Phenotype Ontology not in UBERON maybe ask them to take it in?
 
 
-20) Bacteriome
+* Bacteriome
 
 see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ insects have to host bacterial symbionts. Make and push UBERON term for this. 
