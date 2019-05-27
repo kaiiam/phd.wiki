@@ -109,9 +109,6 @@ However I'm confused that there is also the ``root > Host-associated > Arthropod
 
 I notice that on the [JGI GOLD](https://gold.jgi.doe.gov/distribution) (see ``Biosample Ecosystem Classification`` and ``Ecosystem Tree``) there are some classes which don't exist in EBI, for example in ``Host-associated, Arthropoda`` there are terms like ``Ant dump``, ``Beetle``, ``Mosquito`` etc which aren't in EBI, however these examples have no associated data. They also have various levels of ``Unclassified`` which itself have samples such as ``Host-associated microbial communities from haemolymph of Banana aphid from Africa - Burundi``. I wonder if this is the next phase of the project, after completing what's in EBI's hierarchy to go and make the JGI terms, I'd have to manually crawl through their website but it's doable. It would be a bit more involved to go and make terms for all the unclassified metagenomes. 
 
-20) Bacteriome
-
-see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ insects have to host bacterial symbionts. Make and push UBERON term for this. 
 
 21) Uncharacterized
 
@@ -124,6 +121,31 @@ https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Di
 https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mollusca:Digestive%20system:Ceca:Uncharacterized
 
 None of which have any associated samples in EBI, however the Mollusca Digestive system:Ceca has an ``Uncharacterized`` in JGI GOLD with one sample ``Bankia setacea gill microbial communities from Puget Sound Washington USA - Caecum Enriched`` Hence I'm unsure what to do about these Uncharacterized samples. 
+
+
+
+26) NCBITaxon metagenomes hierarchy
+
+the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. In the example they show the NCBITaxon_646099 [human metagenome](http://purl.obolibrary.org/obo/NCBITaxon_646099) (so I know it's that same hierarchy).
+
+
+28) check for duplicates
+
+check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
+
+They appear to be the same term, should collapse this into one term likely more similar example with intestines etc.
+
+
+32) fungus gardens
+
+Ants such as termites and leaf cutter ants (as well as some beetles) cultivate fungal gardens see [encyclopedia Britannica page](https://www.britannica.com/animal/termite#ref196161) as well as this [page by Dr. Scott Turner](https://www.esf.edu/efb/turner/termitePages/termiteFungSym.html), and the [merriam-webster page](https://www.merriam-webster.com/dictionary/fungus%20garden).
+
+For termites worker ants will make ``fungus combs`` by masticating woody material evacute it (out of their bodies) by semi-digesting it and using the resulting pseudofeces, which is then molded into ``fungus combs``. The ``fungus combs`` are innoculated with fungal spores, which grow into hyphae and digest the woody cellulose material. A termite colony will amasses a large number of fungus combs, which they will gather into a series of galleries (fungal galleries) atop the nest called a fungus garden. Amazing. 
+
+Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
+
+# ECOCORE
+
 
 22) epiphyte
 
@@ -151,25 +173,12 @@ acording to the [wiki page](https://en.wikipedia.org/wiki/Fish)
 
 Hence there is no one NCBItaxon class there are several: including [Actinopterygii](http://purl.obolibrary.org/obo/NCBITaxon_7898), [Hyperotreti](http://purl.obolibrary.org/obo/NCBITaxon_117565), [Hyperoartia](http://purl.obolibrary.org/obo/NCBITaxon_117569) etc. It maybe a bit silly but perhaps we could use the FOODON [fish](http://purl.obolibrary.org/obo/FOODON_03411222) as it gives a good definition of how humans commonly refer to fish. 
 
-26) NCBITaxon metagenomes hierarchy
-
-the NCBITaxon has a hierarchy of [metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_408169 with subclasses for [organismal metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410656) as well as the [ecological metagenomes](http://purl.obolibrary.org/obo/NCBITaxon_410657) from which I believe data on NCBI is annotated under their ``Organism`` field. Perhaps working these terms into the EBI semantics would help to cross over with NCBI better? UniProt also uses these terms. When [annotating submitted data to EBI](https://www.ebi.ac.uk/training/online/course/ebi-metagenomics-portal-submitting-metagenomics-da/how-submit-metagenomics-data-ena-one-ses-0) They have annotation with a metagenomic tax ID as an essential step. In the example they show the NCBITaxon_646099 [human metagenome](http://purl.obolibrary.org/obo/NCBITaxon_646099) (so I know it's that same hierarchy).
 
 27) invertebrate 
 
 There is no single clade for invertebrates, will have to find another base term, which is how I stumbled into the NCBITaxon metagenomes hierarchy as they have [invertebrate metagenome](http://purl.obolibrary.org/obo/NCBITaxon_1711999).
 
 Same issue with ``coral`` and ``Microbial``
-
-28) ceca cecum 
-
-check if ``root > Host-associated > Birds > Digestive system > Ceca`` and ``root > Host-associated > Birds > Digestive system > Digestive tube > Cecum`` aren't duplicates. 
-
-also check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root > Host-associated > Mammals > Digestive system > Large intestine > Fecal`` and ``root > Host-associated > Mammals > Gastrointestinal tract > Intestine > Fecal`` for the same. 
-
-They appear to be the same term, should collapse this into one term. 
-
-likely more similar example with intestines etc, perhaps I could have multiple ``hasDbXref`` columns so that one ENVO term can link to multiple EBI links. I could maybe also use these for the reference to JGI if/when they had links for us to add as ``hasDbXref``.
 
 29) Protists and Protozoa
 
@@ -183,16 +192,6 @@ reptilia are not a monophyletic clade there are three main groups [Crocodylia](h
 
 [Spiralia](https://en.wikipedia.org/wiki/Spiralia) are an unranked group including annelids and molluscs. Perhaps This is too broad or I should look at the data examples of what Spiralia microbomes have actually been sequenced. 
 
-32) fungus gardens
-
-Ants such as termites and leaf cutter ants (as well as some beetles) cultivate fungal gardens see [encyclopedia Britannica page](https://www.britannica.com/animal/termite#ref196161) as well as this [page by Dr. Scott Turner](https://www.esf.edu/efb/turner/termitePages/termiteFungSym.html), and the [merriam-webster page](https://www.merriam-webster.com/dictionary/fungus%20garden).
-
-For termites worker ants will make ``fungus combs`` by masticating woody material evacute it (out of their bodies) by semi-digesting it and using the resulting pseudofeces, which is then molded into ``fungus combs``. The ``fungus combs`` are innoculated with fungal spores, which grow into hyphae and digest the woody cellulose material. A termite colony will amasses a large number of fungus combs, which they will gather into a series of galleries (fungal galleries) atop the nest called a fungus garden. Amazing. 
-
-Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
-
-# ECOCORE
-
 
 
 # UBERON
@@ -204,3 +203,8 @@ has no definition. Comment saying term was sourced from another ontology needs t
 * [periodontal pocket](http://purl.obolibrary.org/obo/MP_0030490)
 
 in Mammalian Phenotype Ontology not in UBERON maybe ask them to take it in?
+
+
+20) Bacteriome
+
+see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ insects have to host bacterial symbionts. Make and push UBERON term for this. 
