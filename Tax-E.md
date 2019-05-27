@@ -9,7 +9,7 @@ First take at the project, classifying ecosystem taxonomy via clustering functio
 
 [Link to the google doc](https://docs.google.com/document/d/1J6SCoiwxTXSvKg5EknuATKjOgYAXvx4UixUEgjr2WJI/edit)
 
-## issues:
+# issues:
 
 1) I notice that in the editors note of the relation [part of](http://purl.obolibrary.org/obo/BFO_0000050) it says:
 
@@ -20,62 +20,6 @@ From this are we to understand that an environmental zone, subclass of an immate
 2) Can I use the ``part of`` relation defined in the robot template intended for ``environmental system`` to add an axiom for zones for example in the case of adding ``part of some `` [freshwater littoral zone](http://purl.obolibrary.org/obo/ENVO_01000409) to the EBI axiom: ``root > Environmental > Aquatic > Freshwater > Lentic > Littoral zone`` 
 
 3) If yes to #2, create ENVO zone term for ``Limnetic zone`` see [wiki page](https://en.wikipedia.org/wiki/Limnetic_zone)
-
-4) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
-
-5) create envo microbialite see [wiki](https://en.wikipedia.org/wiki/Microbialite) or better this definition [from here](https://link.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_196) 
-
-> Microbialites are “organosedimentary deposits that have accreted as a result of a benthic microbial community trapping and binding detrital sediment and/or forming the locus of mineral precipitation” (Burne and Moore, 1987, pp. 241–242). 
-
-Maybe this can be a subclass of [mass of biological material](http://purl.obolibrary.org/obo/ENVO_01000549) and maybe move [stromatolite mat](http://purl.obolibrary.org/obo/ENVO_00002157) as subclass and give it a definition  (currently missing one). Maybe add sister class ``thrombolites`` as well. 
-
-6) bog
-
-have mire and peatland and types of bogs but the hierarchy isn't clear. see [wiki bog page](https://en.wikipedia.org/wiki/Bog) [iucn-uk-peatland](http://www.iucn-uk-peatlandprogramme.org/sites/www.iucn-uk-peatlandprogramme.org/files/1-10%20Peatland%20Briefings%20-%205th%20November%202014.pdf) as well as [Soros funded Central European University page on bogs](http://www.personal.ceu.hu/students/03/nature_conservation/wwddetail/Types_classif.html). As well as the [wiki mire page](https://en.wikipedia.org/wiki/Mire)
-
-7) Chlorinated (drinking water)
-
-Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODON_03301647), however that's less specific (could be any type of treatment). Should we perhaps create a foodon class for chlorinated water, or perhaps a pato quality for chemically treated with subclass chlorinated? 
-
-8) aquaculture
-
-Is it ok to use FOODON [aquaculture](http://purl.obolibrary.org/obo/FOODON_03520111) as it's a subclass of geographic places and regions (subclass of material entity)?
-
-9) Diffuse flow
-
-According to this [article](https://www.tos.org/oceanography/article/diffuse-flow-on-and-around-hydrothermal-vents-at-mid-ocean-ridges):
-
->  “Diffuse flow” is a catchall term to describe low-temperature (< 0.2° to ~ 100°C) fluids that slowly discharge through sulfide mounds, fractured lava flows, and assemblages of bacterial mats and macrofauna. Diffuse-flow fluids are generally mixtures of cold seawater and either magmatically heated fluids, conductively heated seawater, or both. 
-
-Will probably need to add a term for diffuse flow to envo, and link it to EBI ``Diffuse flow``. Maybe as subclass of [hydrothermal fluid](http://purl.obolibrary.org/obo/ENVO_01000134)
-
-10) bore hole water
-
-[bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. Add axiom linking to [borehole](http://purl.obolibrary.org/obo/ENVO_00002226) which is also missing a definition. 
-
-11) seamount and submarine volcano
-
-**ISSUE POSTED**
-
-The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but (as far as I can tell) aren't active. Should we perhaps change the exact synonym in seamount away from ``submarine volcano`` and make a new ``submarine volcano`` class? 
-
-12) epilimnion and hypolimnion
-
-**ISSUE POSTED**
-
-The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
-
-13) athalassic saline lake, epilimnion and hypolimnion 
-
-**WORKED INTO SEPARATELY POSTED ISSUE**
-
-For the ``athalassic saline lake microbiome`` as well as for the epilimnion and hypolimnion class, I'm making the assumption that this was intended to be in a lake as opposed to more general non-marine saline water bodies. I'm not sure if this is correct the few existing instances of annotated data are of lakes. In principle there could be a non-lake, non-marine saline water body, which isn't also covered by the ``Salt crystallizer pond`` but I guess the chances are low? 
-
-14) Non-marine Saline and Alkaline > Saline > Thalassic
-
-**WORKED INTO SEPARATELY POSTED ISSUE**
-
-A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](http://purl.obolibrary.org/obo/ENVO_00000038) is the obvious example, however, they are probably more such of environments and perhaps a term describing such broader set of environments is in order. 
 
 15) extend logical gaps in term coverage?
 
@@ -136,6 +80,60 @@ check ``root > Host-associated > Mammals > Digestive system > Fecal`` and ``root
 They appear to be the same term, should collapse this into one term likely more similar example with intestines etc.
 
 
+
+
+## ENVO
+
+4) Maybe need to create classes for upland and lowland to deal with the classification of freshwater rivers [wiki page](https://en.wikipedia.org/wiki/Upland_and_lowland). Perhaps add biome term for upland river as well as a superclass for freshwater rivers generally? 
+
+5) create envo microbialite see [wiki](https://en.wikipedia.org/wiki/Microbialite) or better this definition [from here](https://link.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_196) 
+
+> Microbialites are “organosedimentary deposits that have accreted as a result of a benthic microbial community trapping and binding detrital sediment and/or forming the locus of mineral precipitation” (Burne and Moore, 1987, pp. 241–242). 
+
+Maybe this can be a subclass of [mass of biological material](http://purl.obolibrary.org/obo/ENVO_01000549) and maybe move [stromatolite mat](http://purl.obolibrary.org/obo/ENVO_00002157) as subclass and give it a definition  (currently missing one). Maybe add sister class ``thrombolites`` as well. 
+
+6) bog
+
+have mire and peatland and types of bogs but the hierarchy isn't clear. see [wiki bog page](https://en.wikipedia.org/wiki/Bog) [iucn-uk-peatland](http://www.iucn-uk-peatlandprogramme.org/sites/www.iucn-uk-peatlandprogramme.org/files/1-10%20Peatland%20Briefings%20-%205th%20November%202014.pdf) as well as [Soros funded Central European University page on bogs](http://www.personal.ceu.hu/students/03/nature_conservation/wwddetail/Types_classif.html). As well as the [wiki mire page](https://en.wikipedia.org/wiki/Mire)
+
+
+9) Diffuse flow
+
+According to this [article](https://www.tos.org/oceanography/article/diffuse-flow-on-and-around-hydrothermal-vents-at-mid-ocean-ridges):
+
+>  “Diffuse flow” is a catchall term to describe low-temperature (< 0.2° to ~ 100°C) fluids that slowly discharge through sulfide mounds, fractured lava flows, and assemblages of bacterial mats and macrofauna. Diffuse-flow fluids are generally mixtures of cold seawater and either magmatically heated fluids, conductively heated seawater, or both. 
+
+Will probably need to add a term for diffuse flow to envo, and link it to EBI ``Diffuse flow``. Maybe as subclass of [hydrothermal fluid](http://purl.obolibrary.org/obo/ENVO_01000134)
+
+10) bore hole water
+
+[bore hole water](http://purl.obolibrary.org/obo/ENVO_00003097) has no definition or axioms. Add axiom linking to [borehole](http://purl.obolibrary.org/obo/ENVO_00002226) which is also missing a definition. 
+
+11) seamount and submarine volcano
+
+**ISSUE POSTED**
+
+The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but (as far as I can tell) aren't active. Should we perhaps change the exact synonym in seamount away from ``submarine volcano`` and make a new ``submarine volcano`` class? 
+
+12) epilimnion and hypolimnion
+
+**ISSUE POSTED**
+
+The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
+
+13) athalassic saline lake, epilimnion and hypolimnion 
+
+**WORKED INTO SEPARATELY POSTED ISSUE**
+
+For the ``athalassic saline lake microbiome`` as well as for the epilimnion and hypolimnion class, I'm making the assumption that this was intended to be in a lake as opposed to more general non-marine saline water bodies. I'm not sure if this is correct the few existing instances of annotated data are of lakes. In principle there could be a non-lake, non-marine saline water body, which isn't also covered by the ``Salt crystallizer pond`` but I guess the chances are low? 
+
+14) Non-marine Saline and Alkaline > Saline > Thalassic
+
+**WORKED INTO SEPARATELY POSTED ISSUE**
+
+A bit of a paradox a non-marine system which is of or by the sea. A [lagoon](http://purl.obolibrary.org/obo/ENVO_00000038) is the obvious example, however, they are probably more such of environments and perhaps a term describing such broader set of environments is in order. 
+
+
 32) fungus gardens
 
 Ants such as termites and leaf cutter ants (as well as some beetles) cultivate fungal gardens see [encyclopedia Britannica page](https://www.britannica.com/animal/termite#ref196161) as well as this [page by Dr. Scott Turner](https://www.esf.edu/efb/turner/termitePages/termiteFungSym.html), and the [merriam-webster page](https://www.merriam-webster.com/dictionary/fungus%20garden).
@@ -144,7 +142,23 @@ For termites worker ants will make ``fungus combs`` by masticating woody materia
 
 Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
 
-# ECOCORE
+
+
+
+
+
+## FOODON
+
+7) Chlorinated (drinking water)
+
+Could maybe use [drinking water (purified)](http://purl.obolibrary.org/obo/FOODON_03301647), however that's less specific (could be any type of treatment). Should we perhaps create a foodon class for chlorinated water, or perhaps a pato quality for chemically treated with subclass chlorinated? 
+
+8) aquaculture
+
+Is it ok to use FOODON [aquaculture](http://purl.obolibrary.org/obo/FOODON_03520111) as it's a subclass of geographic places and regions (subclass of material entity)?
+
+
+## ECOCORE
 
 
 22) epiphyte
@@ -194,7 +208,7 @@ reptilia are not a monophyletic clade there are three main groups [Crocodylia](h
 
 
 
-# UBERON
+## UBERON
 
 * [anterior naris](http://purl.obolibrary.org/obo/UBERON_2001427) 
 
