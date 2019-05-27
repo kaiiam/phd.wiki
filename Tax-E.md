@@ -94,6 +94,9 @@ for example the ceca cecum were duplicates, check ``root > Host-associated > Mam
 
 They appear to be the same term, should collapse this into one term likely more similar example with intestines etc.
 
+* Digestive system vs Gastrointestinal tract
+
+I'm wondering if the ``Gastrointestinal tract`` classes should be subclasses of ``Digestive system`` classes in mammals. I think yes
 
 
 
