@@ -190,3 +190,7 @@ Ants such as termites and leaf cutter ants (as well as some beetles) cultivate f
 For termites worker ants will make ``fungus combs`` by masticating woody material evacute it (out of their bodies) by semi-digesting it and using the resulting pseudofeces, which is then molded into ``fungus combs``. The ``fungus combs`` are innoculated with fungal spores, which grow into hyphae and digest the woody cellulose material. A termite colony will amasses a large number of fungus combs, which they will gather into a series of galleries (fungal galleries) atop the nest called a fungus garden. Amazing. 
 
 Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
+
+* UBERON
+
+[anterior naris](http://purl.obolibrary.org/obo/UBERON_2001427) has no definition. Comment saying term was sourced from another ontology needs to be checked for compatibility with uberon. 
