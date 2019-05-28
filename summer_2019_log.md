@@ -2,11 +2,13 @@
 
 **May 2019**
 
-[may.07](https://github.com/kaiiam/phd/wiki/summer_2019_log#may07)
+[may.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
 
 
 
-# may.07
+# may.28
+
+Have previously been working on the EBI/JGI GOLD microbiome terms, see [my Tax-E page](https://github.com/kaiiam/phd/wiki/Tax-E#issues).
 
 I was going through the [JGI GOLD](https://gold.jgi.doe.gov/distribution) (see ``Biosample Ecosystem Classification`` and ``Ecosystem Tree``), many of the publicly shown microbiome samples are publicly availible in NCBI and you can follow the links through the JGI pages to get to the SRX numbers. Hence I think it may actually be possible (perhaps a better way like an API also exists) to grab all (or most of) that JGI microbiome data in addition to the EBI data. Especially once I've added JGI paths to the microbiome terms, as I have done with the EBI path URLs. Taken together, I could harness both the EBI and JGI metagenome dataholdings in the kmer based retrieval problem to predict/suggest a new sample's microbiome annotation term. Bonnie and I had previously discussed this, however now that I have a better feel for the JGI dataholdings, which are larger than those at EBI MGNIFY, I think we could really pull this off. It's leveraging the best of both worlds Pier and Chris' defacto life science/omics data annotation ontology, and the Hurwitz lab's kmer analytics. 
 
