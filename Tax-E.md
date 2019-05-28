@@ -184,6 +184,11 @@ make ``chemostat`` class, subclass of bioreactor
 
 may or may not be necessary for these bioreactor classes.
 
+* Bioremediation
+
+may EBI/JGI Bioremediation classes, could maybe make a ``bioremediation environment`` or similar class ideally as subclass of [anthropogenic environment](http://purl.obolibrary.org/obo/ENVO_01000313) perhaps also a ``bioremediation`` process class to link it to the environment class. 
+
+
 
 
 
