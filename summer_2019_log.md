@@ -2,11 +2,44 @@
 
 **May 2019**
 
-[may.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
+[May.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#may02),
+[May.04](https://github.com/kaiiam/phd/wiki/summer_2019_log#may04),
+[May.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
 
 
+# May.02
 
-# may.28
+From Alise Illyong's [Biospectra](https://docs.google.com/document/d/1ohmx6jgNFwWY86o1XAySHFkk1Qv_mKj3_3zksmYLTLA/edit?ts=5cca40ee) writeup. Probably not useful for what I want to do, go with [simka](https://github.com/GATB/simka) instead. 
+
+[Alise's kmers and taxonomy review paper](https://docs.google.com/document/d/104zMI7fOJSbSqYis4bIX4aDIXpKC8FD0julz61AKPCQ/edit) could be useful to understand the tools. 
+
+Multiple comparative metagenomics using multiset k-mer counting, Alise suggested I start with this. Does all vs all metagenomic comparison based on all kmers in all samples (only take first x number of reads from each genome). Designed to run on HPCs, vs Lira which required a hadoop architecture. Can also check out the authors thesis for citations.
+
+basic ebi biome ontology term retrieval project outline:
+
+* Make "Bins" collections of metagenomes by biome. Using the EBI hierarchy and metagenomes
+
+* Run all vs all comparison using simka -> outputs distance matrix.
+
+* in distance matrix (jaccard or bray curtis) make clusters by biome, along biome taxonomic levels (biome hierarchy). Could test in a leave one out cross validation setup or with designated testing and training split (bootstrapping). Could also do k-nearest neighbors. -> calc stats false positives precision recall etc.
+
+First pass could manually get biome samples like with TaxE, for future iterations could hit the EBI API to get all samples associated with a biome. Unfortunately for many there aren't metagenomes (just amplicon)
+
+Would be good to test how well it performs at different hierarchical levels soil vs marine vs human etc vs within marine hierarchy like I did for taxe. Also test how well it does when the samples are from different sequencing technologies illunina only vs mix of technologies. Also test the use of different ecological distance metrics jaccard vs bray curtis. Maybe also test different clustering methods to retrieve from the clusters centroids is the first way I can think of but look into this I'm sure this exists.
+
+If these initial tests don't seem to pan out, ditch the idea and move on. If all this works then we'd consider writing our own version which selects only subsets of kmers (statistically determined to be relevant) to speed things up, final version would have the precomputed kmer spectra and for a new metagenome it would simply be a matter of scanning for those kmers and calculating a distance.
+
+# May.04
+
+[A call for standardized classification of metagenome projects](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2010.02270.x) paper which describes the original metagenomes ontology which both the EBI and JGI use for their metagenomes. This is effectively what I'm ontologizing (rather than just ebi). But I need to to find an updated list of these terms if it exists the http://www.genomesonline.org/pdf/MetagenomesOntology.pdf link is down. I found this [GOLD Ecosystems Tree View](https://gold.jgi.doe.gov/cgi-bin/GOLD/bin/distribution#Classification) however it takes forever to load. 
+
+Citation for JGI IMG: [IMG/M: a data management and analysissystem for metagenomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2238950/). Newer paper for GOLD: [Genomes OnLine database (GOLD) v.7: updates and new features](https://academic.oup.com/nar/article/47/D1/D649/5144132)
+
+should also cite [FOAM (Functional Ontology Assignments for Metagenomes): a Hidden Markov Model (HMM) database with environmental focus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4231724/) for ch2 work, similar thing that's been done. Probably also cite this paper [](https://www.sciencedirect.com/science/article/pii/S1369848607000453)
+
+Should cite this for ch1 for similar projects to PM http://metagenomesonline.org/
+
+# May.28
 
 Have previously been working on the EBI/JGI GOLD microbiome terms, see [my Tax-E page](https://github.com/kaiiam/phd/wiki/Tax-E#issues).
 
