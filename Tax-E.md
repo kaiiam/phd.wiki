@@ -166,6 +166,25 @@ Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/c
 
 
 
+### Engineered 
+
+* Biogas plant
+
+can use [biogas](http://purl.obolibrary.org/obo/ENVO_01000556) and [industrial building](http://purl.obolibrary.org/obo/ENVO_00003861) in axioms. 
+
+* Wet fermentation
+
+subclass of Biogas plant, where it does a wet fermentation process (could make dry fermentation too?)
+
+* Continuous culture
+
+make ``chemostat`` class, subclass of bioreactor
+
+* inoculum
+
+may or may not be necessary for these bioreactor classes.
+
+
 
 
 ## FOODON
