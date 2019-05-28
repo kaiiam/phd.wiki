@@ -42,7 +42,10 @@
 **March 2019**
 
 [Apr.01](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr01),
-
+[Apr.03](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr03),
+[Apr.04](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr04),
+[Apr.08](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr08),
+[Apr.09](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr09),
 
 # Jan.07
 
@@ -1196,7 +1199,7 @@ A paper (or papers) could involve:
 
 5) prompt user with suggested annotation term, (or list if multiple from different clusters), while displaying it in context within the ENVO biome hierarchy. The user could then accept the suggested term or search the hierarchy starting at the suggested one to find an appropriate one. If no appropriate term exists there could be a button which links to the ENVO issue tracker helping to automate the creation of a message for the creation of  term request. 
 
-# apr.04
+# Apr.04
 
 [Jeff Oliver learn-r](https://github.com/jcoliver/learn-r)
 
@@ -1208,12 +1211,12 @@ parse line by line
 use regex make a capture group could use re.search  want the >gi|
 datastruct to hold what clustered use a dict? perhaps set is better.
 
-# apr.08
+# Apr.08
 
 [Amazon continuum metagenomes paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/2049-2618-2-17) perhaps Alise and I can do something with this. 
 
 
-# apl.09
+# Apr.09
 
 ## 1st talk AquaDiv
 
@@ -1259,7 +1262,7 @@ built on HILUCS from the INSPIRE vocabulary. (which is maybe connected to the CG
 
 also from minerva intelligence in Vancouver BC.
 
-# apr.10
+# Apr.10
 
 Notes from Pier:
 
@@ -1269,7 +1272,7 @@ He believes there is a rational for the retrieval of ontology terms idea, it wou
 
 Biomes: make a sublcass of biome (for now) like microbial biome, with relation to PCO:microbial community. Some editors notes about the semantics of biome the issues therein etc microbial adaptation vs just habitation. Have all the ebi biome classes be subclasses thereof. 
 
-# apr.17
+# Apr.17
 
 jellyfish Kraken centrifuge. Matt thinks the kmer based retrieval should work. 
 
@@ -1283,7 +1286,7 @@ stuff he's up to today: trying to integrate the semantics from a bunch of system
 
 [Experimental-OBO-Core](https://github.com/OBOFoundry/Experimental-OBO-Core)
 
-# apr.23
+# Apr.23
 
 LDA
 
@@ -1303,11 +1306,11 @@ Here is the [Original gensim site](https://radimrehurek.com/gensim/models/ldamod
 
 [Here is an older one from 2016](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/topic_modeling_Gensim.ipynb)
 
-# apr.25
+# Apr.25
 
 [Malaspina project site](http://www.expedicionmalaspina.es/) and [publication](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lob.10008)
 
-# may.02
+# May.02
 
 From Alise Illyong's [Biospectra](https://docs.google.com/document/d/1ohmx6jgNFwWY86o1XAySHFkk1Qv_mKj3_3zksmYLTLA/edit?ts=5cca40ee) writeup. Probably not useful for what I want to do, go with [simka](https://github.com/GATB/simka) instead. 
 
@@ -1329,7 +1332,7 @@ Would be good to test how well it performs at different hierarchical levels soil
 
 If these initial tests don't seem to pan out, ditch the idea and move on. If all this works then we'd consider writing our own version which selects only subsets of kmers (statistically determined to be relevant) to speed things up, final version would have the precomputed kmer spectra and for a new metagenome it would simply be a matter of scanning for those kmers and calculating a distance.
 
-# may.04
+# May.04
 
 [A call for standardized classification of metagenome projects](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2010.02270.x) paper which describes the original metagenomes ontology which both the EBI and JGI use for their metagenomes. This is effectively what I'm ontologizing (rather than just ebi). But I need to to find an updated list of these terms if it exists the http://www.genomesonline.org/pdf/MetagenomesOntology.pdf link is down. I found this [GOLD Ecosystems Tree View](https://gold.jgi.doe.gov/cgi-bin/GOLD/bin/distribution#Classification) however it takes forever to load. 
 
