@@ -248,3 +248,7 @@ in Mammalian Phenotype Ontology not in UBERON maybe ask them to take it in?
 * Bacteriome
 
 see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ insects have to host bacterial symbionts. Make and push UBERON term for this. 
+
+* Endoperitrophic space
+
+EBI has it as subclass of stomach but according to this [wiki page](https://en.wikipedia.org/wiki/Peritrophic_matrix) the endoperitrophic space is within the midgut.
