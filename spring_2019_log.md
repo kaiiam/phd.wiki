@@ -39,13 +39,18 @@
 [Mar.27](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar27),
 [Mar.28](https://github.com/kaiiam/phd/wiki/spring_2019_log#mar28),
 
-**March 2019**
+**April 2019**
 
 [Apr.01](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr01),
 [Apr.03](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr03),
 [Apr.04](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr04),
 [Apr.08](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr08),
 [Apr.09](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr09),
+[Apr.10](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr10),
+[Apr.17](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr17),
+[Apr.23](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr23),
+[Apr.25](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr25),
+
 
 # Jan.07
 
