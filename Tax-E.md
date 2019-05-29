@@ -198,7 +198,24 @@ see [wiki page](https://en.wikipedia.org/wiki/Microbial_enhanced_oil_recovery)
 
 see [this paper](https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/btpr.5420020307)
 
-#### lab
+* Solid waste
+
+we have [waste material](http://purl.obolibrary.org/obo/ENVO_00002264) which could serve as superclass. 
+
+* Composting
+
+could make subclass of soild waster ``compost waste``, we have [compost](http://purl.obolibrary.org/obo/ENVO_00002170) to serve as axiom. 
+
+* grass
+
+we don't have the environmental material grass. 
+
+Also why is [solid environmental material](http://purl.obolibrary.org/obo/ENVO_01000814) is a subclass of [ice](http://purl.obolibrary.org/obo/ENVO_01001125)?
+
+
+#### laboratory culture terms
+
+we'll need terms for the following, which can perhaps be subclasses of the [biotic mesoscopic physical object](http://purl.obolibrary.org/obo/ENVO_01000009) as sister classes to ``tissue culture``?:
 
 * Lab enrichment
 
@@ -211,6 +228,14 @@ see [this paper](https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/btpr.5420
 * Marine media
 
 * Undefined media
+
+* Lab Synthesis
+
+is a mess with data from Human blood serum, Synthetic, and Deep sea subsurface microbial communities... Don't know what to do with this. 
+
+We also need to figure out what to do with ``Modeled``, ``Simulated communities (DNA mixture)``, ``Simulated communities (microbial mixture)``, ``Simulated communities (sequence read mixture)``, ``Sanger``. Could use the ENVO [mock community](http://purl.obolibrary.org/obo/ENVO_01001059) term. Which is a subclass of ``cell culture`` which is incorrectly a subclass of ``tissue culture`` confusion between eukaryotic cell cultures and prokaryotic enrichment cultures. 
+
+
 
 
 ## FOODON
