@@ -5,6 +5,7 @@
 [May.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#may02),
 [May.04](https://github.com/kaiiam/phd/wiki/summer_2019_log#may04),
 [May.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
+[May.29](https://github.com/kaiiam/phd/wiki/summer_2019_log#may29),
 
 
 # May.02
