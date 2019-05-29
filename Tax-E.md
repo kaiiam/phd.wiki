@@ -212,6 +212,33 @@ we don't have the environmental material grass.
 
 Also why is [solid environmental material](http://purl.obolibrary.org/obo/ENVO_01000814) is a subclass of [ice](http://purl.obolibrary.org/obo/ENVO_01001125)?
 
+* Landfill leachate
+
+have [leachate](http://purl.obolibrary.org/obo/ENVO_00002141) to serve as superclass. 
+
+* Mine water
+
+either use [mine drainage](http://purl.obolibrary.org/obo/ENVO_00001996) or make class for ``mine wastewater`` subclass of [industrial wastewater](http://purl.obolibrary.org/obo/ENVO_01000964) maybe add axiom in mine drainage to this. 
+
+* Petrochemical
+
+make class such as ``petrochemical wastewater`` subclass of [industrial wastewater](http://purl.obolibrary.org/obo/ENVO_01000964) and add axiom to [petroleum](http://purl.obolibrary.org/obo/ENVO_00002984)
+
+* Anammox
+
+perhaps make ECOCORE class for anammox organism subclass of [chemolithoautotroph](http://purl.obolibrary.org/obo/ECOCORE_00000124) I believe. 
+
+* Nutrient removal
+
+these all are wastewater treatment bioreactors
+
+* Biological phosphorus removal
+
+make a class such as ``phosphorus removal bioreactor``
+
+* Dissolved organics (aerobic)
+
+I think a term for dissolved organic carbon (like I've created in PMO to push to ENVO) should work here hopefully. same for ``Dissolved organics (anaerobic)`` I'll add the aerobic and anaerobic qualities. 
 
 #### laboratory culture terms
 
