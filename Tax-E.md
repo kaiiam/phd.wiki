@@ -188,8 +188,29 @@ may or may not be necessary for these bioreactor classes.
 
 may EBI/JGI Bioremediation classes, could maybe make a ``bioremediation environment`` or similar class ideally as subclass of [anthropogenic environment](http://purl.obolibrary.org/obo/ENVO_01000313) perhaps also a ``bioremediation`` process class to link it to the environment class. 
 
+* Biotransformation
 
+* Microbial enhanced oil recovery
 
+see [wiki page](https://en.wikipedia.org/wiki/Microbial_enhanced_oil_recovery)
+
+* Microbial solubilization of coal
+
+see [this paper](https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/btpr.5420020307)
+
+#### lab
+
+* Lab enrichment
+
+* Defined media
+
+* Aerobic media
+
+* Anaerobic media
+
+* Marine media
+
+* Undefined media
 
 
 ## FOODON
