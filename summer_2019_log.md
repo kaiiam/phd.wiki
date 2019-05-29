@@ -51,3 +51,9 @@ Need to look into using MGNIFY's API, as well as if JGI has an API otherwise how
 # May.29
 
 Link to our summer internship undergraduate student [Shelby's github repo](https://github.com/shelbynelson/summer-internship)
+
+Found all the existing purls to serve in axioms for the ``engineered microbiome`` classes. After I fill these out the plan is to make the necessary PR's finish off the ``environmental microbiome`` classes. Then I can do a first release of the EBI/JGI classes which includes all of the environmental classes which are at least in EBI. We'll see if Chris is provided with JGI urls to link to, if so I could add those as well. 
+
+releasing this before my talk would be ideal, so I can point to it and say look the environmental ones are done. I'll need to come up with some good examples from of ``environmental microbiome`` classes to use for my talk which perhaps relate to the UNSDGIO and or Essential Variables (EOV). Pier and Chris like the plan of presenting the idea of (ENVO microbiome x terms) with axiom determined by (x env feature term) which maps to (x SWEET) terms.
+
+
