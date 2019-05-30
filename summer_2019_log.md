@@ -6,7 +6,7 @@
 [May.04](https://github.com/kaiiam/phd/wiki/summer_2019_log#may04),
 [May.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
 [May.29](https://github.com/kaiiam/phd/wiki/summer_2019_log#may29),
-
+[May.30](https://github.com/kaiiam/phd/wiki/summer_2019_log#may30),
 
 # May.02
 
@@ -57,3 +57,6 @@ Found all the existing purls to serve in axioms for the ``engineered microbiome`
 releasing this before my talk would be ideal, so I can point to it and say look the environmental ones are done. I'll need to come up with some good examples from of ``environmental microbiome`` classes to use for my talk which perhaps relate to the UNSDGIO and or Essential Variables (EOV). Pier and Chris like the plan of presenting the idea of (ENVO microbiome x terms) with axiom determined by (x env feature term) which maps to (x SWEET) terms.
 
 
+# May.30
+
+link to google drive for [EBI/JGI biomes](https://docs.google.com/document/d/1OY4wLOuK24F-BlZ6aWkjGQ7JxZiuIcnWROOCXE1FLn0/edit?ts=5ceff7ca#) project from chris 
