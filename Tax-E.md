@@ -3,6 +3,8 @@ Taxonomy of Ecosystems
 
 The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=0) where I am working to create ENVO terms for EBI as well as the JGI GOLD database.
 
+[envo microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
+
 First take at the project, classifying ecosystem taxonomy via clustering functional gene abundances from metagenomes see the [github rep here](https://github.com/hurwitzlab/tax-e)
 
 [Link to the basecamp folder](https://3.basecamp.com/3861925/projects/9069926) 
