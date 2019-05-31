@@ -7,6 +7,7 @@
 [May.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#may28),
 [May.29](https://github.com/kaiiam/phd/wiki/summer_2019_log#may29),
 [May.30](https://github.com/kaiiam/phd/wiki/summer_2019_log#may30),
+[May.31](https://github.com/kaiiam/phd/wiki/summer_2019_log#may31),
 
 # May.02
 
@@ -60,3 +61,7 @@ releasing this before my talk would be ideal, so I can point to it and say look 
 # May.30
 
 link to google drive for [EBI/JGI biomes](https://docs.google.com/document/d/1OY4wLOuK24F-BlZ6aWkjGQ7JxZiuIcnWROOCXE1FLn0/edit?ts=5ceff7ca#) project from chris 
+
+# May.31
+
+[envo microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
