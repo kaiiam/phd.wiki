@@ -23,6 +23,8 @@ First take at the project, classifying ecosystem taxonomy via clustering functio
 
 [UBERON](https://github.com/kaiiam/phd/wiki/Tax-E#uberon)
 
+[EMPO](https://github.com/kaiiam/phd/wiki/Tax-E#empo)
+
 
 ## structural issues 
 
@@ -351,3 +353,39 @@ see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ inse
 * Endoperitrophic space
 
 EBI has it as subclass of stomach but according to this [wiki page](https://en.wikipedia.org/wiki/Peritrophic_matrix) the endoperitrophic space is within the midgut.
+
+# EMPO
+
+I wasn't able to find microbiome terms which to link to the following EMPO subset terms as axioms:
+
+[aerosol environment](http://purl.obolibrary.org/obo/ENVO_01001052)
+
+[non-saline aerosol environment](http://purl.obolibrary.org/obo/ENVO_01001054)
+
+[saline aerosol environment](http://purl.obolibrary.org/obo/ENVO_01001053)
+
+[environment associated with a plant part or small plant](http://purl.obolibrary.org/obo/ENVO_01001057)
+
+[environment determined by a plant substance](http://purl.obolibrary.org/obo/ENVO_01001031)
+
+[environment associated with an animal part or small animal](http://purl.obolibrary.org/obo/ENVO_01001055)
+
+[environment determined by a biofilm on a fungal surface](http://purl.obolibrary.org/obo/ENVO_01001035)
+
+[environment determined by a biofilm on a non-saline surface](http://purl.obolibrary.org/obo/ENVO_01001051)
+
+[environment determined by a biofilm on a plant surface](http://purl.obolibrary.org/obo/ENVO_01001032)
+
+[environment determined by a biofilm on a saline surface](http://purl.obolibrary.org/obo/ENVO_01001056)
+
+[environment determined by a biofilm on an animal surface](http://purl.obolibrary.org/obo/ENVO_01001034)
+
+[environment determined by a metazoan secretion](http://purl.obolibrary.org/obo/ENVO_01001030)
+
+
+Reprend avec ``fresh water`` in EMPO. 
+
+
+I noticed that in human there are no ``Foregut`` ``Midgut`` or ``Stomach`` classes Should these be added when I "fill in" un-represented classes?
+
+I had previously added [environment determined by a metazoan secretion](http://purl.obolibrary.org/obo/ENVO_01001030) to ``animal feces associated microbiome`` but [fecal environment](http://purl.obolibrary.org/obo/ENVO_01001029) was more appropriate. It would probably be good to fill in all possible uberon classes for all organismal groupings, for example ``animal excretory system`` could make the list of all the organismal groupings and cross with the uberon terms (making sure it makes sense and they exist in those animal etc). 
