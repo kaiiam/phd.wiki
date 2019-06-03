@@ -395,3 +395,5 @@ I wasn't able to find microbiome terms which to link to the following EMPO subse
 I noticed that in human there are no ``Foregut`` ``Midgut`` or ``Stomach`` classes Should these be added when I "fill in" un-represented classes?
 
 I had previously added [environment determined by a metazoan secretion](http://purl.obolibrary.org/obo/ENVO_01001030) to ``animal feces associated microbiome`` but [fecal environment](http://purl.obolibrary.org/obo/ENVO_01001029) was more appropriate. It would probably be good to fill in all possible uberon classes for all organismal groupings, for example ``animal excretory system`` could make the list of all the organismal groupings and cross with the uberon terms (making sure it makes sense and they exist in those animal etc). 
+
+add [saline lake sediment](http://purl.obolibrary.org/obo/ENVO_00002209) when I clean up the athalasic/thalaci issue. 
