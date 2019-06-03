@@ -382,8 +382,9 @@ I wasn't able to find microbiome terms which to link to the following EMPO subse
 
 [environment determined by a metazoan secretion](http://purl.obolibrary.org/obo/ENVO_01001030)
 
+[non-saline environment](http://purl.obolibrary.org/obo/ENVO_01001003)
 
-Reprend avec ``fresh water`` in EMPO. 
+
 
 
 I noticed that in human there are no ``Foregut`` ``Midgut`` or ``Stomach`` classes Should these be added when I "fill in" un-represented classes?
