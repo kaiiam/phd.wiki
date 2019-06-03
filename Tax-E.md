@@ -388,7 +388,9 @@ I wasn't able to find microbiome terms which to link to the following EMPO subse
 
 [saline environment](http://purl.obolibrary.org/obo/ENVO_01001040) Used subclass saline water environment
 
-Reprend avect ``sediment environment``
+[single strain cell culture](http://purl.obolibrary.org/obo/ENVO_01001060)
+
+[sterile water environment](http://purl.obolibrary.org/obo/ENVO_01001042)
 
 I noticed that in human there are no ``Foregut`` ``Midgut`` or ``Stomach`` classes Should these be added when I "fill in" un-represented classes?
 
