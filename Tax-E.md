@@ -141,11 +141,6 @@ Will probably need to add a term for diffuse flow to envo, and link it to EBI ``
 
 The current envo [seamount](http://purl.obolibrary.org/obo/ENVO_00000264) has exact synonym ``submarine volcano``, upon examination of the [wiki submarine volcano](https://en.wikipedia.org/wiki/Submarine_volcano) page, we see that they are potentially active magma-releasing volcanoes, whereas [seamounts](https://en.wikipedia.org/wiki/Seamount) are formed from volcanic activity, but (as far as I can tell) aren't active. Should we perhaps change the exact synonym in seamount away from ``submarine volcano`` and make a new ``submarine volcano`` class? 
 
-* epilimnion and hypolimnion
-
-**ISSUE POSTED**
-
-The current [epilimnion](http://purl.obolibrary.org/obo/ENVO_00002131) and [hypolimnion](http://purl.obolibrary.org/obo/ENVO_00002130) terms are in the astronomical body part hierarchy as subclasses of ``lake layer``. In order to properly axiomatize the GOLD/EBI lentic ``Epilimnion`` and ``Hypolimnion`` terms, we need to refer to epilimnion and hypolimnion which are not in ``lakes`` but rather in any more general ``water body``. Would it make sense to move these epilimnion and hypolimnion classes away from ``lake layer`` to ``water body`` under ``aquatic layer`` or perhaps to leave the ``lake layer`` terms and create new ``water body`` classes? Or perhaps something else as I understand we are trying to move away from ``environmental feature`` classes?
 
 * athalassic saline lake, epilimnion and hypolimnion 
 
@@ -167,7 +162,9 @@ For termites worker ants will make ``fungus combs`` by masticating woody materia
 
 Original article about it [Fungus-Growing Ants](https://science.sciencemag.org/content/153/3736/587)
 
+* gulf
 
+Perhaps we can make an ENVO ``gulf`` class subclass of [coastal inlet](http://purl.obolibrary.org/obo/ENVO_00000137) see wiki page [here](https://en.wikipedia.org/wiki/Gulf)
 
 
 ### Engineered 
