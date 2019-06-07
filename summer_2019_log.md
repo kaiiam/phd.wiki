@@ -9,6 +9,10 @@
 [May.30](https://github.com/kaiiam/phd/wiki/summer_2019_log#may30),
 [May.31](https://github.com/kaiiam/phd/wiki/summer_2019_log#may31),
 
+**June 2019**
+
+[Jun.07](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun07),
+
 # May.02
 
 From Alise Illyong's [Biospectra](https://docs.google.com/document/d/1ohmx6jgNFwWY86o1XAySHFkk1Qv_mKj3_3zksmYLTLA/edit?ts=5cca40ee) writeup. Probably not useful for what I want to do, go with [simka](https://github.com/GATB/simka) instead. 
@@ -65,3 +69,7 @@ link to google drive for [EBI/JGI biomes](https://docs.google.com/document/d/1OY
 # May.31
 
 [envo microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
+
+# Jun.07
+
+Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/). [PM Issues page](https://gist.github.com/mbomhoff/8a2eeae83f52e09117196946593ffdbe) from Matt to help with. First release of [Planet Microbe Ontology](https://github.com/hurwitzlab/planet-microbe-ontology/releases).
