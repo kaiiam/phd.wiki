@@ -365,8 +365,6 @@ I wasn't able to find microbiome terms which to link to the following EMPO subse
 
 [saline aerosol environment](http://purl.obolibrary.org/obo/ENVO_01001053)
 
-[environment associated with a plant part or small plant](http://purl.obolibrary.org/obo/ENVO_01001057)
-
 [environment determined by a plant substance](http://purl.obolibrary.org/obo/ENVO_01001031)
 
 [environment associated with an animal part or small animal](http://purl.obolibrary.org/obo/ENVO_01001055)
