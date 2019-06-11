@@ -267,6 +267,7 @@ is a mess with data from Human blood serum, Synthetic, and Deep sea subsurface m
 
 We also need to figure out what to do with ``Modeled``, ``Simulated communities (DNA mixture)``, ``Simulated communities (microbial mixture)``, ``Simulated communities (sequence read mixture)``, ``Sanger``. Could use the ENVO [mock community](http://purl.obolibrary.org/obo/ENVO_01001059) term. Which is a subclass of ``cell culture`` which is incorrectly a subclass of ``tissue culture`` confusion between eukaryotic cell cultures and prokaryotic enrichment cultures. 
 
+Link to https://github.com/EnvironmentOntology/envo/issues/613. 
 
 
 
