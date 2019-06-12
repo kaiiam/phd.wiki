@@ -78,7 +78,7 @@ Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/)
 
 [Bonnie and Elisha's AGU session](https://agu.confex.com/agu/fm19/prelim.cgi/Session/83177) I feel like I should try to go. 
 
-[ontology tips from chris mungall](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit#heading=h.vj9rox1m0in9)
+[ontology tips from chris mungall](https://douroucouli.wordpress.com/category/ontotip/), [as well as google drive about similar things](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit#heading=h.vj9rox1m0in9)
 
 Tacc:
 
