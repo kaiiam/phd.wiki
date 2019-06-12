@@ -157,3 +157,5 @@ if (!require("gplots")) {
    library(gplots)
    }
 ```
+
+on TACC will be storing the data ``/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1`` for the first experiment using simka. 
