@@ -77,3 +77,17 @@ Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/)
 # Jun.12
 
 [Bonnie and Elisha's AGU session](https://agu.confex.com/agu/fm19/prelim.cgi/Session/83177) I feel like I should try to go. 
+
+Tacc:
+
+```
+---------------------- Project balances for user kaiiam -----------------------
+| Name           Avail SUs     Expires |                                      |
+| iPlant-Collabs       6570  2020-03-31 |                                      |
+------------------------- Disk quotas for user kaiiam -------------------------
+| Disk         Usage (GB)     Limit    %Used   File Usage       Limit   %Used |
+| /home1              0.0      10.0     0.00           11      200000    0.01 |
+| /work               0.0    1024.0     0.00            4     3000000    0.00 |
+| /scratch            0.0       0.0     0.00           12           0    0.00 |
+-------------------------------------------------------------------------------
+```
