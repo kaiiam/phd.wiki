@@ -142,3 +142,9 @@ Command for visualizing results with metadata annotations:
 scp to get files from HPC to local computer to run the visualizations. 
 
 ``scp -r kaiiam@stampede2.tacc.utexas.edu:/home1/06091/kaiiam/software/simka-v1.5.0-bin-Linux/example/simka_results simka_results`` (have tacc code ready). 
+
+try authors visualizations:
+
+from here: ``~/Desktop/software/ebi_biomes/paper2/example_test
+
+``python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results/ -pca -heatmap -tree``
