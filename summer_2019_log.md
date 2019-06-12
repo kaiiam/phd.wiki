@@ -147,4 +147,13 @@ try authors visualizations:
 
 from here: ``~/Desktop/software/ebi_biomes/paper2/example_test
 
-``python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results/ -pca -heatmap -tree``
+``python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results_out/ -pca -heatmap -tree``
+
+got the heatmaps to work (weren't as the source code went) by adding ``repos = "http://cran.us.r-project.org`` to the heatmap.r script in simka.
+
+```
+if (!require("gplots")) {
+   install.packages("gplots", dependencies = TRUE, repos = "http://cran.us.r-project.org")
+   library(gplots)
+   }
+```
