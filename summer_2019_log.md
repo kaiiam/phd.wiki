@@ -101,3 +101,40 @@ Tacc:
 
 Alise suggests put most of your stuff in work. You can put as much as you want in Scratch, but it is erased after a few weeks. As per Ken usually install tools on home and store data in work.
 
+[Simka github](https://github.com/GATB/simka) trying to install simka-v1.5.0-bin-Linux.tar.gz
+
+as modifed per [Install a binary release of simka page](https://github.com/GATB/simka#install-a-binary-release-of-simka) doing it on ``~/software``
+
+```
+wget https://github.com/GATB/simka/releases/download/v1.5.0/simka-v1.5.0-bin-Linux.tar.gz
+gunzip simka-v1.5.0-bin-Linux.tar.gz
+tar -xf simka-v1.5.0-bin-Linux.tar
+cd simka-v1.5.0-bin-Linux
+chmod +x bin/* example/*.sh
+```
+Test it out:
+```
+cd example
+./simple_test.sh
+```
+
+it works partial output:
+
+```
+Output dir: ./simka_results/
+
+Simka
+
+
+
+*** Test: PASSED
+
+Command used:
+	../bin/simka -in ../example/simka_input.txt -out ./simka_results/ -out-tmp ./simka_temp_output
+
+Command for visualizing results:
+	python ../scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results/ -pca -heatmap -tree
+
+Command for visualizing results with metadata annotations:
+	python ../scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results/ -pca -heatmap -tree -metadata-in ../example/dataset_metadata.csv -metadata-variable VARIABLE_1
+```
