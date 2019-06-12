@@ -138,3 +138,7 @@ Command for visualizing results:
 Command for visualizing results with metadata annotations:
 	python ../scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results/ -pca -heatmap -tree -metadata-in ../example/dataset_metadata.csv -metadata-variable VARIABLE_1
 ```
+
+scp to get files from HPC to local computer to run the visualizations. 
+
+``scp -r kaiiam@stampede2.tacc.utexas.edu:/home1/06091/kaiiam/software/simka-v1.5.0-bin-Linux/example/simka_results simka_results`` (have tacc code ready). 
