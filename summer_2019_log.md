@@ -159,3 +159,10 @@ if (!require("gplots")) {
 ```
 
 on TACC will be storing the data ``/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1`` for the first experiment using simka. 
+
+manually choose samples for test run:
+
+TARA Shotgun Sequencing of Tara Oceans DNA samples corresponding to size fractions for prokaryotes. ENA page: https://www.ebi.ac.uk/ena/data/view/PRJEB1787
+
+
+
