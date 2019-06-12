@@ -78,6 +78,8 @@ Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/)
 
 [Bonnie and Elisha's AGU session](https://agu.confex.com/agu/fm19/prelim.cgi/Session/83177) I feel like I should try to go. 
 
+[ontology tips from chris mungall](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit#heading=h.vj9rox1m0in9)
+
 Tacc:
 
 ```
@@ -91,3 +93,5 @@ Tacc:
 | /scratch            0.0       0.0     0.00           12           0    0.00 |
 -------------------------------------------------------------------------------
 ```
+
+``/home1/06091/kaiiam`` ``/scratch/06091/kaiiam`` and ``/work/06091/kaiiam`` are my directories. Based on the above table it looks like the Disk quota limits are the difference, so I presume I'll just do stuff on /work as it has the best specs. 
