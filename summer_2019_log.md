@@ -167,3 +167,4 @@ TARA Shotgun Sequencing of Tara Oceans DNA samples corresponding to size fractio
 Doing it on tacc ``/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1`` and my computer ``~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_1``
 
 
+try and modify ``awk -F "," '{ split ($8,array," "); sub ("\"","",array[1]); sub (NR,"",$0); sub (",","",$0); print $0 > array[1] }' file.txt`` from [this stack overflow](https://stackoverflow.com/questions/10217663/splitting-csv-file-and-excluding-column-in-output-using-bash-sed-or-awk#10218778) to splitt the dataset_metadatta.csv into the ftp  links and get them.
