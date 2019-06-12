@@ -73,3 +73,7 @@ link to google drive for [EBI/JGI biomes](https://docs.google.com/document/d/1OY
 # Jun.07
 
 Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/). [PM Issues page](https://gist.github.com/mbomhoff/8a2eeae83f52e09117196946593ffdbe) from Matt to help with. First release of [Planet Microbe Ontology](https://github.com/hurwitzlab/planet-microbe-ontology/releases). Updated the ontology to have definitions, so it could be useful when rendered on the site. I also made the HOT_Delong_metatranscriptomes datapackage
+
+# Jun.12
+
+[Bonnie and Elisha's AGU session](https://agu.confex.com/agu/fm19/prelim.cgi/Session/83177) I feel like I should try to go. 
