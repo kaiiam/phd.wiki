@@ -147,9 +147,9 @@ try authors visualizations:
 
 from here: ``~/Desktop/software/ebi_biomes/paper2/example_test
 
-``python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results_out/ -pca -heatmap -tree``
+``python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results_out/ -pca -heatmap -tree -metadata-in dataset_metadata.csv -metadata-variable VARIABLE_2``
 
-got the heatmaps to work (weren't as the source code went) by adding ``repos = "http://cran.us.r-project.org`` to the heatmap.r script in simka.
+got the heatmaps to work (weren't as the source code went) by adding ``repos = "http://cran.us.r-project.org`` to the heatmap.r script in simka. I also added the metadata to the command, putting the dataset_metadata.csv file in the same directory, (will need to do that when scping from tacc).
 
 ```
 if (!require("gplots")) {
