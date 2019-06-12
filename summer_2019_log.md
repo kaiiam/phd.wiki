@@ -162,7 +162,8 @@ on TACC will be storing the data ``/work/06091/kaiiam/stampede2/ch2/simka_microb
 
 manually choose samples for test run:
 
-TARA Shotgun Sequencing of Tara Oceans DNA samples corresponding to size fractions for prokaryotes. ENA page: https://www.ebi.ac.uk/ena/data/view/PRJEB1787
+TARA Shotgun Sequencing of Tara Oceans DNA samples corresponding to size fractions for prokaryotes. ENA page: https://www.ebi.ac.uk/ena/data/view/PRJEB1787 instead use the metagenomes from MGNIFY I had previously cooked up for the [Tax_e](https://github.com/hurwitzlab/tax-e/tree/master/metagenomes) analysis, except instead of randomly selecting a small subset as we did before, I'll narrow them down by sorting the csv's by ``MGnify ID`` unique project, and just take one (or a few for dataset2) samples from each. This way I know they're all metagenomic WGS, and from the variety of environments and it's a comparison to how it sort of worked when we classified by functional predicted orfs, so we can compare that to kmer space. 
 
+Doing it on tacc ``/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1`` and my computer ``~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_1``
 
 
