@@ -12,6 +12,7 @@
 **June 2019**
 
 [Jun.07](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun07),
+[Jun.12](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun12),
 
 # May.02
 
@@ -80,6 +81,8 @@ Link to newly released [Planet Microbe](http://www.planetmicrobe.org/project/#/)
 
 [ontology tips from chris mungall](https://douroucouli.wordpress.com/category/ontotip/), [as well as google drive about similar things](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit#heading=h.vj9rox1m0in9)
 
+Picking up on [the SIMKA kmer based retrieval plan](https://github.com/kaiiam/phd/wiki/spring_2019_log#apr03):
+
 Tacc:
 
 ```
@@ -95,3 +98,6 @@ Tacc:
 ```
 
 ``/home1/06091/kaiiam`` ``/scratch/06091/kaiiam`` and ``/work/06091/kaiiam`` are my directories. Based on the above table it looks like the Disk quota limits are the difference, so I presume I'll just do stuff on /work as it has the best specs. 
+
+Alise suggests put most of your stuff in work. You can put as much as you want in Scratch, but it is erased after a few weeks. As per Ken usually install tools on home and store data in work.
+
