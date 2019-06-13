@@ -205,4 +205,13 @@ needs user and pass. Alise recomends to just use wget.
 
 manually parralleized via [screen](https://linuxize.com/post/how-to-use-linux-screen/). Geting everything I wanted for dataset1 that way. 
 
+Tried it first with just 4 metagenomes saved to ``~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_0/simka_results``
 
+```
+marine_oceanic_454:    SRR062154.fastq.gz
+marine_deep_chl_max:    ERR1701760_1.fastq.gz
+human_fecal1:    ERR1549323_1.fastq.gz
+human_fecal2:    ERR1600436_1.fastq.gz
+```
+
+get those results back ``scp -r kaiiam@stampede2.tacc.utexas.edu:/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1/dataset1/simka_results ~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_0/simka_results``
