@@ -223,3 +223,11 @@ From Alise:
 [minion pore tools](https://poretools.readthedocs.io/en/latest/index.html)
 
 ``export PATH=$PATH:/home1/06091/kaiiam/.local/bin`` but in the end it didn't work and the minion nanopore format is too wierd. Will probaby not use, keep to illumina, 454, and ion torrent. 
+
+got kicked off because I was on the head node
+
+do it (more) properly with 
+
+```sbatch -p normal -n 28 -N 8 -t 48 ./dataset1.sh```
+
+-p normal priority, -n total core count -N total node cound -t time (I hope in hours)
