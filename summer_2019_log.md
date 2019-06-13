@@ -13,6 +13,7 @@
 
 [Jun.07](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun07),
 [Jun.12](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun12),
+[Jun.13](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun13),
 
 # May.02
 
@@ -168,3 +169,21 @@ Doing it on tacc ``/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1`` and my
 
 
 try and modify ``awk -F "," '{ split ($8,array," "); sub ("\"","",array[1]); sub (NR,"",$0); sub (",","",$0); print $0 > array[1] }' file.txt`` from [this stack overflow](https://stackoverflow.com/questions/10217663/splitting-csv-file-and-excluding-column-in-output-using-bash-sed-or-awk#10218778) to splitt the dataset_metadatta.csv into the ftp  links and get them.
+
+# Jun.13
+
+picking up from yesterday: 
+
+``cut -d ";" -f 1,3 dataset_metadata.csv`` works
+
+wget for ebi files is super slow, ftp also slow. Trying [aspera](https://downloads.asperasoft.com/en/downloads/) [based on this ebi page](https://www.ebi.ac.uk/ena/browse/read-download#downloading_files_ftp)
+
+```
+[login3@~/software]$ ./ibm-aspera-connect-3.9.1.171801-linux-g2.12-64.sh
+
+Installing IBM Aspera Connect
+
+Deploying IBM Aspera Connect (/home1/06091/kaiiam/.aspera/connect) for the current user only.
+
+Install complete.
+```
