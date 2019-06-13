@@ -187,3 +187,22 @@ Deploying IBM Aspera Connect (/home1/06091/kaiiam/.aspera/connect) for the curre
 
 Install complete.
 ```
+
+from [this page on aspera for ebi](https://www.ebi.ac.uk/ega/about/ftp-aspera)
+
+try:
+
+```
+ascp -QT -l 300m -P33001 -i /home1/06091/kaiiam/.aspera/connect/etc/asperaweb_id_dsa.openssh era-fasp@fasp.sra.ebi.ac.uk:ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR977/ERR977412/ERR977412_1.fastq.gz .
+```
+
+didn't work try running it from ``~/.aspera/connect/bin``
+
+```
+./ascp -P33001 -O33001 -QT -L- -l 1000M ega-box-233@fasp.ega.ebi.ac.uk:/vol1/fastq/ERR174/002/ERR1742652/ERR1742652.fastq.gz /work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1/dataset1/
+```
+needs user and pass. Alise recomends to just use wget. 
+
+manually parralleized via [screen](https://linuxize.com/post/how-to-use-linux-screen/). Geting everything I wanted for dataset1 that way. 
+
+
