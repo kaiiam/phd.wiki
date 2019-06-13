@@ -215,3 +215,7 @@ human_fecal2:    ERR1600436_1.fastq.gz
 ```
 
 get those results back ``scp -r kaiiam@stampede2.tacc.utexas.edu:/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1/dataset1/simka_results ~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_0/simka_results``
+
+From Alise:
+
+> use the presence-absence Jaccard (which is the original one). Another good metric is the abundance Bray-curtis. 
