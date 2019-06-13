@@ -226,8 +226,31 @@ From Alise:
 
 got kicked off because I was on the head node
 
+see [stampede 2 userguide](https://portal.tacc.utexas.edu/user-guides/stampede2)
+
 do it (more) properly with 
 
 ```sbatch -p normal -n 28 -N 8 -t 48 ./dataset1.sh```
 
 -p normal priority, -n total core count -N total node cound -t time (I hope in hours)
+
+```
+-----------------------------------------------------------------
+          Welcome to the Stampede2 Supercomputer
+-----------------------------------------------------------------
+
+No reservation for this job
+--> Verifying valid submit host (login4)...OK
+--> Verifying valid jobname...OK
+--> Enforcing max jobs per user...OK
+--> Verifying availability of your home dir (/home1/06091/kaiiam)...OK
+--> Verifying availability of your work dir (/work/06091/kaiiam/stampede2)...OK
+--> Verifying availability of your scratch dir (/scratch/06091/kaiiam)...OK
+--> Verifying valid ssh keys...OK
+--> Verifying access to desired queue (normal)...OK
+--> Verifying job request is within current queue limits...OK
+--> Checking available allocation (iPlant-Collabs)...OK
+Submitted batch job 3780672
+```
+
+check jobs via ``squeue -u kaiiam``
