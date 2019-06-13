@@ -219,3 +219,7 @@ get those results back ``scp -r kaiiam@stampede2.tacc.utexas.edu:/work/06091/kai
 From Alise:
 
 > use the presence-absence Jaccard (which is the original one). Another good metric is the abundance Bray-curtis. 
+
+[minion pore tools](https://poretools.readthedocs.io/en/latest/index.html)
+
+``export PATH=$PATH:/home1/06091/kaiiam/.local/bin`` but in the end it didn't work and the minion nanopore format is too wierd. Will probaby not use, keep to illumina, 454, and ion torrent. 
