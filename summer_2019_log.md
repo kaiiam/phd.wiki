@@ -14,6 +14,7 @@
 [Jun.07](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun07),
 [Jun.12](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun12),
 [Jun.13](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun13),
+[Jun.14](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun14),
 
 # May.02
 
@@ -254,3 +255,13 @@ Submitted batch job 3780672
 ```
 
 check jobs via ``squeue -u kaiiam``
+
+# Jun.14
+
+Launched dataset2 job. 
+
+command to extract the useful results form ``simka_results_out`` and ``simka_results`` dirs. 
+
+```
+mkdir simka_results_out/use && cp simka_results_out/hclust_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/heatmap_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/pca_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/hclust_abundance_braycurtis.png simka_results_out/use && cp simka_results_out/heatmap_abundance_braycurtis.png simka_results_out/use && cp simka_results_out/pca_abundance_braycurtis.png simka_results_out/use && mkdir csv && cp simka_results/mat_presenceAbsence_jaccard.csv.gz csv && cp simka_results/mat_abundance_braycurtis.csv.gz csv
+```
