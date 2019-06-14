@@ -260,8 +260,21 @@ check jobs via ``squeue -u kaiiam``
 
 Launched dataset2 job. 
 
+semi pipeline to run from ``~/Desktop/software/ebi_biomes/paper2/simka_microbiomes_X`` folder:
+
+```
+scp -r kaiiam@stampede2.tacc.utexas.edu:/work/06091/kaiiam/stampede2/ch2/simka_microbiomes_1/dataset1/simka_results ./simka_results
+```
+
+```
+python ~/Desktop/software/simka/simka-v1.5.0-bin-Darwin/scripts/visualization/run-visualization.py -in ./simka_results/ -out ./simka_results_out/ -pca -heatmap -tree 
+```
+
+note I removed "-metadata-in dataset_metadata.csv -metadata-variable microbiome_label" from above as it wasn't working
+
+
 command to extract the useful results form ``simka_results_out`` and ``simka_results`` dirs. 
 
 ```
-mkdir simka_results_out/use && cp simka_results_out/hclust_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/heatmap_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/pca_presenceAbsence_jaccard.png simka_results_out/use && cp simka_results_out/hclust_abundance_braycurtis.png simka_results_out/use && cp simka_results_out/heatmap_abundance_braycurtis.png simka_results_out/use && cp simka_results_out/pca_abundance_braycurtis.png simka_results_out/use && mkdir csv && cp simka_results/mat_presenceAbsence_jaccard.csv.gz csv && cp simka_results/mat_abundance_braycurtis.csv.gz csv
+mkdir simka_results_out/use ; cp simka_results_out/hclust_presenceAbsence_jaccard.png simka_results_out/use ; cp simka_results_out/heatmap_presenceAbsence_jaccard.png simka_results_out/use ; cp simka_results_out/pca_presenceAbsence_jaccard.png simka_results_out/use ; cp simka_results_out/hclust_abundance_braycurtis.png simka_results_out/use ; cp simka_results_out/heatmap_abundance_braycurtis.png simka_results_out/use ; cp simka_results_out/pca_abundance_braycurtis.png simka_results_out/use ; mkdir csv ; cp simka_results/mat_presenceAbsence_jaccard.csv.gz csv ; cp simka_results/mat_abundance_braycurtis.csv.gz csv
 ```
