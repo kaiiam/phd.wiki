@@ -309,3 +309,30 @@ WHERE
 }
 
 ```
+
+This query gets any ?s term which is [determined by](http://purl.obolibrary.org/obo/RO_0002507) a ?x term. 
+
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl> 
+PREFIX obo-term: <http://purl.obolibrary.org/obo/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT ?s ?x
+
+FROM <http://purl.obolibrary.org/obo/merged/ENVO>
+
+WHERE
+{
+?s a owl:Class .
+?s owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo-term:RO_0002507 ; 
+   owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?x .
+
+?x rdfs:label  ?label.
+}
+```
+
+Put them together to get any y envo term which is determined by a x term which is or has a subclass which links to SWEETRealm:Soil. 
+
+
