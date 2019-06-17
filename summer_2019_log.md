@@ -290,3 +290,22 @@ Simka job cancled due to time limit try:
 # Jun.17
 
 ran ``sbatch -p normal -n 28 -N 8 -t 24:00:00 ./dataset3.sh`` for dataset3 with 73 marine and human samples. Marine samples from dataset2 and human samples from respiratory systems,skin,blood,oral and fecal. 
+
+prototype sparql query for talk. Finds any envo classes which are or have a subclass which links to SWEETRealm:Soil. Run from http://www.ontobee.org/sparql
+
+```
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl> 
+
+SELECT DISTINCT ?s ?label
+FROM <http://purl.obolibrary.org/obo/merged/ENVO>
+
+WHERE
+{
+?s a owl:Class .
+
+?s rdfs:subClassOf*/<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SWEETRealm:Soil"^^<http://www.w3.org/2001/XMLSchema#string> .
+?s rdfs:label ?label .
+
+}
+
+```
