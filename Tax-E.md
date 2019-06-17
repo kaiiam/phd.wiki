@@ -356,6 +356,10 @@ see [wiki page](https://en.wikipedia.org/wiki/Bacteriome) specialized organ inse
 
 EBI has it as subclass of stomach but according to this [wiki page](https://en.wikipedia.org/wiki/Peritrophic_matrix) the endoperitrophic space is within the midgut.
 
+* periodontal pocket
+
+exists as [MP term](http://purl.obolibrary.org/obo/MP_0030490) but could it be in UBERON?
+
 # EMPO
 
 I wasn't able to find microbiome terms which to link to the following EMPO subset terms as axioms:
