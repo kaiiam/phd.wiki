@@ -333,6 +333,30 @@ WHERE
 }
 ```
 
-Put them together to get any y envo term which is determined by a x term which is or has a subclass which links to SWEETRealm:Soil. 
+Put them together to get any s envo term which is determined by a x term which is or has a subclass which links to SWEETRealm:Soil, and if ?s term has a ?y inSubset link return that. Once I push the microbiome terms, I should be able to run this replacing the ``inSubset`` with ``hasDbXref`` to retrieve the JGI/MGNIFY links to genomic data which correspond to the input SWEET term. 
 
 
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl> 
+PREFIX obo-term: <http://purl.obolibrary.org/obo/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT ?s ?x ?y
+
+FROM <http://purl.obolibrary.org/obo/merged/ENVO>
+
+WHERE
+{
+?s a owl:Class .
+?s owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:onProperty obo-term:RO_0002507 ; 
+   owl:equivalentClass/owl:intersectionOf/rdf:rest/rdf:first/owl:someValuesFrom ?x .
+
+?x rdfs:label  ?label.
+?x rdfs:subClassOf*/<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SWEETRealm:Soil"^^<http://www.w3.org/2001/XMLSchema#string> .
+?x rdfs:label ?label .
+
+?s rdfs:subClassOf*/<http://www.geneontology.org/formats/oboInOwl#inSubset> ?y .
+}
+```
