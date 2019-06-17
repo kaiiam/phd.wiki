@@ -15,6 +15,7 @@
 [Jun.12](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun12),
 [Jun.13](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun13),
 [Jun.14](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun14),
+[Jun.17](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun17),
 
 # May.02
 
@@ -284,3 +285,8 @@ mkdir simka_results_out/use ; cp simka_results_out/hclust_presenceAbsence_jaccar
 Simka job cancled due to time limit try:
 
 ```sbatch -p normal -n 28 -N 8 -t 24:00:00 ./dataset2.sh```
+
+
+# Jun.17
+
+ran ``sbatch -p normal -n 28 -N 8 -t 24:00:00 ./dataset3.sh`` for dataset3 with 73 marine and human samples. Marine samples from dataset2 and human samples from respiratory systems,skin,blood,oral and fecal. 
