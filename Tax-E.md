@@ -360,6 +360,10 @@ EBI has it as subclass of stomach but according to this [wiki page](https://en.w
 
 exists as [MP term](http://purl.obolibrary.org/obo/MP_0030490) but could it be in UBERON?
 
+* paunch
+
+* Proctodeal segment
+
 # EMPO
 
 I wasn't able to find microbiome terms which to link to the following EMPO subset terms as axioms:
