@@ -371,47 +371,47 @@ with method = abundance_braycurtis, k = 7 neighbors, the accuracy is 0.651162790
 for the latter we get a visual of how well it's working by printing out the label for each along with the top matches:
 
 ```
-coastal Counter({'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1})
-coastal Counter({'intertidal': 4, 'coastal': 1, 'hydrothermal_vent': 1, 'oceanic': 1})
-coastal Counter({'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1})
-coastal Counter({'coastal': 4, 'intertidal': 3})
-coastal Counter({'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1})
-coastal Counter({'intertidal': 4, 'hydrothermal_vent': 1, 'oceanic': 1, 'coastal': 1})
-coastal Counter({'oceanic': 4, 'coastal': 1, 'intertidal': 1, 'hydrothermal_vent': 1})
-coastal Counter({'oceanic': 6, 'hydrothermal_vent': 1})
-hydrothermal_vent Counter({'hydrothermal_vent': 3, 'oceanic': 3, 'intertidal': 1})
-hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 1, 'coastal': 1, 'intertidal': 1})
-hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 2, 'intertidal': 1})
-hydrothermal_vent Counter({'hydrothermal_vent': 5, 'coastal': 1, 'oceanic': 1})
-hydrothermal_vent Counter({'oceanic': 2, 'coastal': 2, 'intertidal': 2, 'hydrothermal_vent': 1})
-hydrothermal_vent Counter({'oceanic': 4, 'hydrothermal_vent': 2, 'coastal': 1})
-hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 2, 'coastal': 1})
-intertidal Counter({'intertidal': 4, 'coastal': 2, 'hydrothermal_vent': 1})
-intertidal Counter({'intertidal': 5, 'coastal': 1, 'oceanic': 1})
-intertidal Counter({'intertidal': 4, 'coastal': 1, 'oceanic': 1, 'hydrothermal_vent': 1})
-intertidal Counter({'intertidal': 6, 'oceanic': 1})
-intertidal Counter({'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 2})
-intertidal Counter({'oceanic': 3, 'coastal': 2, 'intertidal': 2})
-intertidal Counter({'intertidal': 4, 'coastal': 3})
-intertidal Counter({'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 1, 'coastal': 1})
-intertidal Counter({'intertidal': 5, 'coastal': 1, 'oceanic': 1})
-intertidal Counter({'intertidal': 2, 'oceanic': 2, 'hydrothermal_vent': 2, 'coastal': 1})
-intertidal Counter({'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1})
-intertidal Counter({'oceanic': 5, 'intertidal': 1, 'coastal': 1})
-intertidal Counter({'intertidal': 4, 'coastal': 3})
-oceanic Counter({'oceanic': 6, 'hydrothermal_vent': 1})
-oceanic Counter({'oceanic': 6, 'coastal': 1})
-oceanic Counter({'oceanic': 5, 'coastal': 1, 'intertidal': 1})
-oceanic Counter({'oceanic': 3, 'intertidal': 2, 'hydrothermal_vent': 1, 'coastal': 1})
-oceanic Counter({'oceanic': 5, 'coastal': 1, 'intertidal': 1})
-oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
-oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
-oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
-oceanic Counter({'oceanic': 6, 'coastal': 1})
-oceanic Counter({'oceanic': 4, 'intertidal': 1, 'coastal': 1, 'hydrothermal_vent': 1})
-oceanic Counter({'hydrothermal_vent': 2, 'oceanic': 2, 'intertidal': 2, 'coastal': 1})
-oceanic Counter({'oceanic': 7})
-oceanic Counter({'intertidal': 2, 'oceanic': 2, 'coastal': 2, 'hydrothermal_vent': 1})
-oceanic Counter({'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1})
-oceanic Counter({'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1})
+coastal: 'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1
+coastal: 'intertidal': 4, 'coastal': 1, 'hydrothermal_vent': 1, 'oceanic': 1
+coastal: 'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1
+coastal: 'coastal': 4, 'intertidal': 3
+coastal: 'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1
+coastal: 'intertidal': 4, 'hydrothermal_vent': 1, 'oceanic': 1, 'coastal': 1
+coastal: 'oceanic': 4, 'coastal': 1, 'intertidal': 1, 'hydrothermal_vent': 1
+coastal: 'oceanic': 6, 'hydrothermal_vent': 1
+hydrothermal_vent: 'hydrothermal_vent': 3, 'oceanic': 3, 'intertidal': 1
+hydrothermal_vent: 'hydrothermal_vent': 4, 'oceanic': 1, 'coastal': 1, 'intertidal': 1
+hydrothermal_vent: 'hydrothermal_vent': 4, 'oceanic': 2, 'intertidal': 1
+hydrothermal_vent: 'hydrothermal_vent': 5, 'coastal': 1, 'oceanic': 1
+hydrothermal_vent: 'oceanic': 2, 'coastal': 2, 'intertidal': 2, 'hydrothermal_vent': 1
+hydrothermal_vent: 'oceanic': 4, 'hydrothermal_vent': 2, 'coastal': 1
+hydrothermal_vent: 'hydrothermal_vent': 4, 'oceanic': 2, 'coastal': 1
+intertidal: 'intertidal': 4, 'coastal': 2, 'hydrothermal_vent': 1
+intertidal: 'intertidal': 5, 'coastal': 1, 'oceanic': 1
+intertidal: 'intertidal': 4, 'coastal': 1, 'oceanic': 1, 'hydrothermal_vent': 1
+intertidal: 'intertidal': 6, 'oceanic': 1
+intertidal: 'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 2
+intertidal: 'oceanic': 3, 'coastal': 2, 'intertidal': 2
+intertidal: 'intertidal': 4, 'coastal': 3
+intertidal: 'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 1, 'coastal': 1
+intertidal: 'intertidal': 5, 'coastal': 1, 'oceanic': 1
+intertidal: 'intertidal': 2, 'oceanic': 2, 'hydrothermal_vent': 2, 'coastal': 1
+intertidal: 'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1
+intertidal: 'oceanic': 5, 'intertidal': 1, 'coastal': 1
+intertidal: 'intertidal': 4, 'coastal': 3
+oceanic: 'oceanic': 6, 'hydrothermal_vent': 1
+oceanic: 'oceanic': 6, 'coastal': 1
+oceanic: 'oceanic': 5, 'coastal': 1, 'intertidal': 1
+oceanic: 'oceanic': 3, 'intertidal': 2, 'hydrothermal_vent': 1, 'coastal': 1
+oceanic: 'oceanic': 5, 'coastal': 1, 'intertidal': 1
+oceanic: 'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1
+oceanic: 'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1
+oceanic: 'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1
+oceanic: 'oceanic': 6, 'coastal': 1
+oceanic: 'oceanic': 4, 'intertidal': 1, 'coastal': 1, 'hydrothermal_vent': 1
+oceanic: 'hydrothermal_vent': 2, 'oceanic': 2, 'intertidal': 2, 'coastal': 1
+oceanic: 'oceanic': 7
+oceanic: 'intertidal': 2, 'oceanic': 2, 'coastal': 2, 'hydrothermal_vent': 1
+oceanic: 'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1
+oceanic: 'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1
 ```
