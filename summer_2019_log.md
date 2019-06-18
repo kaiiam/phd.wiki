@@ -360,3 +360,58 @@ WHERE
 ?s rdfs:subClassOf*/<http://www.geneontology.org/formats/oboInOwl#inSubset> ?y .
 }
 ```
+
+# Jun.18
+
+Best results from simka run 2 (dataset 3 is still computing went over 24 hours and is now in the queue to restart) 
+
+with method = presenceAbsence_jaccard, k = 5 neighbors, the accuracy is 0.627906976744186
+with method = abundance_braycurtis, k = 7 neighbors, the accuracy is 0.6511627906976745
+
+for the latter we get a visual of how well it's working by printing out the label for each along with the top matches:
+
+```
+coastal Counter({'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1})
+coastal Counter({'intertidal': 4, 'coastal': 1, 'hydrothermal_vent': 1, 'oceanic': 1})
+coastal Counter({'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1})
+coastal Counter({'coastal': 4, 'intertidal': 3})
+coastal Counter({'intertidal': 3, 'coastal': 2, 'oceanic': 1, 'hydrothermal_vent': 1})
+coastal Counter({'intertidal': 4, 'hydrothermal_vent': 1, 'oceanic': 1, 'coastal': 1})
+coastal Counter({'oceanic': 4, 'coastal': 1, 'intertidal': 1, 'hydrothermal_vent': 1})
+coastal Counter({'oceanic': 6, 'hydrothermal_vent': 1})
+hydrothermal_vent Counter({'hydrothermal_vent': 3, 'oceanic': 3, 'intertidal': 1})
+hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 1, 'coastal': 1, 'intertidal': 1})
+hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 2, 'intertidal': 1})
+hydrothermal_vent Counter({'hydrothermal_vent': 5, 'coastal': 1, 'oceanic': 1})
+hydrothermal_vent Counter({'oceanic': 2, 'coastal': 2, 'intertidal': 2, 'hydrothermal_vent': 1})
+hydrothermal_vent Counter({'oceanic': 4, 'hydrothermal_vent': 2, 'coastal': 1})
+hydrothermal_vent Counter({'hydrothermal_vent': 4, 'oceanic': 2, 'coastal': 1})
+intertidal Counter({'intertidal': 4, 'coastal': 2, 'hydrothermal_vent': 1})
+intertidal Counter({'intertidal': 5, 'coastal': 1, 'oceanic': 1})
+intertidal Counter({'intertidal': 4, 'coastal': 1, 'oceanic': 1, 'hydrothermal_vent': 1})
+intertidal Counter({'intertidal': 6, 'oceanic': 1})
+intertidal Counter({'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 2})
+intertidal Counter({'oceanic': 3, 'coastal': 2, 'intertidal': 2})
+intertidal Counter({'intertidal': 4, 'coastal': 3})
+intertidal Counter({'intertidal': 3, 'oceanic': 2, 'hydrothermal_vent': 1, 'coastal': 1})
+intertidal Counter({'intertidal': 5, 'coastal': 1, 'oceanic': 1})
+intertidal Counter({'intertidal': 2, 'oceanic': 2, 'hydrothermal_vent': 2, 'coastal': 1})
+intertidal Counter({'coastal': 3, 'oceanic': 2, 'intertidal': 1, 'hydrothermal_vent': 1})
+intertidal Counter({'oceanic': 5, 'intertidal': 1, 'coastal': 1})
+intertidal Counter({'intertidal': 4, 'coastal': 3})
+oceanic Counter({'oceanic': 6, 'hydrothermal_vent': 1})
+oceanic Counter({'oceanic': 6, 'coastal': 1})
+oceanic Counter({'oceanic': 5, 'coastal': 1, 'intertidal': 1})
+oceanic Counter({'oceanic': 3, 'intertidal': 2, 'hydrothermal_vent': 1, 'coastal': 1})
+oceanic Counter({'oceanic': 5, 'coastal': 1, 'intertidal': 1})
+oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
+oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
+oceanic Counter({'oceanic': 5, 'coastal': 1, 'hydrothermal_vent': 1})
+oceanic Counter({'oceanic': 6, 'coastal': 1})
+oceanic Counter({'oceanic': 4, 'intertidal': 1, 'coastal': 1, 'hydrothermal_vent': 1})
+oceanic Counter({'hydrothermal_vent': 2, 'oceanic': 2, 'intertidal': 2, 'coastal': 1})
+oceanic Counter({'oceanic': 7})
+oceanic Counter({'intertidal': 2, 'oceanic': 2, 'coastal': 2, 'hydrothermal_vent': 1})
+oceanic Counter({'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1})
+oceanic Counter({'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1})
+```
