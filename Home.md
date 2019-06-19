@@ -12,3 +12,6 @@ Previous: [spring_2019_log](https://github.com/kaiiam/phd/wiki/spring_2019_log),
 
 [ENVO microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
+[Planet Microbe paper draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
+
+[kmer based microbiome retrieval paper draft](https://docs.google.com/document/d/1lXIb3Ca4G8Ki2dLQ6EzHzwPxlATF-EIf3DV3tItIl-s/edit)
