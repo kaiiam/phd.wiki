@@ -5,3 +5,10 @@ You can track my progress via my log pages which serve as a digital logbook.
 current: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log)
 
 Previous: [spring_2019_log](https://github.com/kaiiam/phd/wiki/spring_2019_log), [fall_2018_log](https://github.com/kaiiam/phd/wiki/fall_2018_log)
+
+# Important Documents 
+
+[PhD proposal draft](https://docs.google.com/document/d/1mfHDtHjCFGMAWeo4QXB7Mv1qmuWePhvVwH5Rm4pVzf4/edit)
+
+[ENVO microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
+
