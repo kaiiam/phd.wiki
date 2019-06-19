@@ -1,0 +1,1 @@
+Link to [kmer based microbiome retrieval paper](https://docs.google.com/document/d/1lXIb3Ca4G8Ki2dLQ6EzHzwPxlATF-EIf3DV3tItIl-s/edit)
