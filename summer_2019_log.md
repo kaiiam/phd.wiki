@@ -441,13 +441,13 @@ need to define dates for this (bonnie will make timeline on basecamp)
 
 bonnie not allowed to do line by line editing 
 
-Format like an NSF proposal (get bonnie to send me some examples )
+Format like an NSF proposal (get bonnie to send me some examples)
 
-executive summary
+* executive summary
 
-background lit review
+* background lit review
 
-each components
+* components
 
 Bonnie is also writing a datapiracy paper which I could get a chance to be on.
 
