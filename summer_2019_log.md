@@ -415,3 +415,9 @@ oceanic: 'intertidal': 2, 'oceanic': 2, 'coastal': 2, 'hydrothermal_vent': 1
 oceanic: 'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1
 oceanic: 'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1
 ```
+
+
+# Jun.19
+
+Thesis ideas: 
+chapter1 PM, with at least my role as the ontology paper if not another one later, ch2 microbiomes: paper1 the EBI/JGI gold microbiome envo paper, paper2 the kmer based retrieval. Chapter3 actually trying to compare omics/env metadata from different projects leveraging PM datasets. Obvious first step is a big correlational analysis of quantitative metadata with gene or taxon abundance, (run through all parameters in PM against all genes/taxa) similar to the Ed Delong paper you pulled data from. Finally try to do something with LDA, see if ordination of a samples genome within in an LDA space and the metadata in a PCOA space yield anything new ...
