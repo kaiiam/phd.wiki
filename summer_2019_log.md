@@ -430,3 +430,39 @@ From Torben:
 [Here’s a link to a DropBox containing a full GOLD (that’s what they said) dump:](https://www.dropbox.com/sh/6vt7ipfwm8xse84/AAAATkol6k9mvP8RqBuq5UZpa?dl=0)
 
 > Look at the GOLD_DATA_DUMP_PUBLIC_ONLY folder for the raw GOLD bits. The other files/directories in there are things I’m currently working on. You are free to look at all of it and use it for ontology development without concerns. If you have a need to make part of it publicly available to others, please ask and I will do whatever I can to make it possible. Anything that is in a folder labeled Torben* is probably something currently being worked on by me. You are free to look, but if you want to distribute anything further, you need to ask.
+
+Notes from meeting with Bonnie:
+
+phd proposal due 2 weeks before comps, proposal can be written exam 
+
+draft 2 weeks revisions 3 weeks then 3 weeks for oral exam part 1 proposal part 2 questions biology cyberinfrastructure (am I competent)
+
+need to define dates for this (bonnie will make timeline on basecamp)
+
+bonnie not allowed to do line by line editing 
+
+Format like an NSF proposal (get bonnie to send me some examples )
+
+executive summary
+
+background lit review
+
+each components
+
+Bonnie is also writing a datapiracy paper which I could get a chance to be on.
+
+earthcube wants registry of data and tools all FAIR
+
+community engagment 
+
+bonnie want's 4 Planet Microbe papers
+
+* 0th maybe announcement with Alise 1st.
+
+* 1st paper me 1st Alise nd ontology dp (like what I have) model for the community my ``3.1 Planet Microbe an experimental cyberinfrastructure system`` paper.
+
+* 2nd paper: Matt Ken Alise me, cyberinfrastructure development behind PM why postgress front end specifics about building the cyberinfrastructure use 4d search architecture  
+
+* 3rd paper: community paper (but not) My second paper about kmers making refined ontology terms avialbe layered in with PM. Enabling ontolgies for the everyday person paper maybe 2 papers one on the algritms. Convienced bonnie otherwise, this just ends up being my ``4.2 Kmer based metagenomic retrieval for term annotation suggestion`` paper
+
+* 4th paper: consolidation paper Alise or Bonnie first. Developed components cite it all in review package complete vision. 
