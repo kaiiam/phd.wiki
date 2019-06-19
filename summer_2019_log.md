@@ -421,3 +421,10 @@ oceanic: 'oceanic': 5, 'hydrothermal_vent': 1, 'coastal': 1
 
 Thesis ideas: 
 chapter1 PM, with at least my role as the ontology paper if not another one later, ch2 microbiomes: paper1 the EBI/JGI gold microbiome envo paper, paper2 the kmer based retrieval. Chapter3 actually trying to compare omics/env metadata from different projects leveraging PM datasets. Obvious first step is a big correlational analysis of quantitative metadata with gene or taxon abundance, (run through all parameters in PM against all genes/taxa) similar to the Ed Delong paper you pulled data from. Finally try to do something with LDA, see if ordination of a samples genome within in an LDA space and the metadata in a PCOA space yield anything new ...
+
+
+From Torben:
+
+[Here’s a link to a DropBox containing a full GOLD (that’s what they said) dump:](https://www.dropbox.com/sh/6vt7ipfwm8xse84/AAAATkol6k9mvP8RqBuq5UZpa?dl=0)
+
+> Look at the GOLD_DATA_DUMP_PUBLIC_ONLY folder for the raw GOLD bits. The other files/directories in there are things I’m currently working on. You are free to look at all of it and use it for ontology development without concerns. If you have a need to make part of it publicly available to others, please ask and I will do whatever I can to make it possible. Anything that is in a folder labeled Torben* is probably something currently being worked on by me. You are free to look, but if you want to distribute anything further, you need to ask.
