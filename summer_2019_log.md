@@ -18,6 +18,7 @@
 [Jun.17](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun17),
 [Jun.18](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun18),
 [Jun.19](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun19),
+[Jun.20](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun20),
 
 # May.02
 
@@ -476,3 +477,8 @@ bonnie want's 4 Planet Microbe papers
 JSON and RDF sounds similar to what were doing with frictionless. Should discuss it with Matt and Alise.
 
 I'll need to check out the [ESIP summer meeting schedule](https://2019esipsummermeeting.sched.com/) before I go.
+
+Playing with [MASH](https://github.com/marbl/mash): 
+
+[releases](https://github.com/marbl/Mash/releases) [documentation](https://mash.readthedocs.io/en/latest/)
+
