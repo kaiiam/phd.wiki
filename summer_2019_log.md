@@ -504,6 +504,7 @@ had to up the sketch size to -s 100000 to get differnces
 ERR010488.fastq.gz
 ERR1055664.fastq.gz	0.429909
 ERR1056317_1.fastq.gz	0.462914	0.295039
+Max p-value: 2.71832e-08
 ```
 
 -s 100000 -r -m 2 -k 31 gives:
@@ -512,12 +513,78 @@ ERR1056317_1.fastq.gz	0.462914	0.295039
 ERR010488.fastq.gz
 ERR1055664.fastq.gz	0.286256
 ERR1056317_1.fastq.gz	0.349025	0.234348
+Max p-value: 1.94274e-08
 ```
 
--s 1000000 -r -m 2 -k 31 gives: 
+-s 1000000 -r -m 2 -k 31 gives: a much better p value
 
 ```
 ERR010488.fastq.gz
 ERR1055664.fastq.gz	0.303511
 ERR1056317_1.fastq.gz	0.343144	0.235473
+Max p-value: 5.71557e-90
 ```
+
+-s 100000 -r -k 31 -b 2M with bloom filters of 2 (megabytes) gives:
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.326666
+ERR1056317_1.fastq.gz	0.349025	0.22771
+Max p-value: 6.86583e-09
+```
+
+-s 100000 -r -k 31 -b 20M. increasing the bloom filter size seemed to make it a little worse?
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.349025
+ERR1056317_1.fastq.gz	0.349025	0.226969
+Max p-value: 6.50473e-09
+```
+
+-s 100000 -r -k 31 -b 200K reduce to 200 kilobytes improves p values.
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.297109
+ERR1056317_1.fastq.gz	0.349025	0.235283
+Max p-value: 9.42697e-09
+```
+
+-s 100000 -r -k 31 -b 20K reduce to 20K and it got worse
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.286256
+ERR1056317_1.fastq.gz	0.349025	0.236245
+Max p-value: 1.71885e-08
+```
+
+-s 1000000 -r -k 31 -b 200K
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.308615
+ERR1056317_1.fastq.gz	0.352424	0.230014
+Max p-value: 3.0545e-69
+```
+
+-s 1000000 -r -k 27 -b 200K reducing k to 27 improves p value a lot.
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.34939
+ERR1056317_1.fastq.gz	0.388271	0.249148
+Max p-value: 1.78104e-76
+```
+
+-k 26 -> Max p-value: 5.00889e-63
+-k 28 -> Max p-value: 4.83173e-72
+
+Based on these mock trial runs (no idea how representative this is) but I've selected some mash parameters to try.
+
+```for x in *.fastq.gz; do mash sketch -s 1000000 -r -k 27 -b 200K $x ; done```
+
+```mash triangle *.msh```
+
