@@ -486,6 +486,38 @@ better to sketch first then calc distance. ``-r`` for raw reads, ``-m 2`` filter
 
 proto mash pipeline:
 
-``mash sketch -s 1000 -r -b -k 21 -c -o reference *.fna`` 
+``mash sketch -s 1000 -r -b -k 21 -c -o reference *.fna`` not working with the .fastq.gz
 
 ``mash triangle reference.msh > out.txt``
+
+try bash for loop based on ``for x in *.fastq.gz; do echo $x ; done``
+
+```for x in *.fastq.gz; do mash sketch -s 1000 -r -m 2 -k 21 $x ; done```
+
+```mash triangle *.msh```
+
+had to up the sketch size to -s 100000 to get differnces 
+
+-s 100000 -r -m 2 -k 21 gives:
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.429909
+ERR1056317_1.fastq.gz	0.462914	0.295039
+```
+
+-s 100000 -r -m 2 -k 31 gives:
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.286256
+ERR1056317_1.fastq.gz	0.349025	0.234348
+```
+
+-s 1000000 -r -m 2 -k 31 gives: 
+
+```
+ERR010488.fastq.gz
+ERR1055664.fastq.gz	0.303511
+ERR1056317_1.fastq.gz	0.343144	0.235473
+```
