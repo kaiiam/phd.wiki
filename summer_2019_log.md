@@ -466,3 +466,11 @@ bonnie want's 4 Planet Microbe papers
 * 3rd paper: community paper (but not) My second paper about kmers making refined ontology terms avialbe layered in with PM. Enabling ontolgies for the everyday person paper maybe 2 papers one on the algritms. Convienced bonnie otherwise, this just ends up being my ``4.2 Kmer based metagenomic retrieval for term annotation suggestion`` paper
 
 * 4th paper: consolidation paper Alise or Bonnie first. Developed components cite it all in review package complete vision. 
+
+# Jun.20
+
+[ISA tools](https://isa-tools.org/)
+
+> The open source ISA framework and tools help to manage an increasingly diverse set of life science, environmental and biomedical experiments that employing one or a combination of technologies.
+
+JSON and RDF sounds similar to what were doing with frictionless. Should discuss it with Matt and Alise.
