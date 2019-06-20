@@ -474,3 +474,5 @@ bonnie want's 4 Planet Microbe papers
 > The open source ISA framework and tools help to manage an increasingly diverse set of life science, environmental and biomedical experiments that employing one or a combination of technologies.
 
 JSON and RDF sounds similar to what were doing with frictionless. Should discuss it with Matt and Alise.
+
+I'll need to check out the [ESIP summer meeting schedule](https://2019esipsummermeeting.sched.com/) before I go.
