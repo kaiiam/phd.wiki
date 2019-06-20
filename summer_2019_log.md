@@ -483,3 +483,9 @@ Playing with [MASH](https://github.com/marbl/mash):
 [releases](https://github.com/marbl/Mash/releases) [documentation](https://mash.readthedocs.io/en/latest/)
 
 better to sketch first then calc distance. ``-r`` for raw reads, ``-m 2`` filters unique kmers ``-b`` to use a bloom filter to filter out most unique kmers using constant time memory ``-c`` stops read sketching once estimate average coverage is reached. ``-s`` for sketch size examples of refseq seem to be s=1000. ``-k`` for kmer size default is 21. As in any k-mer based method, larger k-mers will provide more specificity, while smaller k-mers will provide more sensitivity. Larger genomes will also require larger k-mers to avoid k-mers that are shared by chance. ``mash paste`` to cat sketch files of same size k. 
+
+proto mash pipeline:
+
+``mash sketch -s 1000 -r -b -k 21 -c -o reference *.fna`` 
+
+``mash triangle reference.msh > out.txt``
