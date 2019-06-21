@@ -19,6 +19,7 @@
 [Jun.18](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun18),
 [Jun.19](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun19),
 [Jun.20](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun20),
+[Jun.21](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun21),
 
 # May.02
 
@@ -588,3 +589,7 @@ Based on these mock trial runs (no idea how representative this is) but I've sel
 
 ```mash triangle *.msh```
 
+
+# Jun.21
+
+```mash triangle *.msh > dist_tri.csv```
