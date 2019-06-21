@@ -602,4 +602,5 @@ using mash distances, k = 7 neighbors, the accuracy is 0.6976744186046512 this h
 | --- | --- | --- |
 | marine | c | c |
 | human | d | c |
-| marine and human | d | c |
+| marine and human specific | d | c |
+| marine and human top level | d | c |
