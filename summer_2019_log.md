@@ -604,16 +604,18 @@ Results of analysis comparing MASH and SIMKA using marine and or human samples. 
 
 |  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) | Number of Neighbors|
 | --- | --- | --- | --- | --- |
+| marine only | x | x | 0.651 | 1 |
 | marine only | 0.674 | 0.674 | 0.605 | 3 |
 | marine only | 0.651 | 0.605 | 0.698 | 7 |
 | marine only | 0.581 | 0.535 | 0.465 | 14 |
 | marine only | 0.349 | 0.349 | 0.349 | 43 (all) |
-| human only | 0.323 | 0.323 | 1.0 | 3 |
+| human only | x | x | 0.419 | 1 |
+| human only | 0.323 | 0.323 | 0.323 | 3 |
 | human only | 0.419 | 0.452 | 0.387 | 7 |
 | human only | 0.516 | 0.516 | 0.516 | 14 |
 | human only | 0.516 | 0.516 | 0.516 | 31 (all) |
-| marine and human | 0.5 | 0.514 | x | 1 |
-| marine and human | 0.446 | 0.405 | x | 3 |
+| marine and human | 0.5 | 0.514 | 0.527 | 1 |
+| marine and human | 0.446 | 0.405 | 0.419 | 3 |
 | marine and human | 0.446 | 0.459 | 0.446 | 7 |
 | marine and human | 0.486 | 0.446 | 0.432 | 14 |
 | marine and human | 0.486 | 0.392 | 0.432 | 34 |
