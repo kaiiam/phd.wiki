@@ -603,7 +603,7 @@ using mash distances, k = 7 neighbors, the accuracy is 0.6976744186046512 this h
 Results of analysis comparing MASH and SIMKA using marine and or human samples. MASH run using ``-s 1000000 -r -k 27 -b 200K`` and SIMKA with defaults. 
 
 |  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | marine only | c | c | 0.698 (n=7) |
 | human only | c | d | 0.516 (n=14) |
 | marine and human | c | d | 0.432 (n=34) |
