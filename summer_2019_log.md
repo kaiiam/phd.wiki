@@ -605,6 +605,6 @@ Results of analysis comparing MASH and SIMKA using marine and or human samples. 
 |  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) |
 | --- | --- | --- | --- |
 | marine only | 0.651 (n=7) | 0.605 (n=7) | 0.698 (n=7) |
-| human only | c | d | 0.516 (n=14) |
+| human only | 0.516 (n=14) | 0.516 (n=14) | 0.516 (n=14) |
 | marine and human | c | d | 0.432 (n=34) |
 | marine v.s. human | c | d | 0.865 (n=34) |
