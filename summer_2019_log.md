@@ -593,3 +593,7 @@ Based on these mock trial runs (no idea how representative this is) but I've sel
 # Jun.21
 
 ```mash triangle *.msh > dist_tri.csv```
+
+This is insane running mash with ``-s 1000000 -r -k 27 -b 200K`` on the marine set gives:
+
+using mash distances, k = 7 neighbors, the accuracy is 0.6976744186046512 this higher than the predictions with simka!!!! which maxed out at 0.65!!
