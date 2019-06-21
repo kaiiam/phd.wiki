@@ -626,3 +626,8 @@ Results of analysis comparing MASH and SIMKA using marine and or human samples. 
 | marine v.s. human | 0.797 | 0.851 | 0.851 | 14 |
 | marine v.s. human | 0.770 | 0.784 | 0.865 | 34 |
 | marine v.s. human | 0.581 | 0.581 | 0.581 | 74 (all) |
+
+
+should run mash as I did for simka
+
+for x in *.fast*; do mash sketch -s 1000000 -r -k 21 -m 2 $x ; done
