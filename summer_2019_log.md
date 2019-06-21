@@ -630,4 +630,21 @@ Results of analysis comparing MASH and SIMKA using marine and or human samples. 
 
 should run mash as I did for simka
 
-for x in *.fast*; do mash sketch -s 1000000 -r -k 21 -m 2 $x ; done
+```for x in *.fast*; do mash sketch -s 1000000 -r -k 21 -m 2 $x ; done```
+
+Table again with MASH at k = 21 to be comparable 
+
+|  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) | Number of Neighbors|
+| --- | --- | --- | --- | --- |
+| marine only | 0.674 | 0.674 | x | 1 |
+| marine only | 0.674 | 0.674 | x | 3 |
+| marine only | 0.651 | 0.605 | x | 7 |
+| human only | 0.387 | 0.419 | x | 1 |
+| human only | 0.323 | 0.323 | x | 3 |
+| human only | 0.419 | 0.452 | x | 7 |
+| marine and human | 0.5 | 0.514 |x | 1 |
+| marine and human | 0.446 | 0.405 | x | 3 |
+| marine and human | 0.446 | 0.459 | x | 7 |
+| marine v.s. human | 0.865 | 0.865 | x | 1 |
+| marine v.s. human | 0.838 | 0.919 | x | 3 |
+| marine v.s. human | 0.838 | 0.878 | x | 7 |
