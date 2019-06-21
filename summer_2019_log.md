@@ -598,9 +598,13 @@ This is insane running mash with ``-s 1000000 -r -k 27 -b 200K`` on the marine s
 
 using mash distances, k = 7 neighbors, the accuracy is 0.6976744186046512 this higher than the predictions with simka!!!! which maxed out at 0.65!!
 
+## Retrieval results
+
+Results of analysis comparing MASH and SIMKA using marine and or human samples. MASH run using ``-s 1000000 -r -k 27 -b 200K`` and SIMKA with defaults. 
+
 |  | SIMKA | MASH |
 | --- | --- | --- |
-| marine only | c | c |
-| human only | d | c |
-| marine and human | d | 0.43243243243243246 |
-| marine v.s. human | d | 0.8648648648648649 |
+| marine only | c | 0.698 (n=7) |
+| human only | d | 0.516 (n=14) |
+| marine and human | d | 0.432 (n=34) |
+| marine v.s. human | d | 0.865 (n=34) |
