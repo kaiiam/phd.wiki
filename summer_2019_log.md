@@ -616,6 +616,7 @@ Results of analysis comparing MASH and SIMKA using marine and or human samples. 
 | marine and human | 0.486 | 0.446 | 0.432 | 14 |
 | marine and human | 0.486 | 0.392 | 0.432 | 34 |
 | marine and human | 0.0 | 0.0 | 0.0 | 74 |
+| marine v.s. human | 0.838 | 0.919 | 0.905 | 3 |
 | marine v.s. human | 0.838 | 0.878 | 0.878 | 7 |
 | marine v.s. human | 0.797 | 0.851 | 0.851 | 14 |
 | marine v.s. human | 0.770 | 0.784 | 0.865 | 34 |
