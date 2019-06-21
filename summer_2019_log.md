@@ -602,12 +602,12 @@ using mash distances, k = 7 neighbors, the accuracy is 0.6976744186046512 this h
 
 Results of analysis comparing MASH and SIMKA using marine and or human samples. MASH run using ``-s 1000000 -r -k 27 -b 200K`` and SIMKA with defaults. 
 
-|  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) |
-| --- | --- | --- | --- |
-| marine only | 0.651 (n=7) | 0.605 (n=7) | 0.698 (n=7) |
-| human only | 0.516 (n=14) | 0.516 (n=14) | 0.516 (n=14) |
-| marine and human | 0.486 (n=34) | 0.392 (n=34) | 0.432 (n=34) |
-| marine v.s. human | 0.838 (n=7) | 0.878 (n=7) | x (n=7) |
-| marine v.s. human | 0.797 (n=14) | 0.851 (n=14) | x (n=14) |
-| marine v.s. human | 0.770 (n=34) | 0.784 (n=34) | 0.865 (n=34) |
-| marine v.s. human | 0.581 (n=74) | 0.581 (n=74) | x (n=74) |
+|  | SIMKA (bray curtis) | SIMKA (Jaccard) | MASH (Jaccard est) | Number of Neighbors|
+| --- | --- | --- | --- | --- |
+| marine only | 0.651 (n=7) | 0.605 (n=7) | 0.698 (n=7) | 7 |
+| human only | 0.516 (n=14) | 0.516 (n=14) | 0.516 (n=14) | 14 |
+| marine and human | 0.486 (n=34) | 0.392 (n=34) | 0.432 (n=34) | 34 |
+| marine v.s. human | 0.838 (n=7) | 0.878 (n=7) | 0.878 (n=7) | 7 |
+| marine v.s. human | 0.797 (n=14) | 0.851 (n=14) | 0.851 (n=14) | 14 |
+| marine v.s. human | 0.770 (n=34) | 0.784 (n=34) | 0.865 (n=34) | 34 |
+| marine v.s. human | 0.581 (n=74) | 0.581 (n=74) | 0.581 (n=74) | 74 |
