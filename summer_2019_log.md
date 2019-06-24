@@ -663,3 +663,5 @@ from the first one:
 > Ammonia nitrogen is one of the major nitrogen forms in the nitrogen cycle, especially in natural waters [1]. Ammonia nitrogen consists of ammonia (NH3) and ammonium (NH4+) in natural waters. Ammonium is predominant when the pH is below 8.75, and ammonia is predominant when the pH is above 9.75 
 
 and the common methods are for quantitative analysis of ammonia nitrogen in natural water are the indophenol blue (IPB) spectrophotometric methods and o-phthalaldehyde (OPA) fluorometric methods. So my undestanding is it would be a measurment of both. 
+
+Also check out this paper on the [Marine microbial biodiversity, bioinformatics and biotechnology (M2B3) data reporting and service standards](https://environmentalmicrobiome.biomedcentral.com/articles/10.1186/s40793-015-0001-5) which is what OSD uses for their metadata reporting. Perhaps to cite for PM. 
