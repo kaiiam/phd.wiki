@@ -1007,7 +1007,7 @@ responding to the [pull request 720](https://github.com/EnvironmentOntology/envo
 
 # Mar.21
 
-Creating the OSD datpackage.json
+Creating the OSD datapackage.json
 
 from ``~/Desktop/software/planet-microbe-datapackages/OSD/ontology$``
 I ran:
