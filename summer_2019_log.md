@@ -20,6 +20,7 @@
 [Jun.19](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun19),
 [Jun.20](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun20),
 [Jun.21](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun21),
+[Jun.24](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun24),
 
 # May.02
 
@@ -648,3 +649,17 @@ Table again with MASH at k = 21 to be comparable
 | marine v.s. human | 0.865 | 0.865 | x | 1 |
 | marine v.s. human | 0.838 | 0.919 | x | 3 |
 | marine v.s. human | 0.838 | 0.878 | x | 7 |
+
+*Finish later when I'm back on TACC.
+
+# Jun.24
+
+Doing the datapackage for GOS, and I couldn't find details on their protocols anywhere for example what they used to measure ammonia. I was also worried about the fact that column is named ammonia, not ammonium as in the other cases. I looked around didn't find protocols but found these 2 papers:
+
+[Spectrophotometric determination of ammonia nitrogen in water by flow injection analysis based on NH3- o-phthalaldehyde -Na2SO3 reaction](https://www.sciencedirect.com/science/article/pii/S2214181216300301#bib5) and this paper [Determination of nanomolar levels of nutrients in seawater](https://reader.elsevier.com/reader/sd/pii/S0165993614001095?token=60AAA3E2D60C6A81C7A24E6110EBBFA06FAFBBC8DD44FF23B46DF7BE94AC8C4E187F3ACC6D352D87981FB9C9DDD17BB3) on common methods for nutrient quantification from seawater. Which describe what's commonly done. 
+
+from the first one:
+
+> Ammonia nitrogen is one of the major nitrogen forms in the nitrogen cycle, especially in natural waters [1]. Ammonia nitrogen consists of ammonia (NH3) and ammonium (NH4+) in natural waters. Ammonium is predominant when the pH is below 8.75, and ammonia is predominant when the pH is above 9.75 
+
+and the common methods are for quantitative analysis of ammonia nitrogen in natural water are the indophenol blue (IPB) spectrophotometric methods and o-phthalaldehyde (OPA) fluorometric methods. So my undestanding is it would be a measurment of both. 
