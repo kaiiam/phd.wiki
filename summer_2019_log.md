@@ -665,3 +665,9 @@ from the first one:
 and the common methods are for quantitative analysis of ammonia nitrogen in natural water are the indophenol blue (IPB) spectrophotometric methods and o-phthalaldehyde (OPA) fluorometric methods. So my undestanding is it would be a measurment of both. 
 
 Also check out this paper on the [Marine microbial biodiversity, bioinformatics and biotechnology (M2B3) data reporting and service standards](https://environmentalmicrobiome.biomedcentral.com/articles/10.1186/s40793-015-0001-5) which is what OSD uses for their metadata reporting. Perhaps to cite for PM. 
+
+# Jun.25
+
+In order to use gensim to do LDA it expects document imput (as its normally done on text docs) A "better" way to import gene annotation frequency data would be to "hack" the [Source code for gensim.corpora.dictionary](https://tedboy.github.io/nlps/_modules/gensim/corpora/dictionary.html) to write a function similar to ``doc2bow`` which takes a dict as input. Directly making the dictionary from the dict of MGNIFY term frequences. 
+
+This would require a little hacking to get it correct, so instead do it using this [gensim tutorial](https://www.machinelearningplus.com/nlp/gensim-tutorial/) where I first print out the gene annotations to dicts (this is super lame but would work with how gensim is setup). 
