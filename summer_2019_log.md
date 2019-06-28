@@ -715,6 +715,6 @@ Recap of the directories in ``amazon-continuation/lda``:
 
 ``test2.1`` working LDA on text docs with the khoggi / world cup examples.
 
-``test3`` good copy has the scripts to unpack all the amazon continuums interpro tsvs, parse them into text files then run a single LDA or multiple LDA's in a for loop to find an optimal number of topics based on coherence scores plateauing out. Also prints some tsvs about the model, and finally a script to get the interprolabels from the output model and get the text to make sense of them. I was running it but it was taking too long but the resutls of for 12 topics are in ``amazon-continuation/lda/test3/12_topics_24genomes_model/output_topics``.
+``test3`` good copy has the scripts to unpack all the amazon continuums interpro tsvs, parse them into text files then run a single LDA or multiple LDA's in a for loop to find an optimal number of topics based on coherence scores plateauing out. Also prints some tsvs about the model, and finally a script to get the interprolabels from the output model and get the text to make sense of them. I was running it but it was taking too long but the resutls of for 12 topics are in ``amazon-continuation/lda/test3/12_topics_24genomes_model/output_topics``. Come back to this and try running it on TACC.
 
 ``test4`` trying to do it using the Biterm Topic Model on reads, had it sort of working but then I realized there would only ever be one annotation per read ... :( I thought maybe 2 so we could use the BTM model, but it's unlikely. 
