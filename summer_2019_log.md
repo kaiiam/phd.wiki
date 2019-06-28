@@ -706,3 +706,15 @@ Based on [this post](https://stackoverflow.com/questions/29786985/whats-the-disa
 Also check out this [paper](https://ieeexplore.ieee.org/abstract/document/1047787) 
 
 Perhaps I can try the https://github.com/xiaohuiyan/BTM Biterm model on the reads. Trying it but it looks like there would bassically be no reads which have more than one interpro annotation, kindof makes sense since the amazon continuum metagnomes were sequenced via illumina with short reads. Could try something with longer reads such as the [this sample from GOS](https://www.ebi.ac.uk/metagenomics/analyses/MGYA00034871). Looking through the GOS sample there don't appear to be any cases where there are muliple orfs per read. This makes sense, complete proteins should be longer than 250bp illumina reads or even longer 454 reads. Should have thought of this before. 
+
+Recap of the directories in ``amazon-continuation/lda``:
+
+``test1`` old just trying to get LDA running
+
+``test2`` workin lda on text docs small example
+
+``test2.1`` working LDA on text docs with the khoggi / world cup examples.
+
+``test3`` good copy has the scripts to unpack all the amazon continuums interpro tsvs, parse them into text files then run a single LDA or multiple LDA's in a for loop to find an optimal number of topics based on coherence scores plateauing out. Also prints some tsvs about the model, and finally a script to get the interprolabels from the output model and get the text to make sense of them. I was running it but it was taking too long but the resutls of for 12 topics are in ``amazon-continuation/lda/test3/12_topics_24genomes_model/output_topics``.
+
+``test4`` trying to do it using the Biterm Topic Model on reads, had it sort of working but then I realized there would only ever be one annotation per read ... :( I thought maybe 2 so we could use the BTM model, but it's unlikely. 
