@@ -705,4 +705,4 @@ Based on [this post](https://stackoverflow.com/questions/29786985/whats-the-disa
 
 Also check out this [paper](https://ieeexplore.ieee.org/abstract/document/1047787) 
 
-Perhaps I can try the https://github.com/xiaohuiyan/BTM Biterm model on the reads. 
+Perhaps I can try the https://github.com/xiaohuiyan/BTM Biterm model on the reads. Trying it but it looks like there would bassically be no reads which have more than one interpro annotation, kindof makes sense since the amazon continuum metagnomes were sequenced via illumina with short reads. Could try something with longer reads such as the [this sample from GOS](https://www.ebi.ac.uk/metagenomics/analyses/MGYA00034871). Looking through the GOS sample there don't appear to be any cases where there are muliple orfs per read. This makes sense, complete proteins should be longer than 250bp illumina reads or even longer 454 reads. Should have thought of this before. 
