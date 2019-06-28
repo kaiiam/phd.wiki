@@ -675,6 +675,8 @@ This would require a little hacking to get it correct, so instead do it using th
 
 # Jun.28
 
+Chris made a project for the ENVO microbiome work https://github.com/orgs/EnvironmentOntology/projects/1
+
 Finally got the Amazon continuum's metagenomes LDA running yesterday. Running it as the for loop over number of topics but it's taking forever to run on my laptop. for 12 topics it took ``10 hours 47 minutes 47 seconds``
 
 and the topics were:
@@ -699,4 +701,4 @@ Thinking more about the problem LDA is meant to work on a collection of many coh
 
 Looking though the first amazon continuum interpro annotation file, it looks like most reads have at most two interpro annotations. Hence if I try it this way I'll have a ton of doccuments with 0 1 or 2 terms. Is that useful or meaningful in an LDA? I'm not sure. I could try it... just to see. Would it be silly to bin or assemble reads into short contigs then annotate then try LDA?
 
-Chris made a project for the ENVO microbiome work https://github.com/orgs/EnvironmentOntology/projects/1
+Based on [this post](https://stackoverflow.com/questions/29786985/whats-the-disadvantage-of-lda-for-short-texts) LDA doesn't work well with short texts like tweets shown in this [paper](http://snap.stanford.edu/soma2010/papers/soma2010_12.pdf) or [here](https://github.com/xiaohuiyan/BTM). The [Biterm Topic Model](https://github.com/xiaohuiyan/xiaohuiyan.github.io/raw/master/paper/BTM-WWW13.pdf) was suggested which maybe better for infering topics from reads as the model infers over the whole corpus then assumes each "Biterm" is drawn from a topic giving context to each term allows for easier topic inference than from a single word in LDA. 
