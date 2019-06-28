@@ -696,3 +696,5 @@ and the topics were:
 I've parsed this to get to get the Interpro names, work is in ``amazon-continuation/lda/test3/12_topics_24genomes_model/output_topics``
 
 Thinking more about the problem LDA is meant to work on a collection of many coherent (intact) full doccuments. articles text snipits which are from one source. A metagenome is seperated into many reads each of which are more akin to document "snipits". Perhaps it would make more sense to run the LDA where each read is considered a doccument. Then find topics based on reads, then in the end map back the distribution of read topics to their original genomes. i.e metagenome 1 has 12% reads of topic 1, 2% reads of topic 2, metagenome 2 has 5% reads of topic 1, 2% reads of topic 2 etc, and compore that way. My semi-end goal is to see if I can ordinate the genomes in LDA topic space and match the ordination in PCOA space and see which topics correlate with the ecological parameters. Maybe that's too much but at least which reads are from what "Topics" and then try to make sense of those topics. 
+
+Chris made a project for the ENVO microbiome work https://github.com/orgs/EnvironmentOntology/projects/1
