@@ -703,4 +703,6 @@ Looking though the first amazon continuum interpro annotation file, it looks lik
 
 Based on [this post](https://stackoverflow.com/questions/29786985/whats-the-disadvantage-of-lda-for-short-texts) LDA doesn't work well with short texts like tweets shown in this [paper](http://snap.stanford.edu/soma2010/papers/soma2010_12.pdf) or [here](https://github.com/xiaohuiyan/BTM). The [Biterm Topic Model](https://github.com/xiaohuiyan/xiaohuiyan.github.io/raw/master/paper/BTM-WWW13.pdf) was suggested which maybe better for infering topics from reads as the model infers over the whole corpus then assumes each "Biterm" is drawn from a topic giving context to each term allows for easier topic inference than from a single word in LDA. 
 
+Also check out this [paper](https://ieeexplore.ieee.org/abstract/document/1047787) 
+
 Perhaps I can try the https://github.com/xiaohuiyan/BTM Biterm model on the reads. 
