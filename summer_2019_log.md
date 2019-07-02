@@ -730,6 +730,6 @@ prep for ESIP talk
 ID	label	definition	EBI Biomes	EBI Biomes 2	JGI Biomes	environmental feature	environmental material	anatomical entity	environmental system	environmental system 2	quality	biome (subclass of)
 
 
-| label | environmental feature | environmental material | environmental system | subclass of |
-| --- | --- | --- | --- | --- |
-| a | b | c | d | e |
+| label | environmental feature | environmental material  | subclass of |
+| --- | --- | --- | --- | 
+| a | b | c | d | 
