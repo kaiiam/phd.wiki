@@ -5,6 +5,8 @@ The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.c
 
 [envo microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
+[ENVO editors rolling agenda/minutes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit)
+
 First take at the project, classifying ecosystem taxonomy via clustering functional gene abundances from metagenomes see the [github rep here](https://github.com/hurwitzlab/tax-e)
 
 [Link to the basecamp folder](https://3.basecamp.com/3861925/projects/9069926) 
