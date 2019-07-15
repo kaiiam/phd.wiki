@@ -759,5 +759,4 @@ Data analytics for canadian climate services starts soon.
 
 [DASK](https://dask.org/) to scale python jobs.
 
-
-[Microsoft AI for Earth](https://www.microsoft.com/en-us/ai/ai-for-earth?activetab=pivot1%3aprimaryr6) could maybe apply for a grant from them? Tell bonnie about this one. 
+[Microsoft AI for Earth](https://www.microsoft.com/en-us/ai/ai-for-earth?activetab=pivot1%3aprimaryr6) could maybe apply for a grant from them? Tell bonnie about this one. Next call in October. 
