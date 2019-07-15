@@ -757,7 +757,7 @@ could use [Stemmer-Support in WEKA](https://www.cs.waikato.ac.nz/~ml/weka/stemme
 
 Data analytics for canadian climate services starts soon. 
 
-[DASK](https://dask.org/) to scale python jobs.
+[DASK](https://dask.org/) to scale python jobs. mentioned again in the ESRI talk, disributes pandas jobs over larger data. 
 
 [Microsoft AI for Earth](https://www.microsoft.com/en-us/ai/ai-for-earth?activetab=pivot1%3aprimaryr6) could maybe apply for a grant from them? Tell bonnie about this one. Next call in October.
 
@@ -766,3 +766,9 @@ Data analytics for canadian climate services starts soon.
 SSN extension for observation collection, at some point will need to make sure BCO is aligned with this and used properly for the PMO classes I need to push. 
 
 Amazon alexa uses amazon neptute which uses a graph/rdf database to answer questions like: "Who is the president of france?".
+
+Going through the ESRI GIS presentation, using a python notebook to add existing gis layers to their map. Perhaps we could do something similar to add the longhurst province shape files (etc) to our PM map and auto assign extra metadata. Perhaps also the the NOAA/NASA biogeochemical parameters such as the extra metadata from OSD.  
+
+Empirical Bayesian Kriging, infering a pattern from geospatial data. The esri demo did this with oxygen and depth interprolated in 3d space. could we do this with taxonomy and function like I'd mentioned based on the ecosystems genomics talk from last fall. link to [esri kriging here](https://www.esri.com/news/arcuser/1012/empirical-byesian-kriging.html) I wonder if we have enough spatiotemproal variation to do this kind of thing. Perhas an app to do fun stuff with the EBI functional and taxonomic pipeline? if we can really quantify genes/taxa across datasets. Perhaps this along with the GO terms searching as my last paper?
+
+If we could import something like water masses as GIS or (something similar) in 4d perhaps we could try to find all genomic data in a given water mass, and see if that has an effect (as we'd expect it to) on the metagenomic and physiochemical data. 
