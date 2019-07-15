@@ -750,6 +750,8 @@ It could be cool to do a basic NLP in PM, Pier mentioned there is something for 
 
 > What data do you have form rivers?
 
+could use [Stemmer-Support in WEKA](https://www.cs.waikato.ac.nz/~ml/weka/stemmers/index_old.html) or any off the shelf python NLP package. 
+
 [open data cube](https://www.opendatacube.org/)
 
 Data analytics for canadian climate services starts soon. 
