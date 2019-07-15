@@ -25,6 +25,7 @@
 
 **July 2019**
 [Jul.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul02),
+[Jul.15](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul15),
 
 
 # May.02
@@ -735,3 +736,10 @@ ID	label	definition	EBI Biomes	EBI Biomes 2	JGI Biomes	environmental feature	env
 | --- | --- | --- | --- | 
 | 'air-associated ecosystem' |  | 'air' | 'ecosystem' | 
 | 'glacial ecosystem' | 'glacial feature'  | 'glacier' | 'ecosystem' | 
+
+
+# Jul.15
+
+ESIP day 1
+
+[Centre de Recherche Informatique de Montréal](https://www.crim.ca/fr)
