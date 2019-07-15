@@ -751,3 +751,5 @@ It could be cool to do a basic NLP in PM, Pier mentioned there is something for 
 > What data do you have form rivers?
 
 [open data cube](https://www.opendatacube.org/)
+
+Data analytics for canadian climate services starts soon. 
