@@ -758,3 +758,6 @@ could use [Stemmer-Support in WEKA](https://www.cs.waikato.ac.nz/~ml/weka/stemme
 Data analytics for canadian climate services starts soon. 
 
 [DASK](https://dask.org/) to scale python jobs.
+
+
+[Microsoft AI for Earth](https://www.microsoft.com/en-us/ai/ai-for-earth?activetab=pivot1%3aprimaryr6) could maybe apply for a grant from them? Tell bonnie about this one. 
