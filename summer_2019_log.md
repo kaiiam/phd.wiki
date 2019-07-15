@@ -745,3 +745,9 @@ ESIP day 1
 [Centre de Recherche Informatique de Montréal](https://www.crim.ca/fr)
 
 It would be interesting to do something like image recognition but with kmers based on their ontology annotations, perhaps PM could be framework for this. 
+
+It could be cool to do a basic NLP in PM, Pier mentioned there is something for stemming terms based on ENVO (back in my masters work), but we could allow people to type somthing like 
+
+> What data do you have form rivers?
+
+[open data cube](https://www.opendatacube.org/)
