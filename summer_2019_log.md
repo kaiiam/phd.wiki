@@ -764,3 +764,5 @@ Data analytics for canadian climate services starts soon.
 [Integrated Marine Observing System](http://imos.org.au/) 
 
 SSN extension for observation collection, at some point will need to make sure BCO is aligned with this and used properly for the PMO classes I need to push. 
+
+Amazon alexa uses amazon neptute which uses a graph/rdf database to answer questions like: "Who is the president of france?".
