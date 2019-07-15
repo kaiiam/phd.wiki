@@ -24,6 +24,7 @@
 [Jun.28](https://github.com/kaiiam/phd/wiki/summer_2019_log#jun28),
 
 **July 2019**
+
 [Jul.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul02),
 [Jul.15](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul15),
 
@@ -756,4 +757,4 @@ could use [Stemmer-Support in WEKA](https://www.cs.waikato.ac.nz/~ml/weka/stemme
 
 Data analytics for canadian climate services starts soon. 
 
-DASK to scale python jobs.
+[DASK](https://dask.org/) to scale python jobs.
