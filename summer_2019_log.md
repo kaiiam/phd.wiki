@@ -804,3 +804,4 @@ Emerginig hotspot analysis sumarize findings in a story map, example is deforest
 
 [DataOne](https://www.dataone.org/) federation of repository systems, dataset from wide variety of providers. List of checks for FAIR, generate composite score for FAIRness of datasets.
 
+LTER is now called EDI. 
