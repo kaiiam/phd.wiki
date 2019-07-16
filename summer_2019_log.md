@@ -27,6 +27,7 @@
 
 [Jul.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul02),
 [Jul.15](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul15),
+[Jul.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul16),
 
 
 # May.02
@@ -792,3 +793,7 @@ Forrest based classification and regression, uses random forest with geospatial 
 Examples of R-arcGIS for plastics in the ocean (didn't cover it). 
 
 Emerginig hotspot analysis sumarize findings in a story map, example is deforestation. Learn arc gis com lessons on dealing with the ARCGIS data in lessons, has a cool one on climate. 
+
+# Jul.16
+
+[Fair metadata session](https://2019esipsummermeeting.sched.com/event/PtOX/fair-metadata)
