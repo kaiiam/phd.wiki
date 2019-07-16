@@ -805,3 +805,15 @@ Emerginig hotspot analysis sumarize findings in a story map, example is deforest
 [DataOne](https://www.dataone.org/) federation of repository systems, dataset from wide variety of providers. List of checks for FAIR, generate composite score for FAIRness of datasets.
 
 LTER is now called EDI (evolved into EDI), uses primarily EML ecological markup language. question for @pier do we have an envo alignment to EML?
+
+[Research Organization Registry](https://ror.org/) like orcid for institutions (UA etc) perhaps add to datapackages along with the sample ID's Kirsten Lenhert is working on?
+
+[cross ref](https://www.crossref.org/)
+
+[Integrated Ocean Observing System (IOOS)](https://ioos.noaa.gov/)
+
+> Free text bad, cross refferences/identifiers good. 
+
+- Simon Cox
+
+Sad to see that this is where were at, metadata for people and affiliation already hard to get, never mind the 13th column of the 2nd spreadsheet. 
