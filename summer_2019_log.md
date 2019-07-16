@@ -817,3 +817,7 @@ LTER is now called EDI (evolved into EDI), uses primarily EML ecological markup 
 - Simon Cox
 
 Sad to see that this is where were at, metadata for people and affiliation already hard to get, never mind the 13th column of the 2nd spreadsheet. 
+
+Kirsten works at [Interdisciplinary Earth Data Alliance (IEDA)](https://www.iedadata.org/)
+
+Met [Dr. Karen Stocks](https://gdc.ucsd.edu/index.php/karenstocks_CV/), from Geological Data Center, Scripps Institution of Oceanography, she mentioned a 1/10 year ocean omics and biogeochimcal meeting happening in September in Hawaii, perhaps something Bonnie should be attending? or at least try to slip in PM, I'll try to follow up with her. 
