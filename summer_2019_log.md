@@ -772,3 +772,23 @@ Going through the ESRI GIS presentation, using a python notebook to add existing
 Empirical Bayesian Kriging, infering a pattern from geospatial data. The esri demo did this with oxygen and depth interprolated in 3d space. could we do this with taxonomy and function like I'd mentioned based on the ecosystems genomics talk from last fall. link to [esri kriging here](https://www.esri.com/news/arcuser/1012/empirical-byesian-kriging.html) I wonder if we have enough spatiotemproal variation to do this kind of thing. Perhas an app to do fun stuff with the EBI functional and taxonomic pipeline? if we can really quantify genes/taxa across datasets. Perhaps this along with the GO terms searching as my last paper?
 
 If we could import something like water masses as GIS or (something similar) in 4d perhaps we could try to find all genomic data in a given water mass, and see if that has an effect (as we'd expect it to) on the metagenomic and physiochemical data. 
+
+permutation based entropy and mimimum spanning tree observing entropy for enighborhood of 2 vars if dependent or independent from each other. Can determine if there is relationship between to vars using entropy giving siginficance with p values. Be cool to do this with the genes taxa and functional data somehow. Done in context of neighboorhood for a feature. Their example with air polution and median household income can they predict particulate organic matter based on median income. Mean to be check what relatinships could exist in various datasets. Most of the city isn't signigicant but some regions are in the foot hills of LA there is a correlation between income and less polution. Local bivariant relationships. Could I do this with the functional taxonomic and physio data from PM?
+
+**Spatial clustering:**
+
+Density based clustering. dbscan or hdbscan (hierarchical no search distance). Determine if obs in data are in a cluster or are spare noise. How many features per cluster and min search distance to cluster. search distance vs core distance to make clusters. For feature selection I think. hdbscan dist of data tell you what cluster is. 
+
+Optics peaks in feature space to find clusters. Social media data for checkin data (timestamp of when ppl checkin) label observations as part of a cluster, finds the malls in suburban sandiago. with HDBSCAN they find clusters for different buildings. 
+
+**multivariate clustering** 
+
+clusters of features in values spacially constratined. rates of uninsured people, rates of ethinc group etc. K means. Spatially constrained multiv clustering uses minimum spanning tree. 
+
+Geographically weighted regression uses Ordinary least squares of featuers on GIS spacial data relationship between hospital re-addmitance rates and medicare spending. Iterary regression exprores different candidate expatorty factors for effect on a given factor. Found vars like dehydration distance to Huston, number of beds in hospital as best factors, also optimizes neighboor hood size. Check if residuals have spacial clusering. Have global R2 but also local R2 values for local variance clusters. Can see where dehydration rates better explained total medicare costs. 
+
+Forrest based classification and regression, uses random forest with geospatial data. Example Presence of a specific plan presence in Oregon forrest. Goal to predict to larger study area. passed paramaeters like elevation canopy, slope characteristics etc as explantory vars against presence absence of the species. Gives top variable importances. Could we do this with presence/absence of genes or taxa against env vars in pmo? Could be my last paper, doing this with random forest. gives a sence of which variable are potential predictors for the presence absence of the plant. Asses which factors are useful for model. 
+
+Examples of R-arcGIS for plastics in the ocean (didn't cover it). 
+
+Emerginig hotspot analysis sumarize findings in a story map, example is deforestation. Learn arc gis com lessons on dealing with the ARCGIS data in lessons, has a cool one on climate. 
