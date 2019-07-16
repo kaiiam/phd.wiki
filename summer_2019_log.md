@@ -796,4 +796,11 @@ Emerginig hotspot analysis sumarize findings in a story map, example is deforest
 
 # Jul.16
 
-[Fair metadata session](https://2019esipsummermeeting.sched.com/event/PtOX/fair-metadata)
+[esip shedule](https://2019esipsummermeeting.sched.com/)
+
+[Fair metadata session](https://2019esipsummermeeting.sched.com/event/PtOX/fair-metadata) [Interoperable session github](https://github.com/NCEAS/metadig-checks/labels/Interoperable)
+
+[DataCite](https://www.datacite.org/) plot measure of FAIRness for the data cite providers. 
+
+[DataOne](https://www.dataone.org/) federation of repository systems, dataset from wide variety of providers. List of checks for FAIR, generate composite score for FAIRness of datasets.
+
