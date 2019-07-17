@@ -841,3 +841,7 @@ examples of API's which other systems can directly get data from (drag and drop 
 [Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat/) schema.org apparently stared with material this. 
 
 There are these two sessions bonnie is convinieng: [Ocean science meeting 16-21 Feb 2020](https://agu.confex.com/agu/osm20/prelim.cgi/Session/84723) and [AGU 9-13 December](https://agu.confex.com/agu/fm19/prelim.cgi/Session/83177) Figure out if I'm going to either. 
+
+I should join in one of the ESIP communties: science on schema.org or Marine data. Probably Marine data to get PM in there. 
+
+[National Ecological Observatory Network](https://www.neonscience.org/)
