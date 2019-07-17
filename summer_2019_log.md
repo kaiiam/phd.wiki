@@ -838,3 +838,5 @@ nature paper: [make scientific data fair](https://www.nature.com/articles/d41586
 
 examples of API's which other systems can directly get data from (drag and drop a geospatial snapshot) see if schema marked up datasets show up: [state of the ocean](http://www.stateoftheocean.org/), [ Giovanni The Bridge Between Data and Science](https://giovanni.gsfc.nasa.gov/giovanni/)
 
+[Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat/) schema.org apparently stared with material this. 
+
