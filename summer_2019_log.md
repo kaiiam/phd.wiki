@@ -28,7 +28,7 @@
 [Jul.02](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul02),
 [Jul.15](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul15),
 [Jul.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul16),
-
+[Jul.17](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul17),
 
 # May.02
 
@@ -821,3 +821,15 @@ Sad to see that this is where were at, metadata for people and affiliation alrea
 Kirsten works at [Interdisciplinary Earth Data Alliance (IEDA)](https://www.iedadata.org/)
 
 Met [Dr. Karen Stocks](https://gdc.ucsd.edu/index.php/karenstocks_CV/), from Geological Data Center, Scripps Institution of Oceanography, she mentioned a 1/10 year ocean omics and biogeochimcal meeting happening in September in Hawaii, perhaps something Bonnie should be attending? or at least try to slip in PM, I'll try to follow up with her. 
+
+# Jul.17
+
+[Data | An Open Access Journal from MDPI](https://www.mdpi.com/journal/data)
+
+esri living atlas large gis library. 
+
+[GeoCODES | EarthCube ](https://www.earthcube.org/geocodes) very large cyberinfrastruce system. ESRI adopted it and does real time analytics on the data. 
+
+Dashboard suggested for data visualization in real time. We don't have real-time data for PM, however it could be cool to have an interactive one on the computed functional and taxonomic data, it would be really cool to be able to do kriging with it in real time. 
+
+nature paper: [make scientific data fair](https://www.nature.com/articles/d41586-019-01720-7) cite this for PM. 
