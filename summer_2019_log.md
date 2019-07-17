@@ -834,7 +834,7 @@ Dashboard suggested for data visualization in real time. We don't have real-time
 
 nature paper: [make scientific data fair](https://www.nature.com/articles/d41586-019-01720-7) cite this for PM. 
 
-**API and schema.org talk** (Adam sheppard) [ESIP Summer 2019 API Session](https://docs.google.com/document/d/1aguPf1KpWyIk5LGt__wfl7EILMDJnFCdJauJAd2U_Fk/edit#heading=h.g2qlyiq1auj)
+**API and schema.org talk** (Adam sheppard) [ESIP Summer 2019 API Session](https://docs.google.com/document/d/1aguPf1KpWyIk5LGt__wfl7EILMDJnFCdJauJAd2U_Fk/edit#heading=h.g2qlyiq1auj) and [here](https://docs.google.com/document/d/1F81_OSD8w3qz-DEzaUzr29aS8LL78RyavR58_kV_DXA/edit#)
 
 examples of API's which other systems can directly get data from (drag and drop a geospatial snapshot) see if schema marked up datasets show up: [state of the ocean](http://www.stateoftheocean.org/), [ Giovanni The Bridge Between Data and Science](https://giovanni.gsfc.nasa.gov/giovanni/)
 
