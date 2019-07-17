@@ -833,3 +833,7 @@ esri living atlas large gis library.
 Dashboard suggested for data visualization in real time. We don't have real-time data for PM, however it could be cool to have an interactive one on the computed functional and taxonomic data, it would be really cool to be able to do kriging with it in real time. 
 
 nature paper: [make scientific data fair](https://www.nature.com/articles/d41586-019-01720-7) cite this for PM. 
+
+**API and schema.org talk** (Adam sheppard) 
+
+examples of API's which other systems can directly get data from (drag and drop a geospatial snapshot) see if schema marked up datasets show up: [state of the ocean](http://www.stateoftheocean.org/), [ Giovanni The Bridge Between Data and Science](https://giovanni.gsfc.nasa.gov/giovanni/)
