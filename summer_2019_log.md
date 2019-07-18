@@ -870,3 +870,13 @@ Presenation from Anaconda guy nice! PyViz.org explains what python tools can be 
 Piers site on [oceanbestpractices](https://www.oceanbestpractices.org/) be cool to link to this for PM. 
 
 From [Dr. Ilya Zaslavsky Director -  Spatial Information Systems Laboratory, SDSC, UCSD](https://www.sdsc.edu/research/researcher_spotlight/zaslavsky_ilya.html) [datadiscoverystudio](http://datadiscoverystudio.org/geoportal/#searchPanel) as well as [SuAVE: Survey Analysis via Visual Exploration.](http://suave.sdsc.edu/gallery/) with a new [2018 SDG Index](https://suave-dev.sdsc.edu/main/file=ilyaj_SDG18_Geo.csv&views=1110101&view=bucket). Discovers data for the UN SDG's using data mobilized by a variety of ontologies including OBO. 
+
+**Ruth Duer's talk**
+
+WMO world meterology organisation's GCW global cryosphere watch 26 glosseries asked Ruth to deal with it, come up with something consistent.  GCMD geoscience metadata conventation. Arctic Data Committee. NSF's earthcube program plans on crawling known repos to accumlate federated data discovery system via schema.org. 
+
+ESIP vocabularies and semantics working group, coordinate activies across comunity. Compiling resources and activies in polar relm. 
+
+**Pier's session**
+
+[ESIPFed sweet issues page](https://github.com/ESIPFed/sweet/issues)
