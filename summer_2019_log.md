@@ -29,6 +29,7 @@
 [Jul.15](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul15),
 [Jul.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul16),
 [Jul.17](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul17),
+[Jul.18](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul18),
 
 # May.02
 
@@ -849,3 +850,17 @@ I should join in one of the ESIP communties: science on schema.org or Marine dat
 of relevance to the discussion on the ESIP schema community: [BioSchemas](https://bioschemas.org/) and [iotschema](iotschema.org), [Open Geospatial Consortium](https://www.opengeospatial.org/standards). Open question on how that would like to Domain ontologies like OBO/SWEET. Ruth is thiking under the semantics committee. 
 
 [Harvesting Metadata through Schema.org](https://hpad.dataone.org/20190717-SO-Harvest#) we should markup all our pm datapackages with schema.org and get them published and searchable. 
+
+# Jul.18
+
+ESIP Lab, gives small grands and stragetic outreach get community input and get some organizational support. One memeber has to be from an esip member organization. 
+
+fairtools.org guy building it could be interesting very alpha. 
+
+[National Center for Ecological Analysis and Synthesis](https://www.nceas.ucsb.edu/) first synthesis science center in the world
+
+conda-forge allows package to bulid and automate workflow.
+
+example ESIP project [Explore-HRRR-with-XrViz ](https://github.com/reproducible-notebooks/Explore-HRRR-with-XrViz) bring visulaization to a community. Jupiter notebook to visualize data in system. It would be cool to have something like this that's interactive to visualize avaialbe data layers from PM. It maybe a bit sparse planetary coverage wise but could be cool. Searchable parameters from pm, but maybe also the taxonomy and gene frequency.
+
+Presenation from Anaconda guy nice! PyViz.org explains what python tools can be used for different visualization. 
