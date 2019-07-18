@@ -847,3 +847,5 @@ There are these two sessions bonnie is convinieng: [Ocean science meeting 16-21 
 I should join in one of the ESIP communties: science on schema.org or Marine data. Probably Marine data to get PM in there. 
 
 of relevance to the discussion on the ESIP schema community: [BioSchemas](https://bioschemas.org/) and [iotschema](iotschema.org), [Open Geospatial Consortium](https://www.opengeospatial.org/standards). Open question on how that would like to Domain ontologies like OBO/SWEET. Ruth is thiking under the semantics committee. 
+
+[Harvesting Metadata through Schema.org](https://hpad.dataone.org/20190717-SO-Harvest#) we should markup all our pm datapackages with schema.org and get them published and searchable. 
