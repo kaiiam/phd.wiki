@@ -30,6 +30,7 @@
 [Jul.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul16),
 [Jul.17](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul17),
 [Jul.18](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul18),
+[Jul.19](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul19),
 
 # May.02
 
@@ -880,3 +881,7 @@ ESIP vocabularies and semantics working group, coordinate activies across comuni
 **Pier's session**
 
 [ESIPFed sweet issues page](https://github.com/ESIPFed/sweet/issues)
+
+# Jul.19
+
+[COR ESIP Summer Meeting Running Minutes](https://docs.google.com/document/d/1zc0I9izLAGdbHgv8KrlNtwjCHKJvA8-o20U5hnUwQD8/edit)
