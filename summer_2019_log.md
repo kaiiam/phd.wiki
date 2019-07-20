@@ -885,3 +885,7 @@ ESIP vocabularies and semantics working group, coordinate activies across comuni
 # Jul.19
 
 [COR ESIP Summer Meeting Running Minutes](https://docs.google.com/document/d/1zc0I9izLAGdbHgv8KrlNtwjCHKJvA8-o20U5hnUwQD8/edit)
+
+Currently the semantic tech regular calls are for the cryosphere, future work could be marine. 
+
+ML knowledge representation also as focus for the semantic tech committee. 
