@@ -907,3 +907,5 @@ ML knowledge representation also as focus for the semantic tech committee.
         (dioxygen
          and ('has quality' some dissolved))))
 ```
+
+Bonnie suggests I apply for the [NSF graduate fellowship](https://www.nsfgrfp.org/applicants/important_dates) specifically under the ``Computer and Information Science and Engineering`` dicipline subdicipline something about cyberinfrastructure. Also try to apply for ARCS (could be politics keeping me back) and def apply to the ESIP community fellows program and go to the cal libraries workshop. 
