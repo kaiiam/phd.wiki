@@ -1,6 +1,13 @@
 # Table of contents:
 
-[ontology workflow]()
+## [ontology workflow](https://github.com/kaiiam/phd/wiki/ontology_workflow)
+
+## [Update PR](https://github.com/kaiiam/phd/wiki/update_pr)
+
+## [ENVO](https://github.com/kaiiam/phd/wiki/envo)
+
+## [PMO](https://github.com/kaiiam/phd/wiki/pmo)
+
 
 Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
