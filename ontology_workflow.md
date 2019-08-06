@@ -54,4 +54,35 @@ commit
 
 git push --set-upstream origin issue-666
 
+# ENVO 
+
+Entity IRI:
+
+Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
+
+Followed by: (choose) ``/``
+
+End with: (choose) Auto-generated ID
+
+Entity Label (for use with Auto-generated ID)
+
+(choose) Same as label renderer 
+
+Auto-generated ID:
+
+(choose) Numeric (iterative)
+
+prefix: ``ENVO_``
+
+(no suffix)
+
+Digit count ``8``
+
+Start: ``3,000,000``
+
+End: ``3,100,000``
+
+Check the **Remember last ID between Protege sessions** box
+
+
 
