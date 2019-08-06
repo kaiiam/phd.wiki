@@ -1,3 +1,7 @@
+# Table of contents:
+
+[ontology workflow]()
+
 Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
 0) Make sure you're up to date
