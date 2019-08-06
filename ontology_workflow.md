@@ -64,13 +64,9 @@ Followed by: (choose) ``/``
 
 End with: (choose) Auto-generated ID
 
-Entity Label (for use with Auto-generated ID)
+Entity Label (for use with Auto-generated ID) (choose) Same as label renderer 
 
-(choose) Same as label renderer 
-
-Auto-generated ID:
-
-(choose) Numeric (iterative)
+Auto-generated ID: (choose) Numeric (iterative)
 
 prefix: ``ENVO_``
 
@@ -81,6 +77,36 @@ Start: ``3,000,122``
 End: ``3,100,000``
 
 Check the **Remember last ID between Protege sessions** box
+
+
+
+
+
+
+# PMO 
+
+Entity IRI:
+
+Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
+
+Followed by: (choose) ``/``
+
+End with: (choose) Auto-generated ID
+
+Entity Label (for use with Auto-generated ID) (choose) Same as label renderer 
+
+Auto-generated ID: (choose) Numeric (iterative)
+
+prefix: ``PMO_``
+
+Digit count ``8``
+
+Start: ``150``
+
+End: ``999,999``
+
+Check the **Remember last ID between Protege sessions** box
+
 
 
 
