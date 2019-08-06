@@ -32,6 +32,11 @@
 [Jul.18](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul18),
 [Jul.19](https://github.com/kaiiam/phd/wiki/summer_2019_log#jul19),
 
+**August 2019**
+
+[Aug.06](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug06),
+
+
 # May.02
 
 From Alise Illyong's [Biospectra](https://docs.google.com/document/d/1ohmx6jgNFwWY86o1XAySHFkk1Qv_mKj3_3zksmYLTLA/edit?ts=5cca40ee) writeup. Probably not useful for what I want to do, go with [simka](https://github.com/GATB/simka) instead. 
@@ -889,3 +894,16 @@ ESIP vocabularies and semantics working group, coordinate activies across comuni
 Currently the semantic tech regular calls are for the cryosphere, future work could be marine. 
 
 ML knowledge representation also as focus for the semantic tech committee. 
+
+# Aug.06
+
+``On branch issue-821`` working on PR to fix up [marine oxygen minimum zone](https://github.com/EnvironmentOntology/envo/issues/821) For the axiom perhaps I could use something similar to ENVO:hypoxic water changed ``liquid water`` to ``sea water``.
+
+```
+'has quality' some 
+    ('decreased concentration'
+     and ('inheres in' some 'sea water')
+     and (towards some 
+        (dioxygen
+         and ('has quality' some dissolved))))
+```
