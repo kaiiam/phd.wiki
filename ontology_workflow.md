@@ -9,7 +9,8 @@
 ## [PMO](https://github.com/kaiiam/phd/wiki/ontology_workflow#pmo-1)
 
 
-Work flow to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
+# Daily work flow 
+to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
 0) Make sure you're up to date
 
