@@ -1,6 +1,6 @@
 # Table of contents:
 
-## [ontology workflow](https://github.com/kaiiam/phd/wiki/ontology_workflow)
+## [Daily work flow](https://github.com/kaiiam/phd/wiki/ontology_workflow#daily-work-flow)
 
 ## [Update PR](https://github.com/kaiiam/phd/wiki/ontology_workflow#update-pr-1)
 
