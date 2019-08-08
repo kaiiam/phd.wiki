@@ -122,3 +122,16 @@ Check the **Remember last ID between Protege sessions** box
 
 
 
+# Editors:
+
+Kai Blumberg ``http://orcid.org/0000-0002-3410-4655``
+
+Pier Buttigieg ``http://orcid.org/0000-0002-4366-3088`` 
+
+Chris Mungall ``https://orcid.org/0000-0002-6601-2165``
+
+Anne Thessen ``https://orcid.org/0000-0002-2908-3327``
+
+Simon Cox: ``https://orcid.org/0000-0002-3884-3420``
+
+Ramona L. Walls ``https://orcid.org/0000-0001-8815-0078``
