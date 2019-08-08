@@ -8,7 +8,7 @@
 
 ## [PMO](https://github.com/kaiiam/phd/wiki/ontology_workflow#pmo-1)
 
-## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors)
+## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors-1)
 
 # Daily work flow 
 to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
