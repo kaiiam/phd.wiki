@@ -125,7 +125,7 @@ Check the **Remember last ID between Protege sessions** box
 
 # Editors:
 
-Kai Blumberg ```http://orcid.org/0000-0002-3410-4655```
+Kai Blumberg http://orcid.org/0000-0002-3410-4655
 
 Pier Buttigieg ``http://orcid.org/0000-0002-4366-3088`` 
 
