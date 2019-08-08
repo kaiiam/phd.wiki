@@ -8,6 +8,7 @@
 
 ## [PMO](https://github.com/kaiiam/phd/wiki/ontology_workflow#pmo-1)
 
+## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors)
 
 # Daily work flow 
 to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
@@ -124,7 +125,7 @@ Check the **Remember last ID between Protege sessions** box
 
 # Editors:
 
-Kai Blumberg ``http://orcid.org/0000-0002-3410-4655``
+Kai Blumberg ```http://orcid.org/0000-0002-3410-4655```
 
 Pier Buttigieg ``http://orcid.org/0000-0002-4366-3088`` 
 
