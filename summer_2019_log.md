@@ -915,8 +915,4 @@ Bonnie suggests I apply for the [NSF graduate fellowship](https://www.nsfgrfp.or
 
 From Dr. Simon Cox: https://github.com/UKGovLD/registry-core example deployments
 
-http://codes.wmo.int/
-
-http://environment.data.gov.uk/registry/?_browse=true
-
-http://registry.it.csiro.au/?_browse=true
+http://codes.wmo.int/ http://environment.data.gov.uk/registry/?_browse=true http://registry.it.csiro.au/?_browse=true I think these are controlled vocabularies supported by the World Meteorological Organization. 
