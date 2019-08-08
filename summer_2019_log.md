@@ -930,3 +930,4 @@ R2R website is at rvdata.us, go to the cruise catalog. Reach the R2R team with i
 
 [NERC Vocabulary Server](https://www.bodc.ac.uk/resources/products/web_services/vocab/) The NERC Vocabulary Server provides access to lists of standardised terms that cover a broad spectrum of disciplines of relevance to the oceanographic and wider community.
 
+From Ramona https://github.com/The-Sequence-Ontology/MSO sequence ontology maybe useful (but probably not) 
