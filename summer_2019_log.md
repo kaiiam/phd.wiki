@@ -35,6 +35,7 @@
 **August 2019**
 
 [Aug.06](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug06),
+[Aug.08](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug08),
 
 
 # May.02
@@ -909,3 +910,13 @@ ML knowledge representation also as focus for the semantic tech committee.
 ```
 
 Bonnie suggests I apply for the [NSF graduate fellowship](https://www.nsfgrfp.org/applicants/important_dates) specifically under the ``Computer and Information Science and Engineering`` dicipline subdicipline something about cyberinfrastructure. Also try to apply for ARCS (could be politics keeping me back) and def apply to the ESIP community fellows program and go to the cal libraries workshop. 
+
+# Aug.08
+
+From Dr. Simon Cox: https://github.com/UKGovLD/registry-core example deployments
+
+http://codes.wmo.int/
+
+http://environment.data.gov.uk/registry/?_browse=true
+
+http://registry.it.csiro.au/?_browse=true
