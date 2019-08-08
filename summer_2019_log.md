@@ -916,3 +916,14 @@ Bonnie suggests I apply for the [NSF graduate fellowship](https://www.nsfgrfp.or
 From Dr. Simon Cox: https://github.com/UKGovLD/registry-core example deployments
 
 http://codes.wmo.int/ http://environment.data.gov.uk/registry/?_browse=true http://registry.it.csiro.au/?_browse=true I think these are controlled vocabularies supported by the World Meteorological Organization. 
+
+From Dr. Karen Stocks
+
+
+NetCDF-CF: for parameter naming conventions: http://cfconventions.org/standard-names.html
+
+BODC/NERC?SeaDataNet vocabulary: http://seadatanet.maris2.nl/v_bodc_vocab_v2/welcome.asp - check out the parameter ones
+
+This is very small compared to your efforts, but it was a static interop effort that included a HOT component and it may amuse you: http://www.seaviewdata.org/  the good part of this project was very easy export into a highly used tool ODV, plus NetCDF for Matlab, Python, R, etc. users. 
+
+R2R website is at rvdata.us, go to the cruise catalog. Reach the R2R team with info@rvdata.us
