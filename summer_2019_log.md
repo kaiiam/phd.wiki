@@ -36,6 +36,7 @@
 
 [Aug.06](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug06),
 [Aug.08](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug08),
+[Aug.09](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug09),
 
 
 # May.02
@@ -931,3 +932,9 @@ R2R website is at rvdata.us, go to the cruise catalog. Reach the R2R team with i
 [NERC Vocabulary Server](https://www.bodc.ac.uk/resources/products/web_services/vocab/) The NERC Vocabulary Server provides access to lists of standardised terms that cover a broad spectrum of disciplines of relevance to the oceanographic and wider community.
 
 From Ramona https://github.com/The-Sequence-Ontology/MSO sequence ontology maybe useful (but probably not) 
+
+# Aug.09
+
+Ongoing idea for PM, Could consider to link out to satelite data products such as [MODIS](https://modis.gsfc.nasa.gov/) or the NSIDC sea ice cover and do an automated joining programmatically.
+
+Other longer term idea precomputing via the ebi tools the GO and NCBI taxon terms, and allowing ontological searach of genes or taxa on a map, could be a really cool showcase of the use of ontologies. 
