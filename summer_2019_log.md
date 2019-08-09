@@ -938,3 +938,5 @@ From Ramona https://github.com/The-Sequence-Ontology/MSO sequence ontology maybe
 Ongoing idea for PM, Could consider to link out to satelite data products such as [MODIS](https://modis.gsfc.nasa.gov/) or the NSIDC sea ice cover and do an automated joining programmatically.
 
 Other longer term idea precomputing via the ebi tools the GO and NCBI taxon terms, and allowing ontological searach of genes or taxa on a map, could be a really cool showcase of the use of ontologies. 
+
+ENVO issue on [NERC VS Mapping](https://github.com/EnvironmentOntology/envo/issues/731) if/when I get to that for PM. 
