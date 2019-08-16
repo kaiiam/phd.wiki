@@ -980,3 +980,23 @@ example ``Ocean/marine``
 > would be something like ecosystem and 1) determined by some marine water body and 2) located in some (part of some marine water body) (edited) 
 
 > Same for EBI:soil The located in (part of)  is important, as it shows we're not talking about the whole thing
+
+### From Earlier: when I said
+
+> It would be cool to even in the second (retrieval) paper draw on the heavily axiomatized terms to provide better suggestions I'll have to think more on that later.
+
+Idea, for the kmer based retrival paper. The program would be a website/gui that not only retrieved semantics based on kmer profiles, but also helped users to create in depth annotations like those I created manually in the first paper. 
+
+It would be something along the lines of accessing the kmer profiles of the GOLD set as well as their assoicated axioms, and it would find the best matches based on what was there, so for example the best matches were to kmer profiles associated with envo terms which had semantics which included ``Ocean`` and ``surface water``. The software would operate in two modes basic which would just give a general purpose (automated) annotion at a higher level like ``marine ecosystem`` and provide them the purl. Alternatively for advanced mode it could help users (with a gui) to create complex axioms for annotation in the style of the 1st paper. For example:
+
+```
+ecosystem
+  and ('determined by' some 
+    (air 
+        and ('part of' some 
+            ('nitrogen-oxygen planetary atmosphere'
+               and ('located in' some 
+                    ('part of' some construction))))))
+```
+
+Where users would get to keep on chaining in semantics which better describe the sample. The program would provide the relations (and dropdown menues for the different envo sub-hierarchies (feature, material, biome etc) and would generate the complete owl code for the term, as if they had edited in protege and put it together (as I would do in the first paper). The program would make sure to only allow BFO-correct axioms and do ELK resoning checks etc, then would do something like create a pull request to envo withh the new code (in a range we specify for it). This way peoplp could create their own well axiomatized annotations to comprehensively describe their own samples/data, making use of existing data/annotations to retieve suggested semantics. This would fit nicely with the MIxS standards and how they've been used to describe data by using combination of feature, material, biome, or in the MIxS 5 any 3 ENVO terms. It could maybe also add the PCO:``microbial community`` term in there too. 
