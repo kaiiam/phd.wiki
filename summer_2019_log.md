@@ -961,3 +961,5 @@ For the Host-associated terms, the issue with fuzzy terms like "associated " (ad
 The white cliffs of Dover are "associated " with coccolithophores In all the EBI cases, they would be ecosystems or have an ecosystem as a part. Cite Luke's  EMP paper where ENVO-EMPO links were described (my text) and frame this as a natural extension boosting interoperability between these resources
 
 They got some sort of community out of these environments to sequence, so they were/had as parts ecosystems.
+
+It would be cool to even in the second (retrieval) paper draw on the heavily axiomatized terms to provide better suggestions I'll have to think more on that later.
