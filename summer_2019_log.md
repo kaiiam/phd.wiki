@@ -963,3 +963,22 @@ The white cliffs of Dover are "associated " with coccolithophores In all the EBI
 They got some sort of community out of these environments to sequence, so they were/had as parts ecosystems.
 
 It would be cool to even in the second (retrieval) paper draw on the heavily axiomatized terms to provide better suggestions I'll have to think more on that later.
+
+EBI/JGI semantics:
+
+examplpe ``ecosystem associated with biofilm inside drainage pipe``
+
+```
+1 create solid semantics for drainage pipe as a manufactured product
+2 make sure biofilm is imported of represented
+3 create an ecosystem class defined as "ecosystem and determined by some (biofilm and located in some drainage pipe) "
+Strictly its (part of some biofilm.) As they may not have sampled the whole thing
+```
+
+example ``Ocean/marine``
+
+```
+would be something like ecosystem and 1) determined by some marine water body and 2) located in some (part of some marine water body) (edited) 
+
+Same for EBI:soil The located in (part of)  is important, as it shows we're not talking about the whole thing
+```
