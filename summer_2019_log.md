@@ -37,7 +37,7 @@
 [Aug.06](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug06),
 [Aug.08](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug08),
 [Aug.09](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug09),
-
+[Aug.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug16),
 
 # May.02
 
