@@ -940,3 +940,24 @@ Ongoing idea for PM, Could consider to link out to satelite data products such a
 Other longer term idea precomputing via the ebi tools the GO and NCBI taxon terms, and allowing ontological searach of genes or taxa on a map, could be a really cool showcase of the use of ontologies. 
 
 ENVO issue on [NERC VS Mapping](https://github.com/EnvironmentOntology/envo/issues/731) if/when I get to that for PM. 
+
+# Aug.16
+
+Notes From Pier
+
+For the EBI/JGI work were going to go with making heavily axiomatized pre-composed ecosystem terms in a similar fashion to what done in the ENVO EMPomics subset. 
+
+For example: cnidarian-associated environment
+
+```
+'animal-associated environment'
+and ('determined by' some
+   (Cnidaria or ('part of' some Cnidaria)))
+```
+
+But with ecosystem instead of system of system. 
+
+For the Host-associated terms, the issue with fuzzy terms like "associated " (add that to your paper) comes in.
+The white cliffs of Dover are "associated " with coccolithophores In all the EBI cases, they would be ecosystems or have an ecosystem as a part. Cite Luke's  EMP paper where ENVO-EMPO links were described (my text) and frame this as a natural extension boosting interoperability between these resources
+
+They got some sort of community out of these environments to sequence, so they were/had as parts ecosystems.
