@@ -1010,7 +1010,7 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 
 ``Niskin_profiles_PANGEA.tsv`` Some fields in here that I'm unsure about   
       
-``TARA_samples_nutrients_PANGEA.tsv`` Should be easy to do
+``TARA_samples_nutrients_PANGEA.tsv`` Done
 
 ``Sampling_events.tsv`` Done minus frictionless datetime formats.
      
