@@ -1012,7 +1012,7 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
       
 ``TARA_samples_nutrients_PANGEA.tsv`` Should be easy to do
 
-``Sampling_events.tsv`` EASY to do
+``Sampling_events.tsv`` Done minus frictionless datetime formats.
      
 ``TARA_water_context_PANGEA.tsv`` Not sure how to handle semantics for this.      
 
