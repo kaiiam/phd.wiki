@@ -1024,4 +1024,4 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
        
 ``sample_NCBI.tsv`` Done for now 
 
-``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly 
+``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly see [pangaea link](https://doi.pangaea.de/10.1594/PANGAEA.875567) and [paper](https://www.sciencedirect.com/science/article/pii/0011747170900380?via%3Dihub) about the measurments. 
