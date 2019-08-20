@@ -1008,7 +1008,7 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 
 ### TARA pm datapackages:
 
-``Niskin_profiles_PANGEA.tsv`` Some fields in here that I'm unsure about   
+``Niskin_profiles_PANGEA.tsv`` Done minus frictionless format for date/time
       
 ``TARA_samples_nutrients_PANGEA.tsv`` Done
 
