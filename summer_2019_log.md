@@ -38,6 +38,7 @@
 [Aug.08](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug08),
 [Aug.09](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug09),
 [Aug.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug16),
+[Aug.20](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug20),
 
 # May.02
 
@@ -1000,3 +1001,7 @@ ecosystem
 ```
 
 Where users would get to keep on chaining in semantics which better describe the sample. The program would provide the relations (and dropdown menues for the different envo sub-hierarchies (feature, material, biome etc) and would generate the complete owl code for the term, as if they had edited in protege and put it together (as I would do in the first paper). The program would make sure to only allow BFO-correct axioms and do ELK resoning checks etc, then would do something like create a pull request to envo withh the new code (in a range we specify for it). This way peoplp could create their own well axiomatized annotations to comprehensively describe their own samples/data, making use of existing data/annotations to retieve suggested semantics. This would fit nicely with the MIxS standards and how they've been used to describe data by using combination of feature, material, biome, or in the MIxS 5 any 3 ENVO terms. It could maybe also add the PCO:``microbial community`` term in there too. 
+
+# Aug.20
+
+From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-the-rector-normalization-technique/ as well as https://douroucouli.wordpress.com/2019/05/10/ontotip-single-inheritance-principle-considered-dangerous/. I should read throgh the rest of his blog good stuff there. As well as read this [rector 2003 paper](http://www.cs.man.ac.uk/~rector/papers/rector-modularisation-kcap-2003-distrib.pdf)
