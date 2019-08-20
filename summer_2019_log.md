@@ -1008,20 +1008,20 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 
 ### TARA pm datapackages:
 
-``Niskin_profiles_PANGEA.tsv ``            Some fields in here that I'm unsure about   
+``Niskin_profiles_PANGEA.tsv`` Some fields in here that I'm unsure about   
       
-``TARA_samples_nutrients_PANGEA.tsv``        Should be easy to do
+``TARA_samples_nutrients_PANGEA.tsv`` Should be easy to do
 
-``Sampling_events.tsv``                      EASY to do
+``Sampling_events.tsv`` EASY to do
      
-``TARA_water_context_PANGEA.tsv``            Not sure how to handle semantics for this.      
+``TARA_water_context_PANGEA.tsv`` Not sure how to handle semantics for this.      
 
-``TARA_Ardyna_water_context_PANGEA.tsv``      Will need a lot of new terms to do this properly 
+``TARA_Ardyna_water_context_PANGEA.tsv`` Will need a lot of new terms to do this properly 
 
-``campaign.tsv``                              Done
+``campaign.tsv`` Done
 
-``TARA_samples_HPLC_PANGEA.tsv``     Need to make some new ENVO concentration of terms to do this properly
+``TARA_samples_HPLC_PANGEA.tsv`` Done for now need to make some new ENVO concentration of terms to finish
        
-``sample_NCBI.tsv``                         Done for now 
+``sample_NCBI.tsv`` Done for now 
 
-``TARA_samples_carbonate_PANGEA.tsv``       Will need a lot of new terms to do this properly 
+``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly 
