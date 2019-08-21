@@ -1009,15 +1009,15 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 
 ### TARA pm datapackages:
 
-``Niskin_profiles_PANGEA.tsv`` Done minus frictionless format for date/time
+``Niskin_profiles_PANGEA.tsv`` Done
       
 ``TARA_samples_nutrients_PANGEA.tsv`` Done
 
-``Sampling_events.tsv`` Done minus frictionless datetime formats.
+``Sampling_events.tsv`` Done
      
-``TARA_water_context_PANGEA.tsv`` Not sure how to handle semantics for this.      
+``TARA_water_context_PANGEA.tsv`` Not sure how to handle semantics for this will do in next round of Tara
 
-``TARA_Ardyna_water_context_PANGEA.tsv`` Will need a lot of new terms to do this properly 
+``TARA_Ardyna_water_context_PANGEA.tsv`` Will need a lot of new terms to do this properly will do in next round of Tara
 
 ``campaign.tsv`` Done
 
@@ -1025,7 +1025,7 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
        
 ``sample_NCBI.tsv`` Done for now 
 
-``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly see [pangaea link](https://doi.pangaea.de/10.1594/PANGAEA.875567) and [paper](https://www.sciencedirect.com/science/article/pii/0011747170900380?via%3Dihub) about the measurments. 
+``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly see [pangaea link](https://doi.pangaea.de/10.1594/PANGAEA.875567) and [paper](https://www.sciencedirect.com/science/article/pii/0011747170900380?via%3Dihub) about the measurments. will do in next round of Tara
 
 
 # Aug.21
