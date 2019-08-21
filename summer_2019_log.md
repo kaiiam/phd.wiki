@@ -39,6 +39,7 @@
 [Aug.09](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug09),
 [Aug.16](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug16),
 [Aug.20](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug20),
+[Aug.21](https://github.com/kaiiam/phd/wiki/summer_2019_log#aug21),
 
 # May.02
 
@@ -1025,3 +1026,9 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 ``sample_NCBI.tsv`` Done for now 
 
 ``TARA_samples_carbonate_PANGEA.tsv`` Will need a lot of new terms to do this properly see [pangaea link](https://doi.pangaea.de/10.1594/PANGAEA.875567) and [paper](https://www.sciencedirect.com/science/article/pii/0011747170900380?via%3Dihub) about the measurments. 
+
+
+# Aug.21
+
+
+[NSF GFRP eligibility](https://www.nsf.gov/pubs/2019/nsf19590/nsf19590.pdf) and [FAQ](https://www.nsf.gov/pubs/2019/nsf19081/nsf19081.jsp) From this I think that having a masters degree makes me ineligible to apply ...
