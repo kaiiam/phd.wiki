@@ -1032,3 +1032,5 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 
 
 [NSF GFRP eligibility](https://www.nsf.gov/pubs/2019/nsf19590/nsf19590.pdf) and [FAQ](https://www.nsf.gov/pubs/2019/nsf19081/nsf19081.jsp) From this I think that having a masters degree makes me ineligible to apply ...
+
+[Frictionless data units proposal](https://github.com/frictionlessdata/specs/blob/a6b1505059fc7dfa24d44dc0b069fb4747ca3033/specs/patterns.md#units)
