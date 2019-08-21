@@ -1044,3 +1044,17 @@ Later I can do a second releasae including:
 ``TARA_Ardyna_water_context_PANGEA.tsv``, ``TARA_samples_carbonate_PANGEA.tsv``,, ``TARA_water_context_PANGEA.tsv``
 
 Note that not every Tara folder has ``Niskin_profiles_PANGEA.tsv`` and in ``APX`` its' ``Niskin_profiles_PANGEA_allatt`` with less fields.  Did some quick checking the other stuff is the same. 
+
+while making the datapackage I got the error:
+
+```
+cat TARA_samples_carbonate_PANGEA.tsv | ../../../../pm-schemas/scripts/schema_tsv_to_json.py
+Traceback (most recent call last):
+  File "../../../../pm-schemas/scripts/schema_tsv_to_json.py", line 9, in <module>
+    header = sys.stdin.readline()
+  File "/Users/kai/miniconda3/lib/python3.7/codecs.py", line 322, in decode
+    (result, consumed) = self._buffer_decode(data, self.errors, final)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+```
+
+It was only happening to files which were of type ``UTF-16 Unicode .txt`` in excel were of resolved it by changing it to ``Tab delimited Text (.txt)
