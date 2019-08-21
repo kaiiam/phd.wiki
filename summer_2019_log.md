@@ -1034,3 +1034,13 @@ From Chris mungall https://douroucouli.wordpress.com/2019/06/29/ontotip-learn-th
 [NSF GFRP eligibility](https://www.nsf.gov/pubs/2019/nsf19590/nsf19590.pdf) and [FAQ](https://www.nsf.gov/pubs/2019/nsf19081/nsf19081.jsp) From this I think that having a masters degree makes me ineligible to apply ...
 
 [Frictionless data units proposal](https://github.com/frictionlessdata/specs/blob/a6b1505059fc7dfa24d44dc0b069fb4747ca3033/specs/patterns.md#units)
+
+Making the first pass at the Tara datapackage.json will include
+
+``Niskin_profiles_PANGEA.tsv``, ``TARA_samples_nutrients_PANGEA.tsv``, ``Sampling_events.tsv``, ``campaign.tsv``, ``TARA_samples_HPLC_PANGEA.tsv``, ``sample_NCBI.tsv``
+
+Later I can do a second releasae including:
+
+``TARA_Ardyna_water_context_PANGEA.tsv``, ``TARA_samples_carbonate_PANGEA.tsv``,, ``TARA_water_context_PANGEA.tsv``
+
+Note that not every Tara folder has ``Niskin_profiles_PANGEA.tsv`` and in ``APX`` its' ``Niskin_profiles_PANGEA_allatt`` with less fields.  Did some quick checking the other stuff is the same. 
