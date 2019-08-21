@@ -1058,3 +1058,16 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid 
 ```
 
 It was only happening to files which were of type ``UTF-16 Unicode .txt`` in excel were of resolved it by changing it to ``Tab delimited Text (.txt)
+
+PM resource types:
+```
+"pm:resourceType": "niskin",
+
+"pm:resourceType": "campaign",
+
+"pm:resourceType": "sample",
+
+"pm:resourceType": "sampling_event",
+
+"pm:resourceType": "ctd",
+```
