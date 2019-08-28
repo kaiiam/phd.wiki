@@ -8,4 +8,4 @@
 
 Link to [BE529 wiki page](https://wiki.cyverse.org/wiki/display/A2/ACIC+2019+Home)
 
-
+Graduate advising say's it's not necessary for the PI to be last author on every paper counting toward the thesis. 
