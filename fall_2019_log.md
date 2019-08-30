@@ -19,7 +19,10 @@ From Matt Bomhoff [script to test if a data package is valid according to FD](ht
 
 # Aug.30
 
-[Ocean Gene Atlas](http://tara-oceans.mio.osupytheas.fr/ocean-gene-atlas/) blast search against Tara oceans.
+From conversation with Alise about having multiple OBO ontology search hierachies for PM. ATM we have biome (not hierarchically displayed but I'd like to get there), It'd be nice to have ENVO material entity and environmental feature as well, then extend into other such as GO or NCBI taxon ontology. It would have to be different then just the good old Taara [Ocean Gene Atlas](http://tara-oceans.mio.osupytheas.fr/ocean-gene-atlas/) which enables users to blast search against Tara oceans.
+
+Could get the Interpro terms from the EBI's functional analysis pipeline which gives the the annotation at the read level for example ``SRR1182511.1003639_HWI-EAS165_0077_FC70822AAXX:1:33:12777:2046_1_1_150_-`` SRR1182511 is the accession number and the `-` at the end is the reverse read etc. use interpro2go to get back to the GO terms. It's a little silly because the EBI pipline uses interpro matches with genome coordinants and uses the [interpro2go](https://www.ebi.ac.uk/GOA/InterPro2GO) mapping to get the GO terms. Hence we'd precompute both probably, then when the user uses the GO search bar, it would have to dynamically get the relevant purls (like with all of the search bars) then take those purls, run them against the interpro2go mapping to get the Interpro annotations for those samples, then could use that to get the coordinants then get the DNA sequences. 
+
 
 Could potentially get the [NCBI taxon ontology](http://www.obofoundry.org/ontology/ncbitaxon.html) purls by running everything with centrifuge which returns NCBI taxon terms such as [9606 homo sapian](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606), which should be easily matched to the purl with the same ID eg: http://purl.obolibrary.org/obo/NCBITaxon_9606.
 
