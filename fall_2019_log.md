@@ -36,3 +36,5 @@ Alternatively if we were to use the EBI's taxonomic pipeline which uses silva, w
 # Sep.05
 
 [Dynamic reports with knitr R tutorial from jcoliver](https://jcoliver.github.io/learn-r/005-intro-knitr.html)
+
+[OBI issue 1051](https://github.com/obi-ontology/obi/issues/1051) connected to PMO. 
