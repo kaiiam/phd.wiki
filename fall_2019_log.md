@@ -6,6 +6,11 @@
 [Aug.29](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug29),
 [Aug.30](https://github.com/kaiiam/phd/wiki/fall_2018_log#aug30),
 
+
+**September 2019**
+
+[Sep.05](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep05),
+
 # Aug.28
 
 Link to [BE529 wiki page](https://wiki.cyverse.org/wiki/display/A2/ACIC+2019+Home)
@@ -27,3 +32,7 @@ Could get the Interpro terms from the EBI's functional analysis pipeline which g
 Could potentially get the [NCBI taxon ontology](http://www.obofoundry.org/ontology/ncbitaxon.html) purls by running everything with centrifuge which returns NCBI taxon terms such as [9606 homo sapian](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606), which should be easily matched to the purl with the same ID eg: http://purl.obolibrary.org/obo/NCBITaxon_9606.
 
 Alternatively if we were to use the EBI's taxonomic pipeline which uses silva, we could maybe use this paper about [Analysis of 16S rRNA environmental sequences using MEGAN](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3333176/) which  ``created a mapping file that maps SILVA accession numbers to corresponding NCBI taxonIDs`` it's pretty old, however, 2011 so probably more out of date than centrifuge. 
+
+# Sep.05
+
+[Dynamic reports with knitr R tutorial from jcoliver](https://jcoliver.github.io/learn-r/005-intro-knitr.html)
