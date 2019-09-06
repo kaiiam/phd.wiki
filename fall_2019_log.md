@@ -85,7 +85,7 @@ Citizenship: U.S. citizen or permanent resident
 
 Website: https://science.energy.gov/wdts/scgsr/
 
-Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha?
+Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha? This was what Elisha had forward to me last year. Chris was interested and I said I'd like to but would maybe delay it as I need to be in Tucson taking courses. This could definitely fund my 4th year. 
 
 
 ## DAAD – Study and Research in Germany
