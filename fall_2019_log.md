@@ -10,6 +10,7 @@
 **September 2019**
 
 [Sep.05](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep05),
+[Sep.06](https://github.com/kaiiam/phd/wiki/fall_2018_log#sep06),
 
 # Aug.28
 
@@ -38,3 +39,89 @@ Alternatively if we were to use the EBI's taxonomic pipeline which uses silva, w
 [Dynamic reports with knitr R tutorial from jcoliver](https://jcoliver.github.io/learn-r/005-intro-knitr.html)
 
 [OBI issue 1051](https://github.com/obi-ontology/obi/issues/1051) connected to PMO. 
+
+
+# Sep.06
+
+[email with scholarship applications](https://mail.google.com/mail/u/0?ui=2&ik=15a6289baa&view=lg&permmsgid=msg-f%3A1643880320288378387&ser=1#m_-1581202873905651586_g6)
+
+I'm not eligible for the National Science Foundation Graduate Research Fellowships (NSF GRFP) as I have a masters degree. 
+
+Possibilities: 
+
+## Carson Scholars Program
+
+The Carson Scholars Program is dedicated to training the next generation of environmental researchers in the art of public communication. In addition to this training, scholars will also receive a $5,000 scholarship for their participation and completion of the program. The program is open to UA students in PhD, JD or terminal master’s creative programs in areas concerning the environment and/or its intersection with social justice. Questions? Please email Liz Marsalla at eakelly2@email.arizona.edu.
+
+Deadline: September 27, 2019
+
+Citizenship: Unrestricted
+
+Website: https://carson.arizona.edu/
+
+I'm applying now to try and cover 2nd year summer. Should email Liz to get the process started. 
+
+
+## American Australian Association Scholarships
+
+> The American-Australian Education Fund provides scholarship awards of up to $40,000 to support graduate level study or post-doctoral research in two directions: Australian Citizens travelling to the US and US Citizens traveling to Australia. Studying or conducting research within the fields of science, technology, engineering, mathematics, sustainability, medicine and health sciences (scholarships also available in Indigenous Education, the arts, and for Veterans)
+
+Deadline: October 15, 2019
+
+Citizenship: US or Austrialian
+
+Website: https://www.americanaustralian.org/page/EduGradRounds1and2
+
+Could maybe do something with Simon at CISERO in the future? 4th year or some post-doc?
+
+
+## Department of Energy (DOE) Office of Science Graduate Student Research (SCGSR) Program
+
+The SCGSR program supports supplemental awards to outstanding U.S. graduate students to conduct part of their graduate thesis research at a DOE national laboratory/facility in collaboration with a DOE laboratory scientist for a period of 3 to 12 consecutive months—with the goal of preparing graduate students for scientific and technical careers critically important to the DOE Office of Science mission. Graduate students currently pursuing Ph.D. degrees in areas of physics, chemistry, material sciences, biology (non-medical), mathematics, engineering, computer or computational sciences, or specific areas of environmental sciences that are aligned with the mission of the Office of Science are eligible to apply.
+
+Deadline: November 14, 2019
+
+Citizenship: U.S. citizen or permanent resident
+
+Website: https://science.energy.gov/wdts/scgsr/
+
+Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha?
+
+
+DAAD – Study and Research in Germany
+
+DAAD provides a variety of educational exchange scholarships Germany. The Research Grant is specifically for PhD students wishing to pursue research in Germany. The Study Scholarship provides resources for independent study in Germany. The University of Arizona has been invited to nominate one graduate student for a DAAD Research Grant. If interested, please contact Shelley Hawthorne Smith (shellh@email.arizona.edu).
+
+Deadline: Varies
+
+Citizenship: Unspecified
+
+Website: www.daad.org
+
+Could maybe do this and get back to Bremen if need be (not my first choice) or maybe Pier Bork's group could be amazing  but if Bonnie can't pay me. I think I remember there being a restriction on haven't been in Germany in x years, so have to check if/when I'd be eligible. 
+
+
+
+
+Belgian American Educational Foundation (BAEF) Fellowships for Study or Research in Belgium
+
+The BAEF encourages applications for fellowships for advanced study or research during one academic year, at a Belgian University or institution of higher learning.  The B.A.E.F. will award up to ten fellowships as outright non-renewable grants carrying a stipend of $28,000 for Master's or Ph.D. students and $32,000 for Post-doctoral Fellows.
+
+Deadline: October 31, 2019
+
+Citizenship: U.S. citizen or permanent resident
+
+Website: http://www.baef.be/documents/fellowships-for-us-citizens/study-res-fellow.-for-us-citizen-.xml?lang=en
+
+Good to know for post-docs Don't know anyone currently collaborating in Belgium. 
+
+
+## Hertz Fellowships
+
+The Foundation supports graduate students working towards the Ph.D. degree in the applied physical, biological and engineering sciences. These fields include applied mathematics, statistics, and quantitative aspects of modern biology. Applicants must be willing to morally commit to make their skills available to the United States in time of national emergency. **TROLL of course, worth looking into thought may be eligible** 
+
+Deadline: October 23, 2019
+
+Citizenship: U.S. citizen or permanent residents
+
+Website: http://www.hertzfoundation.org  
