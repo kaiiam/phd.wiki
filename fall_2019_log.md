@@ -88,7 +88,7 @@ Website: https://science.energy.gov/wdts/scgsr/
 Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha?
 
 
-DAAD – Study and Research in Germany
+## DAAD – Study and Research in Germany
 
 DAAD provides a variety of educational exchange scholarships Germany. The Research Grant is specifically for PhD students wishing to pursue research in Germany. The Study Scholarship provides resources for independent study in Germany. The University of Arizona has been invited to nominate one graduate student for a DAAD Research Grant. If interested, please contact Shelley Hawthorne Smith (shellh@email.arizona.edu).
 
@@ -103,7 +103,7 @@ Could maybe do this and get back to Bremen if need be (not my first choice) or m
 
 
 
-Belgian American Educational Foundation (BAEF) Fellowships for Study or Research in Belgium
+## Belgian American Educational Foundation (BAEF) Fellowships for Study or Research in Belgium
 
 The BAEF encourages applications for fellowships for advanced study or research during one academic year, at a Belgian University or institution of higher learning.  The B.A.E.F. will award up to ten fellowships as outright non-renewable grants carrying a stipend of $28,000 for Master's or Ph.D. students and $32,000 for Post-doctoral Fellows.
 
