@@ -100,7 +100,12 @@ Website: www.daad.org
 
 Could maybe do this and get back to Bremen if need be (not my first choice) or maybe Pier Bork's group could be amazing  but if Bonnie can't pay me. I think I remember there being a restriction on haven't been in Germany in x years, so have to check if/when I'd be eligible. 
 
+[Research Grants - One Year Grant (7-12 months)](https://www.daad.org/en/find-funding/graduate-opportunities/research-grants/research-grants-one-year-grants-7-12-months/) Applicants may not have been living in Germany for more than 15 consecutive months by the time of application deadline. So I think I'd be ok, unless that means a total of 15 months. not sure. 
 
+
+[Research Grants - Cotutelle Doctoral Programs](https://www.daad.org/en/find-funding/graduate-opportunities/research-grants/research-grants-cotutelle-doctoral-programs/) Dual supervision in Germany/home country. Could maybe try to do this and be also supervised by Pier or someone back in Germany and get the money/travel grants. Same 15 months thing as above would need to clarify. I've emailed for clarification. This could be cool to be officially co-supervised and get DAAD money for it. 
+
+[Short-Term Research Grants](https://www.daad.org/en/find-funding/graduate-opportunities/research-grants/short-term-research-grants/) same eligibility stuff. 
 
 
 ## Belgian American Educational Foundation (BAEF) Fellowships for Study or Research in Belgium
