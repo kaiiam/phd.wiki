@@ -59,7 +59,7 @@ Citizenship: Unrestricted
 
 Website: https://carson.arizona.edu/
 
-I'm applying now to try and cover 2nd year summer. Should email Liz to get the process started. 
+I'm applying now to try and cover 2nd year summer. I Emailed Liz to get the process started. 
 
 
 ## American Australian Association Scholarships
