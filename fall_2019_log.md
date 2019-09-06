@@ -130,3 +130,5 @@ Deadline: October 23, 2019
 Citizenship: U.S. citizen or permanent residents
 
 Website: http://www.hertzfoundation.org  
+
+Looks like I'm in-eligible as I'm in 2nd year of my PhD. 
