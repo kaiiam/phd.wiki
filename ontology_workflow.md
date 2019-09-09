@@ -120,6 +120,8 @@ End: ``999,999``
 
 Check the **Remember last ID between Protege sessions** box
 
+http://purl.obolibrary.org/obo/PMO_00000172 will be minimum depth of water collected during specimen collection process
+
 
 
 
