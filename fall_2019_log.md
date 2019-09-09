@@ -11,6 +11,7 @@
 
 [Sep.05](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep05),
 [Sep.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep06),
+[Sep.09](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep09),
 
 # Aug.28
 
@@ -132,3 +133,7 @@ Citizenship: U.S. citizen or permanent residents
 Website: http://www.hertzfoundation.org  
 
 Looks like I'm in-eligible as I'm in 2nd year of my PhD. 
+
+# Sep.09
+
+[NASA solicitations page](https://nspires.nasaprs.com/external/solicitations/solicitations.do?method=)
