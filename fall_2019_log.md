@@ -137,3 +137,18 @@ Looks like I'm in-eligible as I'm in 2nd year of my PhD.
 # Sep.09
 
 [NASA solicitations page](https://nspires.nasaprs.com/external/solicitations/solicitations.do?method=)
+
+# Sep.10
+
+BE_529 midterm project: [Genomic Education Alliance GEA]() students learning about genomics gene annotation. Contribute manually curated gene models. 
+
+Train students and apply bio-inf tools to genomic research. 
+
+NCBI Blast gets easily throttled and can't search the unpublished datasets. 
+
+Parameters:
+20 students, 5 different searches, want results to come back at aprox same time. Cashing BLAST results. 
+
+training scenario: 100 students concurrently running blast. 
+
+use the sequence server code base, in ruby ... yikes. Have to find out where in their ruby back-end to play around and change where necessary calling NCIB's blast, add the necessary steps to make it run more smoothly (scale to the users specs) or be sent/ran somewhere else. 
