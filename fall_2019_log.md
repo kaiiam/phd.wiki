@@ -12,6 +12,7 @@
 [Sep.05](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep05),
 [Sep.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep06),
 [Sep.09](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep09),
+[Sep.10](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep10),
 
 # Aug.28
 
@@ -140,7 +141,9 @@ Looks like I'm in-eligible as I'm in 2nd year of my PhD.
 
 # Sep.10
 
-BE_529 midterm project: [Genomic Education Alliance GEA]() students learning about genomics gene annotation. Contribute manually curated gene models. 
+### BE_529 midterm project: 
+
+[Genomic Education Alliance GEA]() students learning about genomics gene annotation. Contribute manually curated gene models. 
 
 Train students and apply bio-inf tools to genomic research. 
 
