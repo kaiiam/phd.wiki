@@ -152,3 +152,5 @@ Parameters:
 training scenario: 100 students concurrently running blast. 
 
 use the sequence server code base, in ruby ... yikes. Have to find out where in their ruby back-end to play around and change where necessary calling NCIB's blast, add the necessary steps to make it run more smoothly (scale to the users specs) or be sent/ran somewhere else. 
+
+[wurmlab/sequenceserver github page](https://github.com/wurmlab/sequenceserver) and [sequenceserver page](http://sequenceserver.com/)
