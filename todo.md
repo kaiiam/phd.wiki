@@ -8,8 +8,6 @@
 
   * Make another pass at the EBI air ecosystem terms. 
 
-* add minimum depth of water collected during specimen collection process to PMO
-
 # Medium Term
 
 
