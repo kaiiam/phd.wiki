@@ -114,15 +114,11 @@ prefix: ``PMO_``
 
 Digit count ``8``
 
-Start: ``150``
+Start: ``173``
 
 End: ``999,999``
 
 Check the **Remember last ID between Protege sessions** box
-
-http://purl.obolibrary.org/obo/PMO_00000172 will be minimum depth of water collected during specimen collection process
-
-
 
 
 # Editors:
