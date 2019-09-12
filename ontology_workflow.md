@@ -121,6 +121,18 @@ End: ``999,999``
 Check the **Remember last ID between Protege sessions** box
 
 
+Plan of action for PMO releases when I make a new PMO release I run will ``./run.sh make all_imports_owl`` then comment out the lines from the make file, 
+
+```
+#imports/%_import.owl: mirror/%.owl imports/%_terms_combined.txt
+#	$(ROBOT) extract -i $< -T imports/$*_terms_combined.txt --method BOT \
+		 annotate --ontology-iri $(ONTBASE)/$@ --version-iri $(ONTBASE)/releases/$(TODAY)/$@ --output $@
+#.PRECIOUS: imports/%_import.owl
+```
+
+Then manually delete the problematic axioms: the bad equivalence axiom in OBI:``comment on investigation`` and ``subclass of disposition`` in PATO:``fluorescence``), then run ``./run.sh make prepare_release``. Finally un-comment or don't save the changes to the makefile. 
+
+
 # Editors:
 
 Kai Blumberg http://orcid.org/0000-0002-3410-4655
