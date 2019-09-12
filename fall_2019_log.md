@@ -13,6 +13,7 @@
 [Sep.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep06),
 [Sep.09](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep09),
 [Sep.10](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep10),
+[Sep.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep12),
 
 # Aug.28
 
@@ -157,3 +158,30 @@ training scenario: 100 students concurrently running blast.
 use the sequence server code base, in ruby ... yikes. Have to find out where in their ruby back-end to play around and change where necessary calling NCIB's blast, add the necessary steps to make it run more smoothly (scale to the users specs) or be sent/ran somewhere else. 
 
 [wurmlab/sequenceserver github page](https://github.com/wurmlab/sequenceserver) and [sequenceserver page](http://sequenceserver.com/)
+
+# Sep.12
+
+PMO issue prevent me from making releases. I've preliminarily dealt with [OBI:comment on investigation in this issue](https://github.com/obi-ontology/obi/issues/1050), but were waiting for that to get released, during the Make process for ontologies created by @cmungall's ontology-development-kit (such as PMO), it runs the line:
+
+robot convert -I http://purl.obolibrary.org/obo/obi.owl -o mirror/obi.owl
+
+pulling from the latest. As the changes haven't been released yet, I did check they are in the OBI editors version, ENVO will keep pulling the OBI latest, which PMO then pulls from and adds in that unsatisfyable equivalence axiom of OBI:``comment on investigation``. 
+
+Similarly, OBI is injecting the ``subclass of disposition`` axiom to PATO``fluorescence``. which is causing more reasoning errors for it's subclasses. When you just manually delete the problematic axioms from PMO edit, they'll get re-imported during the make process, i.e. calling ``./run.sh make prepare_release``.
+
+What I did in the past to circumvent this was when running the make file commented out the lines:
+
+#imports/%_import.owl: mirror/%.owl imports/%_terms_combined.txt
+#	$(ROBOT) extract -i $< -T imports/$*_terms_combined.txt --method BOT \
+		 annotate --ontology-iri $(ONTBASE)/$@ --version-iri $(ONTBASE)/releases/$(TODAY)/$@ --output $@
+#.PRECIOUS: imports/%_import.owl
+
+Removing the axiom from OBI:``comment on investigation`` commenting out those lines and running ``./run.sh make all_imports_owl`` (that just gives ``make: Nothing to be done for 'all_imports_owl'.``)
+
+doing this and running: ``./run.sh make prepare_release``! success, the comment on investigation issue is resolved!!!
+
+Plan of action, keep the imports commented out for now, as these OBI injected axioms are just causing trouble for now. Will uncomment later once the comment and fluorescence issues are resolved in the release versions. For now I can delete the problematic axioms and just stop re-importing them. No better yet:
+
+Plan of action. Every time I want to make a new PMO release I run ``./run.sh make all_imports_owl`` then comment out the lines from the make file, then manually delete the problematic axioms: equivalence axiom in OBI:comment on investigation and ``subclass of disposition`` axiom to PATO``fluorescence``), then run ``./run.sh make prepare_release``. 
+
+Not ideal solution but it'll work for now and allow me to keep making releases while waiting for the OBI issues to sort out. Can track the status of the [PATO fluorescence issue](https://github.com/pato-ontology/pato/issues/264) here. 
