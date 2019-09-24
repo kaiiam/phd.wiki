@@ -185,3 +185,8 @@ Plan of action, keep the imports commented out for now, as these OBI injected ax
 Plan of action. Every time I want to make a new PMO release I run ``./run.sh make all_imports_owl`` then comment out the lines from the make file, then manually delete the problematic axioms: equivalence axiom in OBI:comment on investigation and ``subclass of disposition`` axiom to PATO``fluorescence``), then run ``./run.sh make prepare_release``. 
 
 Not ideal solution but it'll work for now and allow me to keep making releases while waiting for the OBI issues to sort out. Can track the status of the [PATO fluorescence issue](https://github.com/pato-ontology/pato/issues/264) here. 
+
+
+INFO class:
+
+get a [chameleon cloud account](https://chameleoncloud.readthedocs.io/en/latest/getting-started/index.html)
