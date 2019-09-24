@@ -14,6 +14,7 @@
 [Sep.09](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep09),
 [Sep.10](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep10),
 [Sep.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep12),
+[Sep.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep24),
 
 # Aug.28
 
@@ -186,6 +187,7 @@ Plan of action. Every time I want to make a new PMO release I run ``./run.sh mak
 
 Not ideal solution but it'll work for now and allow me to keep making releases while waiting for the OBI issues to sort out. Can track the status of the [PATO fluorescence issue](https://github.com/pato-ontology/pato/issues/264) here. 
 
+# Sep.24
 
 INFO class:
 
