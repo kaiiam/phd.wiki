@@ -192,3 +192,7 @@ Not ideal solution but it'll work for now and allow me to keep making releases w
 INFO class:
 
 get a [chameleon cloud account](https://chameleoncloud.readthedocs.io/en/latest/getting-started/index.html)
+
+ingress egress (in out on the cloud)
+
+ipv4 is running out of space and is mostly privately owned. 
