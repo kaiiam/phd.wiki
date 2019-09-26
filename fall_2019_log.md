@@ -16,6 +16,7 @@
 [Sep.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep12),
 [Sep.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep24),
 [Sep.25](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep25),
+[Sep.26](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep26),
 
 # Aug.28
 
@@ -202,5 +203,6 @@ ipv4 is running out of space and is mostly privately owned.
 
 [OpenRefine](http://openrefine.org/) neat google application for cleaning up messy data. 
 
+# Sep.26
 
 Working on [Rachel Carson Scholarship application](https://docs.google.com/document/d/1sgHjP_iPmqm1jCtG9Q02OkXqTUE24UVTqEi1sE9F4CU/edit)
