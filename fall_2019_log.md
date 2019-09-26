@@ -196,3 +196,7 @@ get a [chameleon cloud account](https://chameleoncloud.readthedocs.io/en/latest/
 ingress egress (in out on the cloud)
 
 ipv4 is running out of space and is mostly privately owned. 
+
+# Sep.25
+
+[OpenRefine](http://openrefine.org/) neat google application for cleaning up messy data. 
