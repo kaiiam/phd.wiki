@@ -226,4 +226,4 @@ Only 1 hour weekly Friday (time TBD) meetings required, other 3 hours are self-d
 Cohort of 5 fellows. 
 
 
-[INFO github page](https://github.com/mattmiller899/INFO523) for Matt M and I's hw. 
+[INFO 523 github page](https://github.com/mattmiller899/INFO523) for Matt M and I's hw. 
