@@ -17,6 +17,7 @@
 [Sep.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep24),
 [Sep.25](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep25),
 [Sep.26](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep26),
+[Sep.27](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep27),
 
 # Aug.28
 
@@ -206,3 +207,18 @@ ipv4 is running out of space and is mostly privately owned.
 # Sep.26
 
 Working on [Rachel Carson Scholarship application](https://docs.google.com/document/d/1sgHjP_iPmqm1jCtG9Q02OkXqTUE24UVTqEi1sE9F4CU/edit)
+
+# Sep.27
+
+at [Digital Scholarship & Data Science Fellowship](https://ds2f.github.io/arizona/) information session. Jeff Oliver I think it's [this guy](https://profiles.arizona.edu/person/jcoliver). training in Pedagogy (learning and teaching). 
+
+Goals 
+1) pedagogical best practices how ppl teach and learn. 
+2) workshop series which fellows create and run.
+3) create open source material for others to learn. 
+
+Library staff not providing technical resources for the scientific problem, but will give workshops on pedagogy. 
+
+Application Due Oct 15th: statement of intent: skills to pursue, application to my research, interest in broader community and what perspectives I'd bring to the program. 
+
+Only 1 hour weekly meetings required, other 3 hours are self-directed learning (should double dip with thesis objectives). 
