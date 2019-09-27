@@ -221,4 +221,4 @@ Library staff not providing technical resources for the scientific problem, but 
 
 Application Due Oct 15th: statement of intent: skills to pursue, application to my research, interest in broader community and what perspectives I'd bring to the program. 
 
-Only 1 hour weekly meetings required, other 3 hours are self-directed learning (should double dip with thesis objectives). 
+Only 1 hour weekly Friday (time TBD) meetings required, other 3 hours are self-directed learning (should double dip with thesis objectives). 
