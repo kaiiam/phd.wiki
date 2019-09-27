@@ -224,3 +224,6 @@ Application Due Oct 15th: statement of intent: skills to pursue, application to 
 Only 1 hour weekly Friday (time TBD) meetings required, other 3 hours are self-directed learning (should double dip with thesis objectives). 4 Pedagogy workshops guarantied. Rest of sessions are check-ins, then in fall we give a workshop. 
 
 Cohort of 5 fellows. 
+
+
+[INFO github page](https://github.com/mattmiller899/INFO523) for Matt M and I's hw. 
