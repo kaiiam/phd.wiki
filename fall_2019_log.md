@@ -18,6 +18,7 @@
 [Sep.25](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep25),
 [Sep.26](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep26),
 [Sep.27](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep27),
+[Sep.30](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep30),
 
 # Aug.28
 
@@ -227,3 +228,8 @@ Cohort of 5 fellows.
 
 
 [INFO 523 github page](https://github.com/mattmiller899/INFO523) for Matt M and I's hw. 
+
+
+# Sep.30
+
+Bonnie wants agenda 24hr before 1:1 and PM meetings. Wants more todo's on basecamp She will post a grad template for graduation including example proposals. For proposal oral exam only 15 minute presentation, but lasts an hour with questions and interruptions. hour2 anything that they want to ask broadly answer any number of questions. Metagenomics contigs whatever they want. How are communities assembled etc. 
