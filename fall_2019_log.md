@@ -20,6 +20,12 @@
 [Sep.27](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep27),
 [Sep.30](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep30),
 
+**October 2019**
+
+[Oct.01](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct01),
+
+
+
 # Aug.28
 
 Link to [BE529 wiki page](https://wiki.cyverse.org/wiki/display/A2/ACIC+2019+Home)
@@ -287,3 +293,7 @@ http://localhost:4567
 Navigate to: ```128.196.142.140:4567``` (while seq serve is running on that and it works!
 
 suspend the image when finished with it.
+
+# Oct.01
+
+get a blast DB from: https://ftp.ncbi.nlm.nih.gov/blast/db/ or ftp://ftp.ncbi.nlm.nih.gov/blast/db/ 
