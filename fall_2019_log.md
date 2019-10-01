@@ -283,3 +283,5 @@ From Saatish:
 http://localhost:4567
 
 Navigate to: ```128.196.142.140:4567``` (while seq serve is running on that and it works!
+
+suspend the image when finished with it.
