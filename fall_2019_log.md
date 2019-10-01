@@ -296,4 +296,6 @@ suspend the image when finished with it.
 
 # Oct.01
 
-get a blast DB from: https://ftp.ncbi.nlm.nih.gov/blast/db/ or ftp://ftp.ncbi.nlm.nih.gov/blast/db/ 
+Continuing the BE_529 hw midterm project
+
+get a blast DB from: https://ftp.ncbi.nlm.nih.gov/blast/db/ or ftp://ftp.ncbi.nlm.nih.gov/blast/db/ coordinate with the other groups and set this as the blast db for seq serve. Then go get and trim some fasta files to be of the benchmark sizes.  
