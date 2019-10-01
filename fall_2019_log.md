@@ -238,6 +238,48 @@ For BE_529:
 
 trying to launch ``Ubuntu 18_04 NoGUI NoDesktop Base`` from cyverse atmosphere it worked takes a bit to deploy. 
 
+LOG IN TO VM (From Command line): 
+
+``ssh (cyverse username)@(ip of vm)``
+
+``ssh kblumberg@128.196.142.140``
+
+``sudo apt-get install gem``
+
+``sudo apt-get install ruby-full``
+
+``sudo gem install sequenceserver
+
 install [sequenceserver](https://sequenceserver.com/)
 
 ``sudo gem install sequenceserver``
+
+```
+------------------------------------------------------------------------
+  Thank you for installing SequenceServer :)!
+
+  To launch SequenceServer execute 'sequenceserver' from command line.
+
+    $ sequenceserver
+
+
+  Visit http://sequenceserver.com for more.
+------------------------------------------------------------------------
+```
+
+press enter
+
+``mkdir blastdb``
+
+pwd ``/home/kblumberg/blastdb``
+
+
+found an example fasta from here: http://prodata.swmed.edu/promals/info/fasta_format_file_example.htm
+
+From Saatish: 
+
+> so once you launch seqserver.....ipaddress:port# should get u the interface
+
+http://localhost:4567
+
+Navigate to: ```128.196.142.140:4567``` (while seq serve is running on that and it works!
