@@ -236,6 +236,8 @@ Bonnie wants agenda 24hr before 1:1 and PM meetings. Wants more todo's on baseca
 
 For BE_529: 
 
+[launch cyverse atmosphere](https://user.cyverse.org/service/1/overview)
+
 trying to launch ``Ubuntu 18_04 NoGUI NoDesktop Base`` from cyverse atmosphere it worked takes a bit to deploy. 
 
 LOG IN TO VM (From Command line): 
