@@ -234,4 +234,10 @@ Cohort of 5 fellows.
 
 Bonnie wants agenda 24hr before 1:1 and PM meetings. Wants more todo's on basecamp She will post a grad template for graduation including example proposals. For proposal oral exam only 15 minute presentation, but lasts an hour with questions and interruptions. hour2 anything that they want to ask broadly answer any number of questions. Metagenomics contigs whatever they want. How are communities assembled etc. 
 
-For BE_529: trying to launch ``Ubuntu 18_04 NoGUI NoDesktop Base`` from cyverse atmosphere
+For BE_529: 
+
+trying to launch ``Ubuntu 18_04 NoGUI NoDesktop Base`` from cyverse atmosphere it worked takes a bit to deploy. 
+
+install [sequenceserver](https://sequenceserver.com/)
+
+``sudo gem install sequenceserver``
