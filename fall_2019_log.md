@@ -305,7 +305,7 @@ From Chris Mungall invitation to [OBO-Tools mailing list](https://groups.google.
 
 # Oct.04
 
-Talk (Karthik Ram UCberkley) on getting DRYAD datasets linked to computation resources.  my binder.com (something like that)
+Talk (Karthik Ram UCberkley) on getting DRYAD datasets linked to computation resources.  my binder.com (something like that) R open Sci (something like this). 
 
 Talk by Ashley Asmus  https://nutnet.umn.edu/ suggested this to Alise. 
 
