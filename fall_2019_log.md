@@ -306,3 +306,9 @@ From Chris Mungall invitation to [OBO-Tools mailing list](https://groups.google.
 # Oct.04
 
 Talk (Karthik Ram UCberkley) on getting DRYAD datasets linked to computation resources.  my binder.com (something like that)
+
+Talk by Ashley Asmus  https://nutnet.umn.edu/ suggested this to Alise. 
+
+meet discussed with /lookinto Hilmar Lapp does some ontology work.
+
+Talk by Danie Kincade (operational co-pi with Adam Shepard) BCODMO (NSF arranged marriage). Heavy lift them is I (from FAIR). Researches can find big picture of data, maybe link to NCBI. Take data in propriety formats but outputs c/tsv. PAR public access to research. 
