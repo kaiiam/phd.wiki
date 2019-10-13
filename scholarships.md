@@ -91,6 +91,8 @@ Website: http://www.hertzfoundation.org
 
 # Other
 
+[Another email with links (medium/low priority)](https://mail.google.com/mail/u/0?ui=2&ik=15a6289baa&view=lg&permmsgid=msg-f%3A1646407953990377801&ser=1)
+
 [BE Travel grant assistance](https://be.arizona.edu/content/graduate/financial-aid) [Application form here](https://be.arizona.edu/sites/abe.arizona.edu/files/ABE-Students_Travel_Grant_rev_2-26-19_fillable.pdf)
 
 [Graduate College Funding Opportunities including travel awards](https://grad.arizona.edu/funding/opportunities)
