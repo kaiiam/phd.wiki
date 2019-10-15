@@ -23,7 +23,7 @@
 **October 2019**
 
 [Oct.01](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct01),
-
+[Oct.15](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct15),
 
 
 # Aug.28
@@ -313,3 +313,10 @@ meet discussed with /lookinto Hilmar Lapp does some ontology work.
 
 Talk by Danie Kincade (operational co-pi with Adam Shepard) BCODMO (NSF arranged marriage). Heavy lift them is I (from FAIR). Researches can find big picture of data, maybe link to NCBI. Take data in propriety formats but outputs c/tsv. PAR public access to research. 
 
+# Oct.15
+
+[microbiomedata/nmdc-metadata](https://github.com/microbiomedata/nmdc-metadata/tree/master/notebooks)
+
+http://environmentontology.org/annotation-guidelines
+
+[ENVO rolling notes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit#)
