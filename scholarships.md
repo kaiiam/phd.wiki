@@ -19,7 +19,7 @@ Deadline: November 14, 2019
 
 Citizenship: U.S. citizen or permanent resident
 
-Website: https://science.energy.gov/wdts/scgsr/
+Website: https://science.energy.gov/wdts/scgsr/ https://science.osti.gov/wdts/scgsr
 
 Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha? This was what Elisha had forward to me last year. Chris was interested and I said I'd like to but would maybe delay it as I need to be in Tucson taking courses. This could definitely fund my 4th year. November this year but last year was May so keep an eye out on it. Need to be a PhD candidate to apply. So doing this in my 4th year would make sense (assume Bonnie won't have money for me then). 
 
