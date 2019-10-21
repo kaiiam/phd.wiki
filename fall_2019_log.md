@@ -6,7 +6,6 @@
 [Aug.29](https://github.com/kaiiam/phd/wiki/fall_2019_log#aug29),
 [Aug.30](https://github.com/kaiiam/phd/wiki/fall_2019_log#aug30),
 
-
 **September 2019**
 
 [Sep.05](https://github.com/kaiiam/phd/wiki/fall_2019_log#sep05),
@@ -24,7 +23,8 @@
 
 [Oct.01](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct01),
 [Oct.15](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct15),
-
+[Oct.16](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct16),
+[Oct.17](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct17),
 
 # Aug.28
 
@@ -324,3 +324,14 @@ http://environmentontology.org/annotation-guidelines
 # Oct.16
 
 [NMDC Ontology Workshop Agenda (final) Oct 2019](https://docs.google.com/document/d/1meQQlD3QRQ8rEja95ShEwysXJurBp7vFxE3c2AWZerQ/edit)
+
+# Oct.17
+
+[NMDC video from Pier](https://youtu.be/uFcC-qfZqCY) explains envo being a machine readable semantic resource quite nicely. 
+
+[NMDC google drive](https://drive.google.com/drive/u/1/folders/1Y95V2qgaJ3kZOLoEfN3LbGkUQvrisHLn) see Chris' Mungall-NMDC slide deck. 
+
+My ongoing [EBI_MGnify_Biome_ENVO](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=1791797377) drive link.
+
+New link [NMDC_workshop_ENVO_MIXS_GOLD_environmental_examples](https://docs.google.com/spreadsheets/d/1t3xVghi5Etk6Bz-j2JrdNpmNVGwPXbpshgLmFfqs8qA/edit#gid=0) for the example 3-slot MIXS annotation of select ENVO terms. 
+
