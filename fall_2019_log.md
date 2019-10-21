@@ -336,3 +336,5 @@ My ongoing [EBI_MGnify_Biome_ENVO](https://docs.google.com/spreadsheets/d/1manfL
 New link [NMDC_workshop_ENVO_MIXS_GOLD_environmental_examples](https://docs.google.com/spreadsheets/d/1t3xVghi5Etk6Bz-j2JrdNpmNVGwPXbpshgLmFfqs8qA/edit#gid=0) for the example 3-slot MIXS annotation of select ENVO terms. 
 
 More maybe relevant links [tax_e page with links to issues I've encountered](https://github.com/kaiiam/phd/wiki/Tax-E), [termite gut envo issue](https://github.com/EnvironmentOntology/envo/issues/802), [gold page](https://gold.jgi.doe.gov/distribution)
+
+DataOne make data count track citations for datapublications
