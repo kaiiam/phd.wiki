@@ -320,3 +320,7 @@ Talk by Danie Kincade (operational co-pi with Adam Shepard) BCODMO (NSF arranged
 http://environmentontology.org/annotation-guidelines
 
 [ENVO rolling notes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit#)
+
+# Oct.16
+
+[NMDC Ontology Workshop Agenda (final) Oct 2019](https://docs.google.com/document/d/1meQQlD3QRQ8rEja95ShEwysXJurBp7vFxE3c2AWZerQ/edit)
