@@ -23,8 +23,9 @@
 
 [Oct.01](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct01),
 [Oct.15](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct15),
-[Oct.16](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct16),
-[Oct.17](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct17),
+[Oct.20](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct20),
+[Oct.21](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct21),
+[Oct.22](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct22),
 
 # Aug.28
 
@@ -321,11 +322,11 @@ http://environmentontology.org/annotation-guidelines
 
 [ENVO rolling notes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit#)
 
-# Oct.16
+# Oct.20
 
 [NMDC Ontology Workshop Agenda (final) Oct 2019](https://docs.google.com/document/d/1meQQlD3QRQ8rEja95ShEwysXJurBp7vFxE3c2AWZerQ/edit)
 
-# Oct.17
+# Oct.21
 
 [NMDC video from Pier](https://youtu.be/uFcC-qfZqCY) explains envo being a machine readable semantic resource quite nicely. 
 
@@ -338,3 +339,9 @@ New link [NMDC_workshop_ENVO_MIXS_GOLD_environmental_examples](https://docs.goog
 More maybe relevant links [tax_e page with links to issues I've encountered](https://github.com/kaiiam/phd/wiki/Tax-E), [termite gut envo issue](https://github.com/EnvironmentOntology/envo/issues/802), [gold page](https://gold.jgi.doe.gov/distribution)
 
 DataOne make data count track citations for datapublications
+
+# Oct.22
+
+http://bit.ly/NMDCwrkshp1_agenda
+
+http://bit.ly/NMDCwrkshp1_notes
