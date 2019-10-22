@@ -351,3 +351,7 @@ every 4th monday GSC meetings hosted by Ramona Walls
 Lorna Richardson EBI MGNIFY contact (check out new paper on newest version of tools use silva remapped to NCBItaxID)
 
 get the contact from gentleman from GOLD. tbreddy@lbl.gov
+
+Quitta (Knight lab) neat tool
+
+MicrobiomeDB Jie Zhang. 
