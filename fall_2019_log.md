@@ -345,3 +345,5 @@ DataOne make data count track citations for datapublications
 http://bit.ly/NMDCwrkshp1_agenda
 
 http://bit.ly/NMDCwrkshp1_notes
+
+every 4th monday GSC meetings hosted by Ramona Walls
