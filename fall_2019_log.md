@@ -355,3 +355,9 @@ get the contact from gentleman from GOLD. tbreddy@lbl.gov
 Quitta (Knight lab) neat tool
 
 MicrobiomeDB Jie Zhang. 
+
+# Oct.23
+
+[Part 2: Ontology usage in MIxS standards (facilitator guide)](https://docs.google.com/document/d/1zBi-TUMvrbdU-xwKIF4BcFmdQ-3EHDoKjLO-p68J74g/edit?pli=1)
+
+[GenomicsStandardsConsortium/mixs-legacy](https://github.com/GenomicsStandardsConsortium/mixs-legacy/tree/master/mixs5)
