@@ -372,7 +372,7 @@ TODO:
 
 follow up emails:
 
-* email Adam Arkin/Chris Elisha...everyone about DOE funding opportunity
+* email Adam Arkin/Chris Elisha...everyone about DOE funding opportunity DONE
 
 * email EBI/JGI folks Lorna and Reddi tbreddy@lbl.gov. 
 
@@ -391,6 +391,6 @@ Cheers,
 Kai 
 ```
 
-* Lynn Schriml lschriml@som.umaryland.edu
+* Lynn Schriml lschriml@som.umaryland.edu **EMAIL SENT**
 
 MIXS ontology idea, making purls, or importing relevant ontology branches to have MIXS fully semantacized. Follow up. Also ask her the history of how the got to the MIXS envo triad for annotation, will help with the NMDC Gold paper - knowledge representation issue of how best to represent such data.
