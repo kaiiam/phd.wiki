@@ -372,9 +372,9 @@ TODO:
 
 follow up emails:
 
-* email Adam Arkin/Chris Elisha...everyone about DOE funding opportunity DONE
+* email Adam Arkin/Chris Elisha...everyone about DOE funding opportunity **EMAIL SENT**
 
-* email EBI/JGI folks Lorna and Reddi tbreddy@lbl.gov. 
+* email EBI/JGI folks Lorna and Reddi tbreddy@lbl.gov. **EMAIL SENT**
 
 Get Jie Zheng's email: have [profile](http://www.cbil.upenn.edu/profile-staff_bio/39) tried their email contact system but not sure if it worked follow up.
 
