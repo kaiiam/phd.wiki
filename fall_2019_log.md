@@ -26,6 +26,8 @@
 [Oct.20](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct20),
 [Oct.21](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct21),
 [Oct.22](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct22),
+[Oct.23](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct23),
+[Oct.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct24),
 
 # Aug.28
 
@@ -354,7 +356,7 @@ get the contact from gentleman from GOLD. tbreddy@lbl.gov
 
 Quitta (Knight lab) neat tool
 
-MicrobiomeDB Jie Zhang. 
+MicrobiomeDB Jie Zheng. 
 
 # Oct.23
 
@@ -362,4 +364,33 @@ MicrobiomeDB Jie Zhang.
 
 [GenomicsStandardsConsortium/mixs-legacy](https://github.com/GenomicsStandardsConsortium/mixs-legacy/tree/master/mixs5)
 
-Action items: for EBI/JGI project: make a skos type rep of of the spreadsheets make computable see how that renders, email everyone to coordinate. 
+Meeting with EBI/JGI folks: Action items: for EBI/JGI project: make a skos type rep of of the spreadsheets make computable see how that renders, email everyone to coordinate. 
+
+# Oct.24
+
+TODO: 
+
+follow up emails:
+
+* email Adam Arkin/Chris Elisha...everyone about DOE funding opportunity
+
+* email EBI/JGI folks Lorna and Reddi tbreddy@lbl.gov. 
+
+Get Jie Zheng's email: have [profile](http://www.cbil.upenn.edu/profile-staff_bio/39) tried their email contact system but not sure if it worked follow up.
+
+```
+Hello Dr. Zheng,
+
+It's Kai from ENVO, thank you for the feedback these last couple days, I would like to stay in touch in order for us to collaborate on ENVO and OBI. You had mentioned that OBI needs some in-door environments, materials or similar. I had also mentioned that I would like to make some OBI contributions, especially regarding the measurement device hierarchy. 
+
+You had also mentioned you have a publication which talks about managing imports within an application ontology. Would you mind sending me the title of this publication?
+
+Thanks again for your suggestions and advice! Looking forward to collaborating further.
+
+Cheers,
+Kai 
+```
+
+* Lynn Schriml lschriml@som.umaryland.edu
+
+MIXS ontology idea, making purls, or importing relevant ontology branches to have MIXS fully semantacized. Follow up. Also ask her the history of how the got to the MIXS envo triad for annotation, will help with the NMDC Gold paper - knowledge representation issue of how best to represent such data.
