@@ -3,6 +3,8 @@ Taxonomy of Ecosystems
 
 The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=0) where I am working to create ENVO terms for EBI as well as the JGI GOLD database.
 
+[NMDC microbiomedata](https://github.com/microbiomedata)
+
 [envo microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
 [ENVO editors rolling agenda/minutes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit)
