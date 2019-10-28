@@ -1,7 +1,8 @@
-Taxonomy of Ecosystems
+Ongoing ENVO/NMDC effort to create ENVO terms for GOLD/EBI-MGNIFY. Chris Mungall, Pier Buttigieg in support. 
 
+Previously I referred to thhe project as **Taxonomy of Ecosystems**
 
-The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=0) where I am working to create ENVO terms for EBI as well as the JGI GOLD database.
+The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=0) where I am working to create ENVO terms for EBI as well as the JGI GOLD database, from Summer 2019 (now older version).
 
 [NMDC microbiomedata](https://github.com/microbiomedata)
 
@@ -9,11 +10,6 @@ The following is the master [EBI_MGnify_Biome spreadsheet](https://docs.google.c
 
 [ENVO editors rolling agenda/minutes](https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit)
 
-First take at the project, classifying ecosystem taxonomy via clustering functional gene abundances from metagenomes see the [github rep here](https://github.com/hurwitzlab/tax-e)
-
-[Link to the basecamp folder](https://3.basecamp.com/3861925/projects/9069926) 
-
-[Link to the google doc](https://docs.google.com/document/d/1J6SCoiwxTXSvKg5EknuATKjOgYAXvx4UixUEgjr2WJI/edit)
 
 # issues:
 
@@ -409,3 +405,13 @@ I noticed that in human there are no ``Foregut`` ``Midgut`` or ``Stomach`` class
 I had previously added [environment determined by a metazoan secretion](http://purl.obolibrary.org/obo/ENVO_01001030) to ``animal feces associated microbiome`` but [fecal environment](http://purl.obolibrary.org/obo/ENVO_01001029) was more appropriate. It would probably be good to fill in all possible uberon classes for all organismal groupings, for example ``animal excretory system`` could make the list of all the organismal groupings and cross with the uberon terms (making sure it makes sense and they exist in those animal etc). 
 
 add [saline lake sediment](http://purl.obolibrary.org/obo/ENVO_00002209) when I clean up the athalasic/thalaci issue. 
+
+
+
+# Old
+
+First take at the project, classifying ecosystem taxonomy via clustering functional gene abundances from metagenomes see the [github rep here](https://github.com/hurwitzlab/tax-e)
+
+[Link to the basecamp folder](https://3.basecamp.com/3861925/projects/9069926) 
+
+[Link to the google doc](https://docs.google.com/document/d/1J6SCoiwxTXSvKg5EknuATKjOgYAXvx4UixUEgjr2WJI/edit)
