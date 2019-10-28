@@ -28,6 +28,7 @@
 [Oct.22](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct22),
 [Oct.23](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct23),
 [Oct.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct24),
+[Oct.27](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct27),
 
 # Aug.28
 
@@ -394,3 +395,7 @@ Kai
 * Lynn Schriml lschriml@som.umaryland.edu **EMAIL SENT**
 
 MIXS ontology idea, making purls, or importing relevant ontology branches to have MIXS fully semantacized. Follow up. Also ask her the history of how the got to the MIXS envo triad for annotation, will help with the NMDC Gold paper - knowledge representation issue of how best to represent such data.
+
+# Oct.27
+
+[OBOE: The Extensible Observation Ontology](https://github.com/NCEAS/oboe)
