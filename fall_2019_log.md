@@ -414,6 +414,6 @@ Don't have to install blast on worker nodes, but maybe hard code bath to blast. 
 
 **From Sateesh**
 
-For the workqueue scirpt , Sateesh mentionioned building it off from the script covered in class, tasks, queue.submit can take form the class material and modify it for what we need
+For the workqueue scirpt , Sateesh mentioned building it off from the script covered in class, tasks, queue.submit can take form the class material and modify it for what we need
 
-come up with way of starting workquee master when seq serve starts to keep the workque master running. The way the workqueue master is set up that script has to submit the tasks.
+come up with way of starting workquee master when seq serve starts to keep the workqueue master running. The way the workqueue master is set up that script has to submit the tasks.
