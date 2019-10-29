@@ -417,3 +417,7 @@ Don't have to install blast on worker nodes, but maybe hard code bath to blast. 
 For the workqueue scirpt , Sateesh mentioned building it off from the script covered in class, tasks, queue.submit can take form the class material and modify it for what we need
 
 come up with way of starting workquee master when seq serve starts to keep the workqueue master running. The way the workqueue master is set up that script has to submit the tasks.
+
+ACIC [Midterm Project Collab](https://docs.google.com/document/d/1VgVFvfDHsBT2pNENi6p2vmzWFB8KJ82hgAUgfhjIw3g/edit#) google doc
+
+[pbs_submit_workers](https://ccl.cse.nd.edu/software/manuals/man/pbs_submit_workers.html) [Tutorial: Building Scalable Applications with Makeflow and Work Queue](http://ccl.cse.nd.edu/software/tutorials/acic19/)
