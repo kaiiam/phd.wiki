@@ -399,3 +399,21 @@ MIXS ontology idea, making purls, or importing relevant ontology branches to hav
 # Oct.27
 
 [OBOE: The Extensible Observation Ontology](https://github.com/NCEAS/oboe)
+
+# Oct.29
+
+ACIC class:
+
+**From Tanner**
+
+submit makeflow jobs seq serve github page has the 2.0 beta which has a native pooling and queing process. Instead of queuing blast, queue makeflow command let sequence serve queuing system handing queuing of jobs
+
+change sequence serve code to make makeflow inside source directory then ... some path there's something like pool.rb  find where job is added to pool, instead of command add makeflow to pool. job.rb @command method, elsewhere in pooling command send to makeflow then send makeflow to pool. 
+
+Don't have to install blast on worker nodes, but maybe hard code bath to blast. DOn't tell work queue about the DB's workque wants to work on relative paths, don't specify db files as input to work queue, db's have to be in same place on a machines. Command submit to workque has to be path strict, the i/o files without path, where does work queue expect stuff to be
+
+**From Sateesh**
+
+For the workqueue scirpt , Sateesh mentionioned building it off from the script covered in class, tasks, queue.submit can take form the class material and modify it for what we need
+
+come up with way of starting workquee master when seq serve starts to keep the workque master running. The way the workqueue master is set up that script has to submit the tasks.
