@@ -30,6 +30,10 @@
 [Oct.24](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct24),
 [Oct.27](https://github.com/kaiiam/phd/wiki/fall_2019_log#oct27),
 
+**November 2019**
+
+[Nov.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov06),
+
 # Aug.28
 
 Link to [BE529 wiki page](https://wiki.cyverse.org/wiki/display/A2/ACIC+2019+Home)
@@ -422,7 +426,7 @@ ACIC [Midterm Project Collab](https://docs.google.com/document/d/1VgVFvfDHsBT2pN
 
 [pbs_submit_workers](https://ccl.cse.nd.edu/software/manuals/man/pbs_submit_workers.html), [Tutorial: Building Scalable Applications with Makeflow and Work Queue](http://ccl.cse.nd.edu/software/tutorials/acic19/), [pbs_submit_workers](https://ccl.cse.nd.edu/software/manuals/man/pbs_submit_workers.html), [workqueue-tutorial](http://ccl.cse.nd.edu/software/tutorials/acic19/workqueue-tutorial.php) and [makeflow-tutorial](http://ccl.cse.nd.edu/software/tutorials/acic19/makeflow-tutorial.php), [workqueue manual](http://ccl.cse.nd.edu/software/manuals/workqueue.html)
 
-#
+# Nov.06
 
 EBI pipelines:
 
