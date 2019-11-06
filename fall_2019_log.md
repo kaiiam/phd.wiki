@@ -421,3 +421,11 @@ come up with way of starting workquee master when seq serve starts to keep the w
 ACIC [Midterm Project Collab](https://docs.google.com/document/d/1VgVFvfDHsBT2pNENi6p2vmzWFB8KJ82hgAUgfhjIw3g/edit#) google doc
 
 [pbs_submit_workers](https://ccl.cse.nd.edu/software/manuals/man/pbs_submit_workers.html), [Tutorial: Building Scalable Applications with Makeflow and Work Queue](http://ccl.cse.nd.edu/software/tutorials/acic19/), [pbs_submit_workers](https://ccl.cse.nd.edu/software/manuals/man/pbs_submit_workers.html), [workqueue-tutorial](http://ccl.cse.nd.edu/software/tutorials/acic19/workqueue-tutorial.php) and [makeflow-tutorial](http://ccl.cse.nd.edu/software/tutorials/acic19/makeflow-tutorial.php), [workqueue manual](http://ccl.cse.nd.edu/software/manuals/workqueue.html)
+
+#
+
+EBI pipelines:
+
+[EBI pipeline 4.1](https://www.ebi.ac.uk/metagenomics/pipelines/4.1)
+
+[interproscan/wiki/HowToRun](https://github.com/ebi-pf-team/interproscan/wiki/HowToRun)
