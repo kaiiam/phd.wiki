@@ -437,4 +437,6 @@ EBI pipelines:
 
 # Nov.12
 
-[geopackage](http://www.geopackage.org/) and [OGC GeoPackage Encoding Standard](https://www.opengeospatial.org/standards/geopackage), which are similar to the OBO frictionless idea, need to show how it's different. Having the multiple csvs inside the json object...? Different semantic layers. Theirs uploads into an sql database. 
+[geopackage](http://www.geopackage.org/) and [OGC GeoPackage Encoding Standard](https://www.opengeospatial.org/standards/geopackage) and [wiki](https://en.wikipedia.org/wiki/GeoPackage), which are similar to the OBO frictionless idea, need to show how it's different. Having the multiple csvs inside the json object...? Different semantic layers. Theirs uploads into an sql database. 
+
+BE 529 Final: maricopa crops mentioned crop ontology, and I think Agronomy Ontology, could add making an application ontology importing from AGRO/ENVO/Plant Trait Ontology(TO) for their metadata as a supplemental to the project. 
