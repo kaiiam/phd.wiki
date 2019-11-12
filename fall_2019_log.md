@@ -443,12 +443,14 @@ BE 529 Final: maricopa crops mentioned crop ontology, and I think Agronomy Ontol
 
 Discussion with Kitt and Dava:  
 
-[section 7.2 of grad manual](https://be.arizona.edu/sites/abe.arizona.edu/files/GraduateProgramManual_rev%20091918.pdf) confused me with `at least three faculty members who represent the major subject area and one or more faculty members who represent the minor subject area.` They clarified only 2 of them need to be BE professors 1 can be some other dept but relevant to the work such as Dr. Cui. 
+[section 7.2 of grad manual](https://be.arizona.edu/sites/abe.arizona.edu/files/GraduateProgramManual_rev%20091918.pdf) confused me with `at least three faculty members who represent the major subject area and one or more faculty members who represent the minor subject area.` They clarified only 2 of them need to be BE professors 1 can be some other dept but relevant to the work such as Dr. Cui. Plus minor advisor Dr. Morrison. 
 
 TA positions: 
 
 * 0.25 FTE TA opening next year Fall 2020/Spring 2021 for BE 170A1. prefer to have a TA who is committed to doing both semesters (not just one or the other) backup if DOE internship isn't funded. 
 
 * MIC  205A - General Microbiology runs Spring Summer and Fall semesters always looking for TA's I would be qualified with my masters. Patricia Stock is the ACBS direcotor which this class falls under MIC in CALS.
+
+* 3rd potential option suggested by Dr. Carini: talk to CALS dept head David Baltrus there an undergrad genetics class which is usually needing more TA's. 
 
 Potential Elective credits:  BE 592 Directed Research or BE 593 Internship can be 1-6 units latter's descrition: `Specialized work on an individual basis, consisting of training and practice in actual service in a technical, business, or governmental establishment.` Could use this as last elective credits while doing the DOE internship. 
