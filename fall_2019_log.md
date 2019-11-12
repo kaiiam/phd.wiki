@@ -33,6 +33,7 @@
 **November 2019**
 
 [Nov.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov06),
+[Nov.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov12),
 
 # Aug.28
 
@@ -433,3 +434,7 @@ EBI pipelines:
 [EBI pipeline 4.1](https://www.ebi.ac.uk/metagenomics/pipelines/4.1)
 
 [interproscan/wiki/HowToRun](https://github.com/ebi-pf-team/interproscan/wiki/HowToRun)
+
+# Nov.12
+
+[geopackage](http://www.geopackage.org/) and [OGC GeoPackage Encoding Standard](https://www.opengeospatial.org/standards/geopackage), which are similar to the OBO frictionless idea, need to show how it's different. Having the multiple csvs inside the json object...? Different semantic layers. Theirs uploads into an sql database. 
