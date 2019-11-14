@@ -16,4 +16,6 @@ Previous: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log),
 
 [Planet Microbe paper draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
 
+[Genomic Semantics Review ](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
+
 [kmer based microbiome retrieval paper draft](https://docs.google.com/document/d/1lXIb3Ca4G8Ki2dLQ6EzHzwPxlATF-EIf3DV3tItIl-s/edit)
