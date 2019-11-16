@@ -454,3 +454,15 @@ TA positions:
 * 3rd potential option suggested by Dr. Carini: talk to CALS dept head David Baltrus there an undergrad genetics class which is usually needing more TA's. 
 
 Potential Elective credits:  BE 592 Directed Research or BE 593 Internship can be 1-6 units latter's descrition: `Specialized work on an individual basis, consisting of training and practice in actual service in a technical, business, or governmental establishment.` Could use this as last elective credits while doing the DOE internship. 
+
+# Nov.15
+Meeting with Ramona: 
+tution afer quals? 
+
+CGIR miapi min infor plant phenotyping exp ask ramona, similar 3 to 3 part get as citation for the concept. 
+
+try to import BCO let Ramona know if it doens't work. I need classes like observing process. 
+
+look into data properties 
+
+min/max depth in meters from Darwin core, can get it from BCO. 
