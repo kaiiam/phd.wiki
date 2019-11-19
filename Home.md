@@ -4,8 +4,6 @@ You can track my progress via my log pages which serve as a digital logbook.
 
 current: [fall_2019_log](https://github.com/kaiiam/phd/wiki/fall_2019_log)
 
-
-
 Previous: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log), [spring_2019_log](https://github.com/kaiiam/phd/wiki/spring_2019_log), [fall_2018_log](https://github.com/kaiiam/phd/wiki/fall_2018_log)
 
 # Important Documents 
@@ -14,8 +12,12 @@ Previous: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log),
 
 [ENVO microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
-[Planet Microbe paper draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
+[Planet Microbe ontology draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
 
-[Genomic Semantics Review ](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
+[Planet Microbe Cyberinfrastructure draft](https://docs.google.com/document/d/1cPBDeDMAqokbSRczY7Vqr5ZLqOtesvmLneonNvrgNWU/edit?ts=5dd42e39)
+
+[Genomic Semantics Review draft](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
+
+**OLD**
 
 [kmer based microbiome retrieval paper draft](https://docs.google.com/document/d/1lXIb3Ca4G8Ki2dLQ6EzHzwPxlATF-EIf3DV3tItIl-s/edit)
