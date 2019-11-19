@@ -34,6 +34,8 @@
 
 [Nov.06](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov06),
 [Nov.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov12),
+[Nov.15](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov15),
+[Nov.19](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov19),
 
 # Aug.28
 
@@ -468,3 +470,38 @@ look into data properties
 min/max depth in meters from Darwin core, can get it from BCO. 
 
 https://www.ga4gh.org/
+
+# Nov.19
+
+Meeting with Ramona and Ontology reading group:
+metagenomics microbial community omics review paper
+
+MIxS (pronounce mix S) metadata properties (like darwin core) roots in sequence of microbes and metagenomes. 
+
+OBA ontology for biological attributes derived from UBERON for metazoa. TO is Plant traits. Maybe read a paper on this. 
+
+GOcams next step in GO, graph of GO classes and associations. Ramona will send link. Read paper on this.  
+
+semantic similarity done originally with GO. Touch on this as well. Paper?
+
+Design patterns from Chris. Read some of these. 
+
+**Discussion of BCO PAPER**
+
+* observation: just information artifact
+
+* specimen collection -> generate material thing.
+
+Darwin semantic web, how the classes in Darwin core relate but doesn't relate to other ontologies hence linked it to BFO for BCO. 
+Research Coordination Network RCN to coordinate Darwin core and GSC. 
+ABCD and darwin both tadwig standards
+
+Ranoma needs a more updated BCO paper how to use it to model data. PPO plant phenology ontology pipeline to make graph db. integrate biodiversity data at scale. Futures vertebrate traits 
+
+Ramon build Identifier services proof of concept managing distributed data using semantics. Built simple data model, process input or output material entity or data, can describe any biological Research project, process is central key, If org structure is process workflow gives generalize-able data-model. 
+
+phenopackets paper similar idea to datapakges daata about phenotypes, exchange info as packet. , they infer facts 
+
+VertNet aggregator of vertebrate data sends to GBIF, dawrin core archive XML syle directory with csv. 
+
+OGC geopacgkes, netctd, phenopackets Marine Laporte: plant traits (need to have name of trait value method unit) my idea is like that but with 3 for environment. 
