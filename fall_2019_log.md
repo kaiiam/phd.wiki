@@ -505,3 +505,15 @@ phenopackets paper similar idea to datapakges daata about phenotypes, exchange i
 VertNet aggregator of vertebrate data sends to GBIF, dawrin core archive XML syle directory with csv. 
 
 OGC geopacgkes, netctd, phenopackets Marine Laporte: plant traits (need to have name of trait value method unit) my idea is like that but with 3 for environment. 
+
+
+### NMDC proposal email outline:
+
+The proposal with Chris would presumably focus brining the FAIR principles, specifically Interoperability to action for 'omics metadata within the context of the NMDC AIM1 — Designing NMDC-compliant metadata standards, leveraging existing ontology mapping software and curation resources to enable automated annotation of standardized metadata. Objectives (in progress feel free to interject) would include: 
+
+1) Harmonizing the GOLD/EBI-MGNIFY hierarchical controlled vocabulary with a MIxS style representation ENVO representation. 
+
+2) Working toward the creation of an RDF version of MIxS by extending ENVO/OBO ontologies as necessary to have provide iri's for MIxS fields as well as creating ENVO subsets for individual packages and brining in other controlled vocabularies as necessary.  
+
+3) Finalizing my work on the Planet Microbe (PM) project, an experimental cyberinfrastructure system which uses ENVO and other OBO ontologies to standardize marine 'omics project metadata. PM currently enables semantic search on metadata, and ongoing work involves leveraging knowledge contained within genomic ontologies (such as GO and NCBITaxon) to guide users to specific information relevant to their biological questions. Planet Microbe could serve as a model for how future systems (NMDC or other) could enable deeper incites to be derived from unified meta 'omics data. With a future system leveraging the semantic harmonization from objectives 1 and 2.  
+
