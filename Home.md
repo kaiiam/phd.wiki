@@ -10,13 +10,17 @@ Previous: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log),
 
 [PhD proposal draft](https://docs.google.com/document/d/1mfHDtHjCFGMAWeo4QXB7Mv1qmuWePhvVwH5Rm4pVzf4/edit)
 
-[ENVO microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
 [Planet Microbe ontology draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
 
 [Planet Microbe Cyberinfrastructure draft](https://docs.google.com/document/d/1cPBDeDMAqokbSRczY7Vqr5ZLqOtesvmLneonNvrgNWU/edit?ts=5dd42e39)
 
 [Genomic Semantics Review draft](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
+
+**Later**
+
+
+[ENVO microbiome paper draft](https://docs.google.com/document/d/17DN0v5YFkA7-TsMU1BYibMMelT0s8T1i5Cgz35XERsM/edit)
 
 **OLD**
 
