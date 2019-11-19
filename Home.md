@@ -10,12 +10,11 @@ Previous: [summer_2019_log](https://github.com/kaiiam/phd/wiki/summer_2019_log),
 
 [PhD proposal draft](https://docs.google.com/document/d/1mfHDtHjCFGMAWeo4QXB7Mv1qmuWePhvVwH5Rm4pVzf4/edit)
 
-
-[Planet Microbe Ontology Paper draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
+[Genomic Semantics Review draft](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
 
 [Planet Microbe Cyberinfrastructure Paper draft](https://docs.google.com/document/d/1cPBDeDMAqokbSRczY7Vqr5ZLqOtesvmLneonNvrgNWU/edit?ts=5dd42e39)
 
-[Genomic Semantics Review draft](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
+[Planet Microbe Ontology Paper draft](https://docs.google.com/document/d/1XT0hvUpDI7pThXX8C1xJqWD09AvBdYZOcqJjXKCD3Mg/edit)
 
 **Later**
 
