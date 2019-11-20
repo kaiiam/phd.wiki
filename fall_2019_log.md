@@ -517,3 +517,11 @@ The proposal with Chris would presumably focus brining the FAIR principles, spec
 
 3) Finalizing my work on the Planet Microbe (PM) project, an experimental cyberinfrastructure system which uses ENVO and other OBO ontologies to standardize marine 'omics project metadata. PM currently enables semantic search on metadata, and ongoing work involves leveraging knowledge contained within genomic ontologies (such as GO and NCBITaxon) to guide users to specific information relevant to their biological questions. Planet Microbe could serve as a model for how future systems (NMDC or other) could enable deeper incites to be derived from unified meta 'omics data. With a future system leveraging the semantic harmonization from objectives 1 and 2.  
 
+# Nov.20
+
+[2020 Community Fellow Telecon Notes](https://docs.google.com/document/d/11cLdyWC7Qrcu-O6tKFe5siJjfNmwrI1o0TfjRoPw_cM/edit)
+
+register for full esip meeting
+
+**Participate in Community Coins Program** slide about ESIP CF program in regular talk university. 
+
