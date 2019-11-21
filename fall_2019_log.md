@@ -36,6 +36,8 @@
 [Nov.12](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov12),
 [Nov.15](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov15),
 [Nov.19](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov19),
+[Nov.20](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov20),
+[Nov.21](https://github.com/kaiiam/phd/wiki/fall_2019_log#nov21),
 
 # Aug.28
 
