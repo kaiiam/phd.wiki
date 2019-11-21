@@ -5,3 +5,5 @@
 # Schema.org
 
 [ESIP - 2019 Schema.org Cluster Meeting Notes](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit)
+
+[science-on-schema.org github repo](https://github.com/ESIPFed/science-on-schema.org)
