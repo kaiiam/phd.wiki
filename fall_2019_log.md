@@ -525,3 +525,6 @@ register for full esip meeting
 
 **Participate in Community Coins Program** slide about ESIP CF program in regular talk university. 
 
+# Nov.21
+
+[ACIC class final project github repo](https://github.com/uacic/starTerra)
