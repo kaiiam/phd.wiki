@@ -1,4 +1,7 @@
+# General
+
 [2020 Community Fellow Telecon Notes](https://docs.google.com/document/d/11cLdyWC7Qrcu-O6tKFe5siJjfNmwrI1o0TfjRoPw_cM/edit)
 
+# Schema.org
 
 [ESIP - 2019 Schema.org Cluster Meeting Notes](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit)
