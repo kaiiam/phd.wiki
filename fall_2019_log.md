@@ -530,3 +530,29 @@ register for full esip meeting
 # Nov.21
 
 [ACIC class final project github repo](https://github.com/uacic/starTerra)
+
+# Dec.02
+
+**1:1 with Bonnie:**
+
+Beginning of semester try to get a committee meeting. 
+
+Get proposal ready march 1st, also try to get individual time with them to ask questions.
+
+ready to start written exam try to schedule date
+
+committee will give ok, give them draft they have 2 weeks to review
+
+have 2 weeks to address comments/make revisions
+
+resubmit final proposal which gets graded
+
+committee get 2 more weeks reviewing final copy and they make decision on written exam
+
+Once passed written, can request dates for oral exam. usually 1-2 weeks after written. 
+
+Schedule 3 hour time window for exam (usually 2 hours)
+
+Potential questions for Dr. U'Ren morrands eye?, equations for stats techniques 
+
+Bonnie will ask q's on metagenomics metatranscritoms, role of semantics 
