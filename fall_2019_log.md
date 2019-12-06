@@ -556,3 +556,8 @@ Schedule 3 hour time window for exam (usually 2 hours)
 Potential questions for Dr. U'Ren morrands eye?, equations for stats techniques 
 
 Bonnie will ask q's on metagenomics metatranscritoms, role of semantics 
+
+Dec.06
+
+CHEBI help email: chebi-help@ebi.ac.uk
+
