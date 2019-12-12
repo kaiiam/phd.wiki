@@ -561,3 +561,14 @@ Dec.06
 
 CHEBI help email: chebi-help@ebi.ac.uk
 
+Dec.12
+
+terms missing from CHEBI preventing us from having envo/pmo purls for TARA:
+```
+Phaeophorbide a
+Prasinoxanthin
+Diadinoxanthin
+Phaeophytin a
+Diatoxanthin 
+Chlorophyll c3
+```
