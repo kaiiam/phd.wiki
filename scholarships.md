@@ -15,7 +15,7 @@ https://carson.arizona.edu/  **Application submitted.**
 
 The SCGSR program supports supplemental awards to outstanding U.S. graduate students to conduct part of their graduate thesis research at a DOE national laboratory/facility in collaboration with a DOE laboratory scientist for a period of 3 to 12 consecutive months—with the goal of preparing graduate students for scientific and technical careers critically important to the DOE Office of Science mission. Graduate students currently pursuing Ph.D. degrees in areas of physics, chemistry, material sciences, biology (non-medical), mathematics, engineering, computer or computational sciences, or specific areas of environmental sciences that are aligned with the mission of the Office of Science are eligible to apply.
 
-Deadline: November 14, 2019
+Deadline: May 9th 2020. https://science.osti.gov/wdts/scgsr/Key-Dates
 
 Citizenship: U.S. citizen or permanent resident
 
