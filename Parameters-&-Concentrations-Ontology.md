@@ -33,6 +33,7 @@ Where ENV_MAT includes:
 Where QUALITY includes:
 - [acidity](http://purl.obolibrary.org/obo/PATO_0001842)
 - [depth](http://purl.obolibrary.org/obo/PATO_0001595)
+- [electrical conductivity](http://purl.obolibrary.org/obo/PATO_0001757)
 - [elevation](http://purl.obolibrary.org/obo/PATO_0001687)
 - [fluorescence](http://purl.obolibrary.org/obo/PATO_0000018)
 - [height](http://purl.obolibrary.org/obo/PATO_0000119)
@@ -43,11 +44,10 @@ Where QUALITY includes:
 - [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
 - [temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 - [texture](http://purl.obolibrary.org/obo/PATO_0000150)
-- [electrical conductivity](http://purl.obolibrary.org/obo/PATO_0001757)
-- [salinity](missing from PATO)
 - [alkalinity](missing from PATO)
 - [altitude](missing from PATO)
 - [reduction potential](missing from PATO)
+- [salinity](missing from PATO)
 ...
 
 Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015), [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010), [fluorescence of water](http://purl.obolibrary.org/obo/ENVO_3100032)
