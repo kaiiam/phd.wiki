@@ -31,21 +31,34 @@ Where ENV_MAT includes:
 ```QUALITY and (inheres in some environmental material)```
 
 Where QUALITY includes:
+- [acidity](http://purl.obolibrary.org/obo/PATO_0001842)
 - [temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 - [depth](http://purl.obolibrary.org/obo/PATO_0001595)
 - [elevation](http://purl.obolibrary.org/obo/PATO_0001687)
 - [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
 - [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
 - [height](http://purl.obolibrary.org/obo/PATO_0000119)
+- [mass density](http://purl.obolibrary.org/obo/PATO_0001019)
+- [mass](http://purl.obolibrary.org/obo/PATO_0000125)
+- [texture](http://purl.obolibrary.org/obo/PATO_0000150)
+- [salinity](missing from PATO)
+- [alkalinity](missing from PATO)
+- [altitude](missing from PATO)
 ...
 
-Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015)
+Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015), [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
 
 
+### rates?
+
+For example: MIxS `aminopeptidase activity` [aminopeptidase activity](http://purl.obolibrary.org/obo/GO_0004177) [rate](http://purl.obolibrary.org/obo/PATO_0000161)
+
+### ratio?
+
+For example: MIxS `carbon/nitrogen ratio` could use PATO:[proportionality to](http://purl.obolibrary.org/obo/PATO_0001470) some (carbon atom and nitrogen atom)
 
 
-
-## Imports
+## Ontology Imports
 - PATO
 - ENVO
 - UBERON
