@@ -36,6 +36,7 @@ Where QUALITY includes:
 - [elevation](http://purl.obolibrary.org/obo/PATO_0001687)
 - [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
 - [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
+- [height](http://purl.obolibrary.org/obo/PATO_0000119)
 ...
 
 Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015)
