@@ -28,7 +28,7 @@ Where ENV_MAT includes:
 - FOODON:[food product type](http://purl.obolibrary.org/obo/FOODON_03400361)
 
 ## physical quality design patterns (all PATO)
-```QUALITY and (inheres in some environmental material)```
+```QUALITY and (inheres in some X (environmental material))```
 
 Where QUALITY includes:
 - [acidity](http://purl.obolibrary.org/obo/PATO_0001842)
