@@ -32,30 +32,39 @@ Where ENV_MAT includes:
 
 Where QUALITY includes:
 - [acidity](http://purl.obolibrary.org/obo/PATO_0001842)
-- [temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 - [depth](http://purl.obolibrary.org/obo/PATO_0001595)
 - [elevation](http://purl.obolibrary.org/obo/PATO_0001687)
-- [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
-- [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
+- [fluorescence](http://purl.obolibrary.org/obo/PATO_0000018)
 - [height](http://purl.obolibrary.org/obo/PATO_0000119)
+- [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
+- [luminance](http://purl.obolibrary.org/obo/PATO_0001718)? lux
 - [mass density](http://purl.obolibrary.org/obo/PATO_0001019)
 - [mass](http://purl.obolibrary.org/obo/PATO_0000125)
+- [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
+- [temperature](http://purl.obolibrary.org/obo/PATO_0000146)
 - [texture](http://purl.obolibrary.org/obo/PATO_0000150)
+- [electrical conductivity](http://purl.obolibrary.org/obo/PATO_0001757)
 - [salinity](missing from PATO)
 - [alkalinity](missing from PATO)
 - [altitude](missing from PATO)
+- [reduction potential](missing from PATO)
 ...
 
-Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015), [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010)
+Current examples: [temperature of soil](http://purl.obolibrary.org/obo/ENVO_09200012), [temperature of water](http://purl.obolibrary.org/obo/ENVO_09200014), [pressure of water](http://purl.obolibrary.org/obo/ENVO_3100033), [humidity of soil](http://purl.obolibrary.org/obo/ENVO_09200015), [acidity of soil](http://purl.obolibrary.org/obo/ENVO_09200010), [fluorescence of water](http://purl.obolibrary.org/obo/ENVO_3100032)
 
 
 ### rates?
 
-For example: MIxS `aminopeptidase activity` [aminopeptidase activity](http://purl.obolibrary.org/obo/GO_0004177) [rate](http://purl.obolibrary.org/obo/PATO_0000161)
+For example: MIxS `aminopeptidase activity` could use GO:[aminopeptidase activity](http://purl.obolibrary.org/obo/GO_0004177) PATO:[rate](http://purl.obolibrary.org/obo/PATO_0000161)
 
 ### ratio?
 
 For example: MIxS `carbon/nitrogen ratio` could use PATO:[proportionality to](http://purl.obolibrary.org/obo/PATO_0001470) some (carbon atom and nitrogen atom)
+
+
+### flux
+
+For example: MIxS `photon flux` could use PATO:[flux](http://purl.obolibrary.org/obo/PATO_0001030) and [photon](http://purl.obolibrary.org/obo/CHEBI_30212)
 
 
 ## Ontology Imports
