@@ -62,7 +62,7 @@ For example: MIxS `aminopeptidase activity` could use GO:[aminopeptidase activit
 For example: MIxS `carbon/nitrogen ratio` could use PATO:[proportionality to](http://purl.obolibrary.org/obo/PATO_0001470) some (carbon atom and nitrogen atom)
 
 
-### flux
+### flux?
 
 For example: MIxS `photon flux` could use PATO:[flux](http://purl.obolibrary.org/obo/PATO_0001030) and [photon](http://purl.obolibrary.org/obo/CHEBI_30212)
 
