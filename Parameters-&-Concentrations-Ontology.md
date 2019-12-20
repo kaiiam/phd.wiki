@@ -1,4 +1,4 @@
-# Parameters & Concentrations Ontology
+# Summary
 
 Suggestion from Ramona Walls to have OBO ontology for common parameters, measurements and concentrations. 
 
