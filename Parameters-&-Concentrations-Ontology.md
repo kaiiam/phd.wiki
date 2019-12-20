@@ -7,12 +7,34 @@ First use case RDF version of MIxS.
 Launch using the BerkelyBop ontology development kit ['ODK'](https://github.com/INCATools/ontology-development-kit). Would exclusively use design patterns, having a variety of yaml patterns similar to the ENVO **chemical_concentration** patterns see example [csv](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/chemical_concentration.csv) and [yaml](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/patterns/chemical_concentration.yaml) files from ENVO. 
 
 
-## Concentration of patterns for:
-- a
+### Concentration of x chemical entity in predetermined material patterns:
+```concentration of and (inheres in some (X and (part of some ENV_MAT)))```
 
+Where ENV_MAT includes:
+- ENVO:[soil](http://purl.obolibrary.org/obo/ENVO_00001998)
+- ENVO:[liquid water](http://purl.obolibrary.org/obo/ENVO_00002006)
+- ENVO:[air](http://purl.obolibrary.org/obo/ENVO_00002005)
+- UBERON:[blood](http://purl.obolibrary.org/obo/UBERON_0000178)
+- UBERON:[feces](http://purl.obolibrary.org/obo/UBERON_0001988)
+- UBERON:[urine](http://purl.obolibrary.org/obo/UBERON_0001088)
+- UBERON:[milk](http://purl.obolibrary.org/obo/UBERON_0001913)
+- PO:[root](http://purl.obolibrary.org/obo/PO_0009005)
+- PO:[leaf](http://purl.obolibrary.org/obo/PO_0025034)
+- FOODON:[food product type](http://purl.obolibrary.org/obo/FOODON_03400361)
+
+### physical quality design patterns (all PATO)
+```QUALITY and (inheres in some environmental material)```
+
+Where QUALITY includes:
+- [depth](http://purl.obolibrary.org/obo/PATO_0001595)
+- [temperature](http://purl.obolibrary.org/obo/PATO_0000146)
+- [elevation](http://purl.obolibrary.org/obo/PATO_0001687)
+- [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
+- [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
+...
 
 ### Imports
-- ENVO
 - PATO
+- ENVO
 - UBERON
-- PO?
+- PO
