@@ -37,7 +37,7 @@ Where QUALITY includes:
 - [fluorescence](http://purl.obolibrary.org/obo/PATO_0000018)
 - [height](http://purl.obolibrary.org/obo/PATO_0000119)
 - [humidity](http://purl.obolibrary.org/obo/PATO_0015009)
-- [luminance](http://purl.obolibrary.org/obo/PATO_0001718)? lux
+- [luminance](http://purl.obolibrary.org/obo/PATO_0001718)? (in units of lux)
 - [mass density](http://purl.obolibrary.org/obo/PATO_0001019)
 - [mass](http://purl.obolibrary.org/obo/PATO_0000125)
 - [pressure](http://purl.obolibrary.org/obo/PATO_0001025)
