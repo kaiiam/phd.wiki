@@ -583,4 +583,9 @@ Have a chapter of my thesis be the kmer-based retrieval issue. Compromise as Bon
 
 # Jan.06 
 
-ESIP: [schedule](https://2020esipwintermeeting.sched.com/)
+**ESIP:**
+
+[schedule](https://2020esipwintermeeting.sched.com/)
+
+[CF schedule](https://docs.google.com/spreadsheets/d/10LVkj6RYGlofwTLLE4Qu9uox98HCR501XBek5iUk-0w/edit#gid=0)
+
