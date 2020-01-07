@@ -605,3 +605,14 @@ checked out [OGC geopackages](https://www.opengeospatial.org/standards/geopackag
 
 
 "Earth observations are not longer the pervue of governments" meant in a positive others are getting into the space not just neoliberalism has won. 
+
+
+**FAIR Metadata Recommendations**
+
+Report on work doing fair in: Datacite, ISO, EML. Checks and implementation in the dialects. Google doc for notes: [](), git repo: [NCEAS metadig checks](https://github.com/NCEAS/metadig-checks/issues).
+Fundemental charecterisitcs what's needed to make data fair. Suite of Fair checks, atomic checks to see if metadata elements are present or are sufficient. DataOne 45 datarepos ~1 million deatasets.
+
+Reusability is typically low throughout the data repositires. 
+
+
+Ran into Joan from [ESS Dive](https://ess-dive.lbl.gov/)
