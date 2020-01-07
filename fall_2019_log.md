@@ -589,3 +589,8 @@ Have a chapter of my thesis be the kmer-based retrieval issue. Compromise as Bon
 
 
 [WM20 ESIP Meeting Community Fellow Guidance](https://docs.google.com/document/d/1jLjoArstBHtPX94RS_bsuQlb4HgnIQ3hbLc0MYavop4/edit)
+
+
+# Jan.07
+
+[StarBLAST draft](https://drive.google.com/file/d/1SKMlE2Ddy0oKCE4goTwz6oLOmHnZMXJx/view)
