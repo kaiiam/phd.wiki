@@ -610,9 +610,16 @@ checked out [OGC geopackages](https://www.opengeospatial.org/standards/geopackag
 **FAIR Metadata Recommendations**
 
 Report on work doing fair in: Datacite, ISO, EML. Checks and implementation in the dialects. Google doc for notes: [](), git repo: [NCEAS metadig checks](https://github.com/NCEAS/metadig-checks/issues).
-Fundemental charecterisitcs what's needed to make data fair. Suite of Fair checks, atomic checks to see if metadata elements are present or are sufficient. DataOne 45 datarepos ~1 million deatasets.
+Fundamental characteristics what's needed to make data fair. Suite of Fair checks, atomic checks to see if metadata elements are present or are sufficient. DataOne 45 data repos ~1 million deatasets.
 
-Reusability is typically low throughout the data repositires. 
+Reusability is typically low throughout the data repositories. 
+
+NCEAS is continuing to work on pinning down what are the fundamental characteristics for FAIR data. 
+
+Working toward DataOne plus based on community agreed set of fields. 
+
+Ran into Joan from [ESS Dive](https://ess-dive.lbl.gov/), which is a DOE project. Perhaps making terms for this would be a good use-case to apply for the DOE fellowship with Chris. 
 
 
-Ran into Joan from [ESS Dive](https://ess-dive.lbl.gov/)
+
+From Stephen: [scott peckham's Geoscience Ontology - Scientific Variables Ontology](http://geoscienceontology.org/) [SETLr: the Semantic Extract, Transform, and Load-r](https://github.com/tetherless-world/setlr) like the Design pattern to make semanticweb/owl from a json file. Analogous to the yaml design patterns. 
