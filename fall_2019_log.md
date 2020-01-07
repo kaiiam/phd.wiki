@@ -624,4 +624,4 @@ Ran into Joan from [ESS Dive](https://ess-dive.lbl.gov/), which is a DOE project
 
 From Stephen: [scott peckham's Geoscience Ontology - Scientific Variables Ontology](http://geoscienceontology.org/) [SETLr: the Semantic Extract, Transform, and Load-r](https://github.com/tetherless-world/setlr) like the Design pattern to make semanticweb/owl from a json file. Analogous to the yaml design patterns. 
 
-From Chuck:  r2rml for relation database tables Map relational table to URI. [**csv w**](https://www.w3.org/2013/csvw/wiki/Main_Page)
+From Chuck:  r2rml for relation database tables Map relational table to URI. [**csv w**](https://www.w3.org/2013/csvw/wiki/Main_Page) in thereory frictionless data is a fork or draws from this. 
