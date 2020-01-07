@@ -583,6 +583,8 @@ Have a chapter of my thesis be the kmer-based retrieval issue. Compromise as Bon
 
 # Jan.06 
 
+[StarBLAST draft](https://drive.google.com/file/d/1SKMlE2Ddy0oKCE4goTwz6oLOmHnZMXJx/view)
+
 **ESIP:**
 
 [schedule](https://2020esipwintermeeting.sched.com/), [CF schedule](https://docs.google.com/spreadsheets/d/10LVkj6RYGlofwTLLE4Qu9uox98HCR501XBek5iUk-0w/edit#gid=0)
@@ -593,4 +595,8 @@ Have a chapter of my thesis be the kmer-based retrieval issue. Compromise as Bon
 
 # Jan.07
 
-[StarBLAST draft](https://drive.google.com/file/d/1SKMlE2Ddy0oKCE4goTwz6oLOmHnZMXJx/view)
+**Plenary thoughts:**
+
+**Nadine Alameh:** developers moving from xml to JSON to more general API's rather than just geospatial apps. Having to deal with legacy systems while technology rapidly changes, old aviation tracking systems for 1000's of airplanes vs the new systems for tracking millions of drones. Sounds like they just built the new one from scratch. 
+
+**Paco Nathan:** Evidence based decision and policy making. -> Research data centres. knowlege graph of metadata about dataset useage. For a given dataset who's used it what methods did they use what results did they get. What is the impact of datasets on policy. Trying to infermetadata then give back to researchers (via research gate) to validate. [JupiterLab MetadataExpolorer](https://github.com/jupyterlab/jupyterlab-metadata-service/blob/master/press_release.md) browse knowedge graphs **check this out**. AI optimizing gradients. Gap between have and have nots companies not investing in AI. 
