@@ -607,7 +607,7 @@ checked out [OGC geopackages](https://www.opengeospatial.org/standards/geopackag
 "Earth observations are not longer the pervue of governments" meant in a positive others are getting into the space not just neoliberalism has won. 
 
 
-**FAIR Metadata Recommendations**
+**FAIR Metadata Recommendations session**
 
 Report on work doing fair in: Datacite, ISO, EML. Checks and implementation in the dialects. Google doc for notes: [](), git repo: [NCEAS metadig checks](https://github.com/NCEAS/metadig-checks/issues).
 Fundamental characteristics what's needed to make data fair. Suite of Fair checks, atomic checks to see if metadata elements are present or are sufficient. DataOne 45 data repos ~1 million deatasets.
@@ -627,4 +627,8 @@ From Stephen: [scott peckham's Geoscience Ontology - Scientific Variables Ontolo
 From Chuck:  r2rml for relation database tables Map relational table to URI. [**csv w**](https://www.w3.org/2013/csvw/wiki/Main_Page) in thereory frictionless data is a fork or draws from this. 
 
 
-**ESIP Geoscience Community Ontology Engineering Workshop (GCOEW)**:
+**ESIP Geoscience Community Ontology Engineering Workshop (GCOEW) session**:
+
+Open forum for semantic harmonization. Identify future semantic harmonization activities. Open earth and spaces sciences similar to OBO foundry for earth systems. 
+
+Harmonizing sweet with ENVO. 
