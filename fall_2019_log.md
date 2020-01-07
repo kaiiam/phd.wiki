@@ -635,6 +635,7 @@ Harmonizing sweet with ENVO.
 
 At AGU they added a convention for changes to ontologies. Class level annotation convention. Can get now get textual defs from DBpedia for SWEET terms. 
 
-aligning with W3C time and PROV-O as well as the NERC vocab server are important future goals. Could be what I work on with Simon if I can get the australian fellowship. 
+aligning with W3C time and PROV-O as well as the NERC vocab server are important future goals. Could be what I work on with Simon if I can get the australian fellowship. [PROV-O](https://www.w3.org/TR/prov-o/) @lewis thinks Simon is the one to lead that. 
 
 https://github.com/ESIPFed/sweet/wiki/SWEET-Class-Annotation-Convention
+
