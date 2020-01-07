@@ -632,3 +632,9 @@ From Chuck:  r2rml for relation database tables Map relational table to URI. [**
 Open forum for semantic harmonization. Identify future semantic harmonization activities. Open earth and spaces sciences similar to OBO foundry for earth systems. 
 
 Harmonizing sweet with ENVO. 
+
+At AGU they added a convention for changes to ontologies. Class level annotation convention. Can get now get textual defs from DBpedia for SWEET terms. 
+
+aligning with W3C time and PROV-O as well as the NERC vocab server are important future goals. Could be what I work on with Simon if I can get the australian fellowship. 
+
+https://github.com/ESIPFed/sweet/wiki/SWEET-Class-Annotation-Convention
