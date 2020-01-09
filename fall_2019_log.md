@@ -639,3 +639,6 @@ aligning with W3C time and PROV-O as well as the NERC vocab server are important
 
 https://github.com/ESIPFed/sweet/wiki/SWEET-Class-Annotation-Convention
 
+Jan.09
+
+[Global Change Master Directory (GCMD)](https://gcmd.nasa.gov/), [Common Metadata Repository (CMR) | Earthdata](https://earthdata.nasa.gov/eosdis/science-system-description/eosdis-components/cmr)
