@@ -40,6 +40,10 @@ Website: https://www.americanaustralian.org/page/EduGradRounds1and2
 Could maybe do something with Simon at CISERO in the future? 4th year or some post-doc?
 
 
+## [g2p2pop Research Coordination Network](https://in.nau.edu/cbi-rcn-g2p2pop/lab-exchanges/) 
+can get $3000 to do an exchange between labs. Maybe apply for this if going to BCO-DMO/NCEAS.
+
+
 ## DAAD – Study and Research in Germany
 
 DAAD provides a variety of educational exchange scholarships Germany. The Research Grant is specifically for PhD students wishing to pursue research in Germany. The Study Scholarship provides resources for independent study in Germany. The University of Arizona has been invited to nominate one graduate student for a DAAD Research Grant. If interested, please contact Shelley Hawthorne Smith (shellh@email.arizona.edu).
