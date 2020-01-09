@@ -641,4 +641,7 @@ https://github.com/ESIPFed/sweet/wiki/SWEET-Class-Annotation-Convention
 
 Jan.09
 
+[g2p2pop Research Coordination Network](https://in.nau.edu/cbi-rcn-g2p2pop/lab-exchanges/) can gegt $3000 to do an exchange between labs. Apply for this if going to BCO-DMO/NCEAS.
+
 [Global Change Master Directory (GCMD)](https://gcmd.nasa.gov/), [Common Metadata Repository (CMR) | Earthdata](https://earthdata.nasa.gov/eosdis/science-system-description/eosdis-components/cmr)
+
