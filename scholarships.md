@@ -1,13 +1,6 @@
 [Kai_Blumberg_ongoing_scholarship_applications](https://docs.google.com/document/d/1sgHjP_iPmqm1jCtG9Q02OkXqTUE24UVTqEi1sE9F4CU/edit) doc. 
 
-
-I'm not eligible for the National Science Foundation Graduate Research Fellowships (NSF GRFP) as I have a masters degree. 
-
-Possibilities: 
-
-## Carson Scholars Program
-
-https://carson.arizona.edu/  **Application submitted.**
+**Possibilities:**
 
 ## Department of Energy (DOE) Office of Science Graduate Student Research (SCGSR) Program
 
@@ -21,8 +14,7 @@ Citizenship: U.S. citizen or permanent resident
 
 Website: https://science.energy.gov/wdts/scgsr/ https://science.osti.gov/wdts/scgsr
 
-Could do this potentially later (like if my 4th year isn't funded) with Chris' group or maybe even Elisha? This was what Elisha had forward to me last year. Chris was interested and I said I'd like to but would maybe delay it as I need to be in Tucson taking courses. This could definitely fund my 4th year. November this year but last year was May so keep an eye out on it. Need to be a PhD candidate to apply. So doing this in my 4th year would make sense (assume Bonnie won't have money for me then). 
-
+Plan for non-funded 3th year, with Chris' group Elisha supporting application. This was what Elisha had forward to me last year. Need to be a PhD candidate to apply. 
 
 
 ## American Australian Association Scholarships
@@ -77,21 +69,10 @@ Website: http://www.baef.be/documents/fellowships-for-us-citizens/study-res-fell
 Good to know for post-docs Don't know anyone currently collaborating in Belgium. 
 
 
-## Hertz Fellowships
 
-Looks like I'm in-eligible as I'm in 2nd year of my PhD. 
-
-Deadline: October 23, 2019
-
-Citizenship: U.S. citizen or permanent residents
-
-Website: http://www.hertzfoundation.org  
-
-# NASA
+## NASA
 
 [NASA solicitations page](https://nspires.nasaprs.com/external/solicitations/solicitations.do?method=)
-
-
 
 # Other
 
@@ -104,3 +85,25 @@ Website: http://www.hertzfoundation.org
 [Graduate & Professional Student Council (GPSC) Travel Grants](https://gpsc.arizona.edu/travel-grants) for graduate and professional student travel for professional development purposes: 
 
 [salt tutor](http://www.salt.arizona.edu/services/tutor-employment) Click on “Become a SALT Center Tutor.”
+
+# Old
+
+I'm not eligible for the National Science Foundation Graduate Research Fellowships (NSF GRFP) as I have a masters degree. 
+
+
+## Hertz Fellowships
+
+Looks like I'm in-eligible as I'm in 2nd year of my PhD. 
+
+Deadline: October 23, 2019
+
+Citizenship: U.S. citizen or permanent residents
+
+Website: http://www.hertzfoundation.org  
+
+
+## Carson Scholars Program
+
+https://carson.arizona.edu/  **Application submitted.**
+
+
