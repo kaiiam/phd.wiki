@@ -9,3 +9,17 @@
 **Notes from Data Supp Webinar, Ontologies and Snags**: [OBO principles](http://www.obofoundry.org/principles/fp-004-versioning.html), [Protege Pizza ontology reasoning example](https://protegewiki.stanford.edu/wiki/Protege4Pizzas10Minutes), [OWL exercises also talks about the pizza example](https://www.uio.no/studier/emner/matnat/ifi/INF3580/v15/undervisningsmateriale/exercises10.pdf)
 
 From Elisha: metadata/ontology documentation write ups from our NMDC ontology workshop [Docs: Intro to Metadata and Ontology](https://docs.google.com/document/d/1Y8jX9F1hrAh4r2QXrdrlL6wKPup1oqb21d0745WExrw/edit)
+
+Planet Microbe:
+
+```
+Tara and Tara Arctic, add Carbonate resources to DP's (to get pH don't add other new terms)
+
+List of new DP to go through:
+1- HOT Delong Time-series
+2- Amazon continuum
+3- C-DEBI mid-range (On hold for now but you can start looking at the terms when you have time)
+4- Deep Sediment trap (waiting on Edd Delong)
+5-GEOTRACES
+6-GEOTRACES Artic
+```
