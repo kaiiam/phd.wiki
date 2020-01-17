@@ -14,3 +14,11 @@ make executable:
 ``make fgs``
 
 example test: ``./run_FragGeneScan.pl -genome=./example/NC_000913-454.fna -out=./example/NC_000913-454-fgs  -complete=0  -train=454_10``
+
+This will output .faa (protein) or .ffn (nucleotide) fasta files which can be fed into `interproscan`. Has a flag for the train field which depends on the platform and error rate, would need to extract this info from the fastaQ files (can get error rate) and the metadata in SRA should have the platform type (illumina, sanger 454). 
+
+# interproscan
+
+[interproscan](https://github.com/ebi-pf-team/interproscan)
+
+install and run, has optional flag ``--goterms`` to switch on corresponding GO terms to Interpro annotations. ``--applications`` flag for which analyses and I believe Bonnie said we'd just use PFAM
