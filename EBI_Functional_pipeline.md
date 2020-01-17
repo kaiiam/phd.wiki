@@ -1,4 +1,4 @@
-Attempt to re-create EBI functional pipeline on cyverse ``Ubuntu 18_04 NoDesktop Base`` cloud image. 
+Attempt to re-create [EBI functional pipeline version 4.1](https://www.ebi.ac.uk/metagenomics/pipelines/4.1) on cyverse ``Ubuntu 18_04 NoDesktop Base`` cloud image. 
 
 # FragGeneScan
 
