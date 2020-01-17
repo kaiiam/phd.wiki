@@ -22,3 +22,5 @@ This will output .faa (protein) or .ffn (nucleotide) fasta files which can be fe
 [interproscan](https://github.com/ebi-pf-team/interproscan)
 
 install and run, has optional flag ``--goterms`` to switch on corresponding GO terms to Interpro annotations. ``--applications`` flag for which analyses and I believe Bonnie said we'd just use PFAM
+
+[interpro2go mapping](https://www.ebi.ac.uk/GOA/InterPro2GO), [interpro2go publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4383996/)
