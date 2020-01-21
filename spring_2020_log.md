@@ -24,7 +24,7 @@ List of new DP to go through:
 6-GEOTRACES Artic
 ```
 
-Jan.21
+# Jan.21
 
 [INFO 580 discussion thread](https://d2l.arizona.edu/d2l/le/864076/discussions/threads/5976468/View)
 
