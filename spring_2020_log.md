@@ -28,3 +28,6 @@ List of new DP to go through:
 
 [INFO 580 discussion thread](https://d2l.arizona.edu/d2l/le/864076/discussions/threads/5976468/View)
 
+# Jan.23
+
+Doing `HOT_DeLong_Timedepth_series` DP have the following ontology tsv remaining to finish: samples_CTD-BCO-DMO, samples_niskin_BCO-DMO, Samples_NCBI, samples_paper 
