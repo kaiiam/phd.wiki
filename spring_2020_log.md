@@ -30,4 +30,4 @@ List of new DP to go through:
 
 # Jan.23
 
-Doing `HOT_DeLong_Timedepth_series` DP have the following ontology tsv remaining to finish: samples_CTD-BCO-DMO, samples_niskin_BCO-DMO, Samples_NCBI, samples_paper 
+Doing `HOT_DeLong_Timedepth_series` DP have the following ontology tsv remaining to finish: samples_CTD-BCO-DMO (DONE), samples_niskin_BCO-DMO (DONE), Samples_NCBI, samples_paper 
