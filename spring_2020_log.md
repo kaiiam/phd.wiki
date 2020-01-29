@@ -49,3 +49,8 @@ Send out doodle poll Try for Monday 10th Tuesday 11th afternoon Friday 7th. Comm
 For first committee meeting have a tentative timeline in the presentation. Higher level material. Basic description of the chapters, what's in the proposal more like an outline. This is the stuff in progress, tentative timeline for proposal, once finished comps exam here tentative papers and their finishing dates. Aim and sub-aims. Run presentation by Bonnie week ahead. Keep overall introduction, overall aims, subaims, wrapup with timeline. Mention that I'm finishing coursework this semester table with courses and grades. 
 
 Try for march 30 - 17 april for oral.
+
+
+**PM**
+
+According to http://hahana.soest.hawaii.edu/hot/hot-dogs/bextraction.html hot's `chl` is `Fluorometric Chlorophyll a`
