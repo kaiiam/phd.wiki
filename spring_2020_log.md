@@ -54,3 +54,5 @@ Try for march 30 - 17 april for oral.
 **PM**
 
 According to http://hahana.soest.hawaii.edu/hot/hot-dogs/bextraction.html hot's `chl` is `Fluorometric Chlorophyll a`
+
+`HPLC Chlorophyll c1+c2+c3` is ``chlplus`` as far as I can tell this only shows up in the HOT-Delong timeseries but if we wanted to really delve into the semantics of chlorophyll concentrations could make everything like chl c1, chlc2 chlc3, chl c total which would have the axioms of all three could be an interesting example of querying but maybe not necessary I think CHEBI is missing some chl c variants but an idea if needed later. 
