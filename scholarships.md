@@ -31,6 +31,10 @@ Website: https://www.americanaustralian.org/page/EduGradRounds1and2
 
 Could maybe do something with Simon at CISERO in the future? 4th year or some post-doc?
 
+## Fulbright U.S. Student Program
+
+https://us.fulbrightonline.org/about. Lots of opportunities depending on the country not all allow PhD students, Taiwan for example does. It seems that may have expected start dates in Sep 2020, so maybe try doing this in the future? 
+
 
 ## [g2p2pop Research Coordination Network](https://in.nau.edu/cbi-rcn-g2p2pop/lab-exchanges/) 
 can get $3000 to do an exchange between labs. Maybe apply for this if going to BCO-DMO/NCEAS.
