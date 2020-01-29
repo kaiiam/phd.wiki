@@ -35,3 +35,17 @@ Doing `HOT_DeLong_Timedepth_series` DP have the following ontology tsv remaining
 # Jan.27 
 
 [OSM workshop](https://docs.google.com/document/d/1vOrHWtJib3-YOObmdFqSWU8lA9Z9BO7aVvvCD_eS2n0/edit?folder=1CEnzIum6e3QLnJuEN2bdmPcE8kMJ-Dw7&usp=gmail)
+
+# Jan.29
+
+**1:1 Bonnie**
+
+OSM poster session is till 7pm Wednesday. book flights: to arrive at 9 Sunday, leave Thursday. Use pcard for flight but not for not hotel. Separate reimbursement form for travel which will cover hotel. Travel Expense Report form. Get adobe acrobat and use for official forms. Should have free access. 
+
+*COMPS*
+
+Send out doodle poll Try for Monday 10th Tuesday 11th afternoon Friday 7th. Committee meeting. 
+
+For first committee meeting have a tentative timeline in the presentation. Higher level material. Basic description of the chapters, what's in the proposal more like an outline. This is the stuff in progress, tentative timeline for proposal, once finished comps exam here tentative papers and their finishing dates. Aim and sub-aims. Run presentation by Bonnie week ahead. Keep overall introduction, overall aims, subaims, wrapup with timeline. Mention that I'm finishing coursework this semester table with courses and grades. 
+
+Try for march 30 - 17 april for oral.
