@@ -55,5 +55,13 @@ Try for march 30 - 17 april for oral.
 
 According to http://hahana.soest.hawaii.edu/hot/hot-dogs/bextraction.html hot's `chl` is `Fluorometric Chlorophyll a`
 
-`HPLC Chlorophyll c1+c2+c3` is ``chlplus`` as far as I can tell this only shows up in the HOT-Delong timeseries but if we wanted to really delve into the semantics of chlorophyll concentrations could make everything like chl c1, chlc2 chlc3, chl c total which would have the axioms of all three could be an interesting example of querying but maybe not necessary I think CHEBI is missing some chl c variants but an idea if needed later. `HPLC Chlorophyll a` is `hplc`
+`HPLC Chlorophyll c1+c2+c3` is ``chlplus`` as far as I can tell this only shows up in the HOT-Delong timeseries but if we wanted to really delve into the semantics of chlorophyll concentrations could make everything like chl c1, chlc2 chlc3, chl c total which would have the axioms of all three could be an interesting example of querying but maybe not necessary I think CHEBI is missing some chl c variants but an idea if needed later. `HPLC Chlorophyll a` is `hplc`. `HPLC Divinyl Chlorophyll a` is `dvchla`. `Prochlorococcus` is `pbact`. `Synechococcus` is `sbact`. `Eukaryotes` is `ebact`. 
+
+`HPLC Prasinoxanthin ` is `prasino` which corresponds to `Prasinoxanthin_median` in Tara. could maybe add this? 
+
+`HPLC Diadinoxanthin` is `diadino` in HOT corresponds to  `Diadinoxanthin_median` in Tara 
+
+Probably a few more of these. For now just add ones I have envo purls for already in tara pangaea hplc DPs to searchable. same with `Phaeophytin` and `Chlorophyll c3` I think. 
+
+`PProd: Light-12 ` is `l12`
 
