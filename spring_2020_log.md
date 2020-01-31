@@ -65,3 +65,8 @@ Probably a few more of these. For now just add ones I have envo purls for alread
 
 `PProd: Light-12 ` is `l12`
 
+# jan.31
+
+Here is the BCO-DMO link for the CDEBI dataset: https://www.bco-dmo.org/project/635868
+
+The attributes described in BCO-DMO are indeed concentrations --> see the parameter description in https://www.bco-dmo.org/dataset/660489
