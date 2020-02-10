@@ -72,3 +72,14 @@ Here is the BCO-DMO link for the CDEBI dataset: https://www.bco-dmo.org/project/
 The attributes described in BCO-DMO are indeed concentrations --> see the parameter description in https://www.bco-dmo.org/dataset/660489
 
 https://www.thoughtco.com/molarity-and-molality-differences-606117 lol
+
+# Feb.10
+
+CCA https://www.youtube.com/watch?v=HLMRA54W4LU, https://www.youtube.com/watch?v=5HFhUPeqsV4
+
+ scaling type 1 where the samples sit with respect to the sample variables
+
+scaling type 2 shows where the species are
+
+
+
