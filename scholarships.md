@@ -1,5 +1,7 @@
 [Kai_Blumberg_ongoing_scholarship_applications](https://docs.google.com/document/d/1sgHjP_iPmqm1jCtG9Q02OkXqTUE24UVTqEi1sE9F4CU/edit) doc. 
 
+[PhD Timeline Kai Blumberg](https://docs.google.com/spreadsheets/d/13ocvjAeMfhiNlQTnuI7YKTKPcv2X3fHOR9A6RpJ_WvQ/edit#gid=0)
+
 **Possibilities:**
 
 ## Department of Energy (DOE) Office of Science Graduate Student Research (SCGSR) Program
