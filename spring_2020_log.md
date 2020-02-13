@@ -85,3 +85,5 @@ scaling type 2 shows where the species are
 # Feb.12
 
 For the US2ST presentation have a future directions slide about how their are tons of projects which could be harmonized by these concentration of terms. BCO-DMO, ESS-DIVE, DATA ONE, MIxS standard,NERC vocab, SWEET, The Australian GOV concentrations thing from Simon, see the envo issue. Perhaps find some database about water qualities/ecotoxicology (arsenic in drinking water or groundwater etc), Could make the title something like: ``Toward Semantic Harmonization of Environmental Qualities and Concentrations`` or similar. 
+
+It would be really cool to have an example of querying for envo concentration of terms that are relevant to the nitrogen or phosphorus cycle. query subclasses of nitrogen containing element (or similar in chebi) then using that list of subclasses feed those into the concentration of pattern's CHEBI term and get the results, should get concentration of nitrate, nitrite, nitrate and nitrite, ammonium, urea in liquid water back. 
