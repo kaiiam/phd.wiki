@@ -82,4 +82,6 @@ CCA https://www.youtube.com/watch?v=HLMRA54W4LU, https://www.youtube.com/watch?v
 scaling type 2 shows where the species are
 
 
+# Feb.12
 
+For the US2ST presentation have a future directions slide about how their are tons of projects which could be harmonized by these concentration of terms. BCO-DMO, ESS-DIVE, DATA ONE, MIxS standard,NERC vocab The Australian GOV concentrations thing from Simon, see the envo issue. Could make the title something like: ``Toward Semantic Harmonization of Environmental Qualities and Concentrations`` or similar
