@@ -102,4 +102,4 @@ Challenges for modelers different missing metadata vaules (just as important as 
 
 [estuarydna.org](https://www.estuarydna.org/)
 
-Water quality session, many talks about ecosystem restoration. Measuring many of the semantics in the scope of PM: nitrate nitrite, chl a, turbidity NTU. They also measured things like PFAS, ibuprofen, glyphosate. 
+Water quality session, many talks about ecosystem restoration. Measuring many of the semantics in the scope of PM: nitrate nitrite, chl a, turbidity NTU. They also measured things like PFAS, ibuprofen, glyphosate. CHEBI has CHEBI:27744 - glyphosate and CHEBI:5855 - ibuprofen, so could make envo concentration of terms for these.
