@@ -103,3 +103,6 @@ Challenges for modelers different missing metadata vaules (just as important as 
 [estuarydna.org](https://www.estuarydna.org/)
 
 Water quality session, many talks about ecosystem restoration. Measuring many of the semantics in the scope of PM: nitrate nitrite, chl a, turbidity NTU. They also measured things like PFAS, ibuprofen, glyphosate. CHEBI has CHEBI:27744 - glyphosate and CHEBI:5855 - ibuprofen, so could make envo concentration of terms for these. PFBS dominant PFAS coumpound (in Galveston bay ecotox study). PFOS, and other emerging contaminants. was a NIEHS superfund research grant, like Ramona's superfund grant perhaps? 
+
+# Feb.18 
+To add to ENVO: [surface slick](https://www.integratedecosystemassessment.noaa.gov/regions/hawaii/hi-surface-slicks) accumulates plankton & particles, including microplastics. Hawaii research showing large ingestion of microplastics by larval fish. Important ecosystem 8% or nearshort habitat but havae 50% of nustronic larval fish and 90% of floating plastics -> obvious consequences for bioacumulation of toxins in fish. Would also be the places to concentrate microplastic removal efforts. 
