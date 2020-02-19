@@ -106,3 +106,9 @@ Water quality session, many talks about ecosystem restoration. Measuring many of
 
 # Feb.18 
 To add to ENVO: [surface slick](https://www.integratedecosystemassessment.noaa.gov/regions/hawaii/hi-surface-slicks) accumulates plankton & particles, including microplastics. Hawaii research showing large ingestion of microplastics by larval fish. Important ecosystem 8% or nearshort habitat but havae 50% of nustronic larval fish and 90% of floating plastics -> obvious consequences for bioacumulation of toxins in fish. Would also be the places to concentrate microplastic removal efforts. 
+
+ENVO to add: pseudofeces. in relation to talks about mussels & microplastics. In conversation with presenter: pseudofeces is the material which the bivavles excrete through the intake valve without digesting it. Normally feces goes though the other valve. 
+
+# Feb.19
+
+MPies database metabolomics, functional annotations at protein level (instead of nucleotide level). 
