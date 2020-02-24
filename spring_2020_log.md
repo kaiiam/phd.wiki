@@ -114,3 +114,7 @@ ENVO to add: pseudofeces. in relation to talks about mussels & microplastics. In
 MPies database metabolomics, functional annotations at protein level (instead of nucleotide level). 
 
 [NMDC pilot project](https://microbiomedata.github.io/pilot/?q=%5B%5D)
+
+# Feb.24
+
+[blue cloud plankton genomics](https://www.blue-cloud.org/demonstrators/plankton-genomics)
