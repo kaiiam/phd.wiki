@@ -118,3 +118,5 @@ MPies database metabolomics, functional annotations at protein level (instead of
 # Feb.24
 
 [blue cloud plankton genomics](https://www.blue-cloud.org/demonstrators/plankton-genomics)
+
+From Alise: [GMrepo](https://academic.oup.com/nar/article/48/D1/D545/5559685) and [TerrestrialMetagenomeDB](https://academic.oup.com/nar/article/48/D1/D626/5625925) see their platform [here](https://webapp.ufz.de/tmdb/)
