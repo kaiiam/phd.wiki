@@ -10,7 +10,7 @@ Previous: [fall_2019_log](https://github.com/kaiiam/phd/wiki/fall_2019_log), [su
 
 # Important Documents 
 
-[PhD proposal draft](https://docs.google.com/document/d/13GLsbk0q6bk2xkAqbPQUUW8JP9KyA144mXtlUVIEj68/edit) [proposal instructions](https://docs.google.com/document/d/1mfHDtHjCFGMAWeo4QXB7Mv1qmuWePhvVwH5Rm4pVzf4/edit)
+[PhD proposal draft](https://docs.google.com/document/d/13GLsbk0q6bk2xkAqbPQUUW8JP9KyA144mXtlUVIEj68/edit), [proposal instructions](https://docs.google.com/document/d/1mfHDtHjCFGMAWeo4QXB7Mv1qmuWePhvVwH5Rm4pVzf4/edit)
 
 [Genomic Semantics Review draft](https://docs.google.com/document/d/1eOkRiw3akpWkUGJnJ7UYmaoENYX1QGPse3-bjiu5wd4/edit)
 
