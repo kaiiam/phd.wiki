@@ -130,3 +130,5 @@ OSM poster link: https://agu.confex.com/agu/osm20/meetingapp.cgi/Paper/656654
 From Simon Cox: [Defining a water quality vocabulary using QUDT and ChEBI](https://www.researchgate.net/profile/Jonathan_Yu/publication/259657859_Defining_a_water_quality_vocabulary_using_QUDT_and_ChEBI/links/00b7d52d37aecc2b62000000/Defining-a-water-quality-vocabulary-using-QUDT-and-ChEBI.pdf) [A Harmonized Vocabulary For Water Quality](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1178&context=cc_conf_hic)
 
 
+# Mar.2
+github command line client https://cli.github.com/
