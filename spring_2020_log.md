@@ -132,3 +132,9 @@ From Simon Cox: [Defining a water quality vocabulary using QUDT and ChEBI](https
 
 # Mar.2
 github command line client https://cli.github.com/
+
+# Mar.6
+
+From Ramona/Bonnie review paper about the use of ontologies in support of analysis of megagenomic data. 
+
+Their use in in microbial metagenomic data analysis annotate for NCBI, integrating multiple datasets like BCO, use GO to describe the function all enable better understanding of microbial community diversity and function. Cite papers from human microbiome, build environment and soil literature. 
