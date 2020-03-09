@@ -144,3 +144,5 @@ Their use in in microbial metagenomic data analysis annotate for NCBI, integrati
 https://us2ts.org/
 
 https://us2ts.org/program venue: [Talley Student Union](https://www.google.com/maps?q=2610+Cates+Ave+++Raleigh+NC+27607+US), State Ballroom (3rd floor)
+
+Keynote2: functional owl FUNowl, pretty cool
