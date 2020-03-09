@@ -145,4 +145,8 @@ https://us2ts.org/
 
 https://us2ts.org/program venue: [Talley Student Union](https://www.google.com/maps?q=2610+Cates+Ave+++Raleigh+NC+27607+US), State Ballroom (3rd floor)
 
-Keynote2: functional owl FUNowl, pretty cool
+Keynote: functional owl FUNowl, pretty cool
+
+keynote: https://comodide.com/ http://ontologydesignpatterns.org/wiki/Main_Page
+
+keynote: owlery4 -> OLW API. used in[EBI flybrain](https://v2.virtualflybrain.org/org.geppetto.frontend/geppetto?id=VFB_00017894&i=VFB_00017894)
