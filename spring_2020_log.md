@@ -147,6 +147,22 @@ https://us2ts.org/program venue: [Talley Student Union](https://www.google.com/m
 
 Keynote: functional owl FUNowl, pretty cool
 
+keynote: james overton ROBOT 
+
 keynote: https://comodide.com/ http://ontologydesignpatterns.org/wiki/Main_Page
 
 keynote: owlery4 -> OLW API. used in[EBI flybrain](https://v2.virtualflybrain.org/org.geppetto.frontend/geppetto?id=VFB_00017894&i=VFB_00017894)
+
+keynote:whelk (like ELK). reimplementation of ELK. k-BOOM from chriss reasoning states (are things equivalent) github.com/balhoff/whelk
+
+keynote: webprotege
+
+keynote: semTK (GE users mostly) make the semantics easier for the engineers. 
+
+keynote: cedar semanically enriched metadata system John Graybeal from stanford/bioportal **check this out**
+
+
+keynote: semantic arts -> unsilo the databases into rdf models to enable querying. gist upper level ontology for buisness enterprises. 
+
+kenote: Jen Hammock hammockj@si.edu http://bit.ly/39kO0ln
+
