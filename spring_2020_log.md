@@ -138,3 +138,9 @@ github command line client https://cli.github.com/
 From Ramona/Bonnie review paper about the use of ontologies in support of analysis of megagenomic data. 
 
 Their use in in microbial metagenomic data analysis annotate for NCBI, integrating multiple datasets like BCO, use GO to describe the function all enable better understanding of microbial community diversity and function. Cite papers from human microbiome, build environment and soil literature. 
+
+# Mar.8
+
+https://us2ts.org/
+
+https://us2ts.org/program venue: [Talley Student Union](https://www.google.com/maps?q=2610+Cates+Ave+++Raleigh+NC+27607+US), State Ballroom (3rd floor)
