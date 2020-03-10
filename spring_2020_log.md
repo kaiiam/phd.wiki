@@ -169,3 +169,5 @@ kenote: Jen Hammock hammockj@si.edu http://bit.ly/39kO0ln
 Mar.10
 
 CEDAR https://metadatacenter.org/ john Graybeal standford. 
+
+Json-LD tutorial by Harold Solbig https://github.com/fhircat/fhir_rdf_validator/tree/master/tutorial/us2ts
