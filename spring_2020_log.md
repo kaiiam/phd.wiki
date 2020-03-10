@@ -166,3 +166,6 @@ keynote: semantic arts -> unsilo the databases into rdf models to enable queryin
 
 kenote: Jen Hammock hammockj@si.edu http://bit.ly/39kO0ln
 
+Mar.10
+
+CEDAR https://metadatacenter.org/ john Graybeal standford. 
