@@ -173,3 +173,5 @@ CEDAR https://metadatacenter.org/ john Graybeal standford.
 Json-LD tutorial by Harold Solbig https://github.com/fhircat/fhir_rdf_validator/tree/master/tutorial/us2ts
 
 AnzoGraph.com (like blazegrah) but maybe better. 
+
+[See this example here](https://www.ebi.ac.uk/ols/ontologies/go/terms/graph?iri=http://purl.obolibrary.org/obo/GO_0042710) and click on the graph view, and select the option to view all relations. 
