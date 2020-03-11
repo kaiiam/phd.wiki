@@ -175,3 +175,9 @@ Json-LD tutorial by Harold Solbig https://github.com/fhircat/fhir_rdf_validator/
 AnzoGraph.com (like blazegrah) but maybe better. 
 
 [See this example here](https://www.ebi.ac.uk/ols/ontologies/go/terms/graph?iri=http://purl.obolibrary.org/obo/GO_0042710) and click on the graph view, and select the option to view all relations. 
+
+Mar.11
+
+[US2TS notes](https://docs.google.com/document/d/1BIo_HwAohvT__bQXvvsoG5_LP-srgmexpJiZBumZCQI/edit#)
+
+http://ontologydesignpatterns.org/wiki/WOP:2020 and www.praxis-workshop.com
