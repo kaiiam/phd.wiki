@@ -181,3 +181,8 @@ AnzoGraph.com (like blazegrah) but maybe better.
 [US2TS notes](https://docs.google.com/document/d/1BIo_HwAohvT__bQXvvsoG5_LP-srgmexpJiZBumZCQI/edit#)
 
 http://ontologydesignpatterns.org/wiki/WOP:2020 and www.praxis-workshop.com
+
+
+# Mar.14 
+
+Pier mentioned a `biome exchange format` which seems similar conceptually to our obo-frictionless dps. 
