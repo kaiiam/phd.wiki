@@ -21,3 +21,23 @@ https://www.w3.org/TR/2012/REC-owl2-primer-20121211/#OWL_2_Profiles
 https://www.w3.org/TR/owl2-profiles/
 
 ELK paper: http://ceur-ws.org/Vol-858/ore2012_paper10.pdf (you may not want to read this full paper - just skim)
+
+# Mar.24
+
+Book on RDF validation:
+
+http://book.validatingrdf.com/bookHtml011.html
+
+examples
+
+EPOS DCAT application profile:
+defines classes for Facility, Equipment, Publication and WebService
+https://github.com/epos-eu/EPOS-DCAT-AP/blob/EPOS-DCAT-AP-shapes/epos-dcat-ap_shapes.ttl
+
+shape graphs for Google type dataset
+https://github.com/ESIPFed/science-on-schema.org/tree/master/validation/shapegraphs
+
+The W3C SHACL specification  https://www.w3.org/TR/shacl/
+
+Blog--Rule Execution With SHACL
+https://dzone.com/articles/rule-execution-with-shacl
