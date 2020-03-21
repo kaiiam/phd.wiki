@@ -2,7 +2,7 @@ Ongoing ENVO/NMDC effort to create ENVO terms for GOLD/EBI-MGNIFY. Chris Mungall
 
 Previously I referred to the project as **Taxonomy of Ecosystems**
 
-Current working version of [GOLD-Paths-to-MIxS-ENVO-triad-mapping](https://docs.google.com/spreadsheets/d/1_NTLdRvTpSAhcYJ0oKmwqd7wSQ9huIfK0IjLEDzT-s0/edit?usp=gmail#gid=1713765171).
+Current working version of [GOLD-Paths-to-MIxS-ENVO-triad-mapping](https://docs.google.com/spreadsheets/d/1Tfbj0QCckk_S6ldyVJZcTdJKZHd1D9Y4whWz2CjeIcI/edit#gid=1310900750) [old](https://docs.google.com/spreadsheets/d/1_NTLdRvTpSAhcYJ0oKmwqd7wSQ9huIfK0IjLEDzT-s0/edit?usp=gmail#gid=1713765171).
 
 The following is the old [EBI_MGnify_Biome spreadsheet](https://docs.google.com/spreadsheets/d/1manfLWq-1rYyTyq1B9V0nD8H5S5q33HhTG533QWO1EY/edit#gid=0) where I am working to create ENVO terms for EBI as well as the JGI GOLD database, from Summer 2019 (now older version).
 
