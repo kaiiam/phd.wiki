@@ -29,3 +29,5 @@ try `inorganic anion transport`
 ### [oxidoreductase complex](http://purl.obolibrary.org/obo/GO_1990204)
 
 lots of redox complexes could be cool to try and answer redox metabolic questions. 
+
+### [regulation of cellular metabolic process](http://purl.obolibrary.org/obo/GO_0031323)
