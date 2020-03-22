@@ -2,7 +2,9 @@
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
 
-Ideas for potential questions to try and ask:
+## Ideas for potential questions to try and ask:
+
+### polysaccharides
 
 from this MPI mol-ecol [paper](https://sfamjournals.onlinelibrary.wiley.com/doi/full/10.1111/1462-2920.14971) they talk about various polysaccharides: laminarin, xylan, chondroitin sulfate, arabinogalactan, and carrageenan. 
 
