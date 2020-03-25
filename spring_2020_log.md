@@ -186,3 +186,30 @@ http://ontologydesignpatterns.org/wiki/WOP:2020 and www.praxis-workshop.com
 # Mar.14 
 
 Pier mentioned a `biome exchange format` which seems similar conceptually to our obo-frictionless dps. 
+
+# Mar.25
+
+travel expense report for OSM. bonnie will send, include travel id. send to back to admin. 
+
+Bonnie didn't get the career award
+
+
+
+Aim2: technical_note from gigascience about dp and our implementation in pm https://academic.oup.com/gigascience/pages/technical_note but instead of tools make about interoperable data components 
+look at examples of technical_notes from gigascience
+say what I need to do to make this happen to make the publication happen. What needs to be in the paper. 
+don't need to talk about implementation of CI, focus on frictionless OBO-DPS not tools apps backend etc how they can be used ot implment fair , btw there's an example of them in pm
+outcomes are the frictionless dp's describe the implementation
+
+
+Grant:
+should be using "I" in an DDIG NSF grant. Normally NSF is we but here use I. In the intro for PM use "we" then the rest of it use "I". Style like phd enhancment grant, bonnie will send me an example. 
+
+AIM3 doing things quicker 
+frank alyward check his papers out for aim3m, worked for Ed Delong on hot (should be the timeseries data) can take some of what he did and go further on more datasets
+
+cut research team section. 
+
+split up questions and hypotheses section amongst the three aims. 
+
+Shoot for having the oral exam be the last week of April on Thursday at around 330 for Clay's schedule  
