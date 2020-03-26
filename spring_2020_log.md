@@ -189,7 +189,7 @@ Pier mentioned a `biome exchange format` which seems similar conceptually to our
 
 # Mar.25
 
-travel expense report for OSM. bonnie will send, include travel id. send to back to admin. 
+travel expense report for OSM. bonnie will send, include travel id. send to back to admin. https://eforms.fso.arizona.edu/createPdf/6/
 
 Bonnie didn't get the career award
 
