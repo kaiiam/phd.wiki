@@ -213,3 +213,11 @@ cut research team section.
 split up questions and hypotheses section amongst the three aims. 
 
 Shoot for having the oral exam be the last week of April on Thursday at around 330 for Clay's schedule  
+
+
+# mar.26 
+
+from [Comprehensive Meta-analysis of Ontology
+Annotated 16S rRNA Profiles Identifies Beta
+Diversity Clusters of Environmental Bacterial
+Communities](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4601763/) have a section `Salinity as the major driving factor for community assembly?` could be cool to recap some of the hypotheses here for AIM3 and approach the issue they way they do in this EMP paper and drill down into questions about what features affect community (such as proteobacteria) composition
