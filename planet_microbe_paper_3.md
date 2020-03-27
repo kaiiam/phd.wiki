@@ -43,6 +43,8 @@ Also refer against [Global patterns of bacterial beta-diversity in seafloor and 
 
 Reffing to the two papers above we could ask questions such as "What Alphaproteobacteria differentiate sea surfaces from deep chlorophyll maxima?" or "What Gamaproteobacteria differentiate deep chlorophyll maxima from mesopelagic samples? or "What is the effect of depth on the distribution of deltaproteobacteria community structure? or "What is the effect of temperature on Cyanobacteria community structure? or "What are the effects of nitrate, nitrite and ammonium concentrations on the known aquatic ammonia oxidizer Thaumarchaea? 
 
+# Other
+
 from [Comprehensive Meta-analysis of Ontology
 Annotated 16S rRNA Profiles Identifies Beta
 Diversity Clusters of Environmental Bacterial
