@@ -49,3 +49,37 @@ from [Comprehensive Meta-analysis of Ontology
 Annotated 16S rRNA Profiles Identifies Beta
 Diversity Clusters of Environmental Bacterial
 Communities](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4601763/) have a section `Salinity as the major driving factor for community assembly?` could be cool to recap some of the hypotheses here for AIM3 and approach the issue they way they do in this EMP paper and drill down into questions about what features affect community (such as proteobacteria) composition
+
+
+### This perspective paper from [DeLong and Karl in 2005](https://www.nature.com/articles/nature04157) 
+
+has a section about ``A genomic glimpse into coastal bacterial lifestyles`` ask some questions like: Do specific biological properties of coastal bacterioplankton differentiate them from their open-ocean relatives? Can the genomic and physiological properties of bacterioplankton explain in part their observed distribution? Can these different biological features tell us about potential regional differences in the microbial cycling of matter and energy? ... has some examples in the paragraph last one about transporters for uptake of amino acids ammonium urea etc. Could be really cool to try and answer some of these questions. 
+
+goes on about questions of ecotypes example about different Prochlorococcus strains isolated from different depths. Would probably need to trace back genes associcated with reads that map to the taxa to be able to answer this. That's why it would be cool if we could keep track of both but maybe too much to ask. 
+
+### Check out [Comparative Metagenomics of Microbial Communities](https://science.sciencemag.org/content/308/5721/554) maybe can get some ideas from this? or re-do some analyses or cite for this section? 
+
+### [Bacterioplankton community variation in Bohai Bay (China) is explained by joint effects of environmental and spatial factors](https://onlinelibrary.wiley.com/doi/full/10.1002/mbo3.997) 
+
+2020 recent paper check out section ``3.5 Investigation of the relationship between bacterial alpha diversity and environmental/spatial factors`` table 2 is gives Pearson's correlation coefficients (r) between alpha diversity of bacterial community and biogeochemical characteristics of seawater samples could be a cool thing to recreate with planet microbe. 
+
+### [Distributions and relationships of virio- and picoplankton in the epi-, meso- and bathypelagic zones of the Western Pacific Ocean](https://academic.oup.com/femsec/article/93/2/fiw238/2631216)
+
+A bit interesting too in that it discusses (see table 1) the effects of (amongst other things) heterotrophic prokaryotes; Fluo, In situ fluorescence; Proc, Prochlorococcus; Syn, Synechococcus; Temp, temperature; Density, potential density. could be cool to do add this stuff to the Prochlorococcus/Synechococcus story. The effects of xyz environmental vars on Prochlorococcus/Synechococcus distributions. In NCBI taxon there are more named Synechococcus and levels of hierarchy then for Prochlorococcus. 
+
+### [Community Genomics Among Stratified Microbial Assemblages in the Ocean's Interior](https://science.sciencemag.org/content/311/5760/496)
+
+Older 2006 HOT paper but start to try and ask some questions see fig 2 taxonomic distributions of various microbial groups at depth. could follow this up with q's like what Alphas are differentiated by depth. 
+
+
+### [Microbial structuring of marine ecosystems](https://www.nature.com/articles/nrmicro1747)
+
+has section on Motility where talk about how Motility might enable bacteria to achieve spatial coupling with a DOM source. Could maybe try filtering for DOM and looking at it as a gradient and searching some GO motility related genes. Might not work but could try it. Definitely read this during Marmic courses. 
+
+### Stal, Lucas J., and Mariana Silvia Cretoiu. 2016. The Marine Microbiome: An Untapped Source of Biodiversity and Biotechnological Potential. Springer.
+
+//Could TAKE something from this for the intro: *The marine microbiome is not just interesting from a scientific point of view. Certainly, with 70 % of the Earth’s surface covered by the ocean and the ocean probably being the largest continuous habitat, the marine microbiome plays a prominent role in the biogeochemical cycling of elements, is at the basis of the marine foodweb, critical for the ecology of the sea, and essential for climate reg- ulation and counteracting the effects of global change.*
+
+### Arrigo, Kevin R. 2005. “Marine Microorganisms and Global Nutrient Cycles.” Nature 437 (7057): 349–55.
+
+//It would be cool to cite something from this for the intro maybe: **On a global scale, cycling of nutrients also affects the concentration of atmospheric carbon dioxide. Because of their capacity for rapid growth, marine microorganisms are a major component of global nutrient cycles. Understanding what controls their distributions and their diverse suite of nutrient transformations is a major challenge facing contemporary biological oceanographers. ** (Arrigo 2005) also talks about and cites info on the long standing question of the redfield ratio, microbial metabolism affecting it cites marcel krypers :(. Could cite if I want to try and dig in on the redfield ratio question. 
