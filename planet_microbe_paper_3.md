@@ -71,9 +71,40 @@ A bit interesting too in that it discusses (see table 1) the effects of (amongst
 
 Older 2006 HOT paper but start to try and ask some questions see fig 2 taxonomic distributions of various microbial groups at depth. could follow this up with q's like what Alphas are differentiated by depth. 
 
+
+## Ecological multivariate statistics:
+
+### [Multivariate analyses in microbial ecology.](https://www.ncbi.nlm.nih.gov/pubmed/17892477)
+
+Pier cites this in him phd thesis (might be his mentor?) can use to cite the idea of multivariate stats being used in micb ecology
+
 ### [Relationships between bacterial diversity and environmental variables in a tropical marine environment, Rio de Janeiro](https://sfamjournals.onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2007.01443.x)
 
 Check out fig 6 does Correspondence analyses of the microbial diversity and environmental variables does high level taxonomic groups against temp, chl sal no2 no3 etc. Def cite and "redo this at a larger scale.  
+
+### [Microbial planktonic communities in the Red Sea: high levels of spatial and temporal variability shaped by nutrient availability and turbulence](https://www.nature.com/articles/s41598-017-06928-z)
+
+Fig 4 does CCA for eurkaryotes against environmental variables Nitrate Nitrite Phosphate Silicate Temperature and Salinity.
+
+### [Temporal distribution of bacterial community structure in the Changjiang Estuary hypoxia area and the adjacent East China Sea](https://iopscience.iop.org/article/10.1088/1748-9326/7/2/025001/meta)
+
+Fig 5 Also does Canonical correspondence analysis (CCA) of bacterial communities associated with environmental variables: oxygen depth ph doc nh4 no2
+
+### [Distribution, Community Composition, and Potential Metabolic Activity of Bacterioplankton in an Urbanized Mediterranean Sea Coastal Zone](https://aem.asm.org/content/83/17/e00494-17)
+
+2017 study, Figure 5 CCA ordination plot depicting the relationship between environmental parameters and bacterial community structure, as represented by 16S rRNA gene sequence data.
+
+### [Diversity of bacterial community during spring phytoplankton blooms in the central Yellow Sea](https://www.nrcresearchpress.com/doi/full/10.1139/cjm-2012-0735)
+
+Also has CCA fig 4 of bacterial communites against several nutrients. deals with bloom events. 
+
+### [Spatial Variations of Prokaryotic Communities in Surface Water from India Ocean to Chinese Marginal Seas and their Underlining Environmental Determinants](https://www.frontiersin.org/articles/10.3389/fmars.2016.00017/full)
+
+2017 Also do similar thing NMDS based on Bray-Curtis community distances. Arrows show vector fitting of the environmental variables. Also try to correlations of pro/synnocococus vs latitude. Also give overview of abundant taxa could go along with the Global patterns of bacterial beta-diversity in seafloor and seawater ecosystems paper to desribe overall taxonomic structure globall and in different regions, compare tax structure of coastal regions vs open seas could link this to different envo terms
+
+### [Core Microbial Functional Activities in Ocean Environments Revealed by Global Metagenomic Profiling Analyses](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4055538/)
+
+uses Hot and bats + other sites tries to do funcional analysis with COGS but it's pretty messy still could maybe be some background functional analysis 
 
 
 ### [Microbial structuring of marine ecosystems](https://www.nature.com/articles/nrmicro1747)
