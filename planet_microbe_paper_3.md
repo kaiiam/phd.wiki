@@ -118,3 +118,5 @@ has section on Motility where talk about how Motility might enable bacteria to a
 ### Arrigo, Kevin R. 2005. “Marine Microorganisms and Global Nutrient Cycles.” Nature 437 (7057): 349–55.
 
 //It would be cool to cite something from this for the intro maybe: **On a global scale, cycling of nutrients also affects the concentration of atmospheric carbon dioxide. Because of their capacity for rapid growth, marine microorganisms are a major component of global nutrient cycles. Understanding what controls their distributions and their diverse suite of nutrient transformations is a major challenge facing contemporary biological oceanographers. ** (Arrigo 2005) also talks about and cites info on the long standing question of the redfield ratio, microbial metabolism affecting it cites marcel krypers :(. Could cite if I want to try and dig in on the redfield ratio question. 
+
+https://www.nature.com/articles/nrmicro1762 and https://www.nature.com/articles/nrmicro1749
