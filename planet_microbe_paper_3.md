@@ -71,6 +71,10 @@ A bit interesting too in that it discusses (see table 1) the effects of (amongst
 
 Older 2006 HOT paper but start to try and ask some questions see fig 2 taxonomic distributions of various microbial groups at depth. could follow this up with q's like what Alphas are differentiated by depth. 
 
+### [Relationships between bacterial diversity and environmental variables in a tropical marine environment, Rio de Janeiro](https://sfamjournals.onlinelibrary.wiley.com/doi/full/10.1111/j.1462-2920.2007.01443.x)
+
+Check out fig 6 does Correspondence analyses of the microbial diversity and environmental variables does high level taxonomic groups against temp, chl sal no2 no3 etc. Def cite and "redo this at a larger scale.  
+
 
 ### [Microbial structuring of marine ecosystems](https://www.nature.com/articles/nrmicro1747)
 
