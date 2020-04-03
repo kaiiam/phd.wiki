@@ -41,3 +41,12 @@ The W3C SHACL specification  https://www.w3.org/TR/shacl/
 
 Blog--Rule Execution With SHACL
 https://dzone.com/articles/rule-execution-with-shacl
+
+# April 7 
+
+SPARQL
+1. W3C primere: https://www.w3.org/TR/rdf-sparql-query/
+2. A how-to paper: https://link.springer.com/chapter/10.1007/978-3-642-21034-1_26 (full PDF at https://link.springer.com/content/pdf/10.1007%2F978-3-642-21034-1_26.pdf)
+https://ieeexplore.ieee.org/abstract/document/8873596
+3. Using SPARQL in research: https://ieeexplore.ieee.org/abstract/document/8873596
+4. An optional tutorial: https://jena.apache.org/tutorials/sparql.html
