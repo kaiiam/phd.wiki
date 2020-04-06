@@ -229,3 +229,5 @@ press3.mcs.anl.gov/gensc/files/2020/02/mixs_v5.xlsx
 # Apr.06 
 
 Keep this science on schema.org issue on [best way to represent ontological terms representing observation types](https://github.com/ESIPFed/science-on-schema.org/issues/27) in mind for future follow up, will discuss next meeting. 
+
+From Matt Jones: [Semantic Sensor Network Ontology](https://www.w3.org/TR/vocab-ssn/#OBOE_Alignment) the other alignments in that appendix are also useful, and were done by Matt J, Simon, Ramona, Mark, Pier, and a couple of others a while back
