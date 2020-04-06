@@ -225,3 +225,7 @@ Communities](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4601763/) have a secti
 # Mar.27
 
 press3.mcs.anl.gov/gensc/files/2020/02/mixs_v5.xlsx
+
+# Apr.06 
+
+Keep this science on schema.org issue on [best way to represent ontological terms representing observation types](https://github.com/ESIPFed/science-on-schema.org/issues/27) in mind for future follow up, will discuss next meeting. 
