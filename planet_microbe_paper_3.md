@@ -4,7 +4,7 @@ Using GO/NCIB taxon ontologies to "learn more from omics data"
 
 # Competency Questions
 
-## **CQ1** “Does the new ontology-driven analytical method give comparable results to those published in the literature when re-analyzing published studies analyzed with different methods?”
+## **CQ1** “Does the new method give comparable results to those published in the literature when re-analyzing published studies analyzed with different methods?”
 
 re-analyze phyla level taxonomy relative abundance from Figure 2 or 8 from (Sunagawa et al. 2015), and possibly the high level functional relative abundance from figure 8, they seem similar to to GO terms could be mapped perhaps. 
 
