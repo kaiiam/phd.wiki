@@ -2,14 +2,64 @@
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
 
+# Competency Questions
+
+## **CQ1** “Does the new ontology-driven analytical method give comparable results to those published in the literature when re-analyzing published studies analyzed with different methods?”
+
+re-analyze phyla level taxonomy relative abundance from Figure 2 or 8 from (Sunagawa et al. 2015), and possibly the high level functional relative abundance from figure 8, they seem similar to to GO terms could be mapped perhaps. 
+
+## **CQ2** “What oxidoreductase complexes differentiate various aquatic layer environments?”
+
+Althouht not as commonly discussed in microbial ecology, macroecology studies have refer to potential for studying functional beta diversity (Swenson et al. 2012). One study, directly explored the concept of functional beta diversity to compare the carbon degredation capcity of various freshwater lakes lake bacterioplankton (Dickerson and Williams 2014). Similarly, the addition of hydorolytic enzymes has long been used to test and compare the functional metabolism of particular hydrolytic activities (Burns and Dick 2002; Boetius 1995). 
+
+Energy metabolism, is one of the most crutial functional metabolic processes in which living cells engage. ... REDOX metabolism. ... . This new method can help expedite this process. 
+
+**Method**
+PCoA is a common ordination technique for beta diversity in microbial ecology (Knight et al. 2018). This new method (USING GO) enables us to study the functional beta-diversity by comparing the relative abundances of GO-specified gene families from various ecosystems. 
+
+## **CQ3** “What are the effects of nitrate, nitrite, and ammonium on the distribution of the known aquatic ammonia oxidizer Thaumarchaea?”
+
+## **CQ4** “What is the relationship between environmental variables and (species diversity?) 
+
+bacterial alpha diversity and environmental variables such as phosphate, pH, temperature, depth, chlorophyll a, and salinity?”
+
+
+
+
+
+
+
 
 # Papers and ideas
 
-[Best practices for analysing microbiomes](https://www.nature.com/articles/s41579-018-0029-9)
+### [Best practices for analysing microbiomes](https://www.nature.com/articles/s41579-018-0029-9)
 
 > Another common analysis approach is to look at differentially abundant microorganisms or functional elements (for example, genes and pathways) in the comparison groups of interest (that is, treatment versus control). Identifying microbial taxa that explain differences between communities is particularly challenging because microbiome data sets are high-dimensional (that is, they include thousands of taxa), sparse and compositional. 
 
 Perhaps Cite this and talk about how this can automate the identification of microbial taxa that explain differences between environments. 
+
+Also has:
+
+> For visualizing beta diversity data, ordination techniques, such as principal coordinates analysis (PCoA) or principal component analysis (PCA), are commonly used.
+
+use for **CQ2**
+
+
+
+### blog post: on diversity and diversity indices [The new synthesis of diversity indices and similarity measures](http://www.loujost.com/Statistics%20and%20Physics/Diversity%20and%20Similarity/EffectiveNumberOfSpecies.htm)
+
+### [Phylogenetic and functional alpha and beta diversity in temperate and tropical tree communities]()   (Swenson et al. 2012)
+
+> Analyses of functional beta diversity have also become more common with a large sum of work focusing on the development of functional beta diversity metrics that are often implemented in relatively species-poor temperate systems (e.g., Ricotta and Burrascano 2009), with only one study, to our knowledge, being conducted in a highly diverse tropical system (Swenson et al. 2011).
+
+### [Functional Diversity of Bacterioplankton in Three North Florida Freshwater Lakes over an Annual Cycle](https://link.springer.com/article/10.1007/s00248-013-0304-2)  (Dickerson and Williams 2014)
+
+Study examinig the functional betadiversity of lake Bacterioplankton. The used DGGE, but get at the question of functionla betadiveristy for bacteria. 
+
+> Overall, Biolog analysis was useful in identifying differences in the functional diversity of bacterial communities between lakes of different trophic statuses and can be used as a tool to assess ecosystem health.
+
+
+# OLD
 
 
 **Ideas for potential questions to try and ask:**
