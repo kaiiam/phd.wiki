@@ -8,21 +8,30 @@ Using GO/NCIB taxon ontologies to "learn more from omics data"
 
 re-analyze phyla level taxonomy relative abundance from Figure 2 or 8 from (Sunagawa et al. 2015), and possibly the high level functional relative abundance from figure 8, they seem similar to to GO terms could be mapped perhaps. 
 
-## **CQ2** “What oxidoreductase complexes differentiate various aquatic layer environments?”
+## **CQ2** “What is the relationship between environmental variables and organismal distribution.
 
-Althouht not as commonly discussed in microbial ecology, macroecology studies have refer to potential for studying functional beta diversity (Swenson et al. 2012). One study, directly explored the concept of functional beta diversity to compare the carbon degredation capcity of various freshwater lakes lake bacterioplankton (Dickerson and Williams 2014). Similarly, the addition of hydorolytic enzymes has long been used to test and compare the functional metabolism of particular hydrolytic activities (Burns and Dick 2002; Boetius 1995). 
+shortcoming only looking at whats known in cent databasae not like with OTU's where you can get at unknown.  Same with GO only gets at the known
+make question about Thaumarchaea
+give Thaumarchaea as example known aquatic ammonia oxidizer expect to see effects of nitrate, nitrite, and ammonium but testing everying on their distribution. 
 
-Energy metabolism, is one of the most crutial functional metabolic processes in which living cells engage. ... REDOX metabolism. ... . This new method can help expedite this process. 
+rcca
+
+## **CQ3** “What oxidoreductase complexes differentiate various aquatic layer environments?”
+
+comparing functional potential of samples from different ecosystems. 
+
+Although not as commonly discussed in microbial ecology, macroecology studies have refer to potential for studying functional beta diversity (Swenson et al. 2012). One study, directly explored the concept of functional beta diversity to compare the carbon degredation capcity of various freshwater lakes lake bacterioplankton (Dickerson and Williams 2014). Similarly, the addition of hydorolytic enzymes has long been used to test and compare the functional metabolism of particular hydrolytic activities (Burns and Dick 2002; Boetius 1995). 
+
+**add this it only does what you can annotate** so it's not true diversity only known functional diversity. 
+
+Energy metabolism, is one of the most crutial functional metabolic processes in which living cells engage. ... REDOX metabolism. ... . This new method can help expedite this process. Compare across avaible dasets made interoperable across dataserts annotated with ENVO terms (search envo heirearch).  
+
+architechure here would allow us to more easily answer these questions and Here's another method to investiage these 
+
+New: insights from using multiple datasets,  questions about specific metabolism. ... maybe qualities too? 
 
 **Method**
 PCoA is a common ordination technique for beta diversity in microbial ecology (Knight et al. 2018). This new method (USING GO) enables us to study the functional beta-diversity by comparing the relative abundances of GO-specified gene families from various ecosystems. 
-
-## **CQ3** “What are the effects of nitrate, nitrite, and ammonium on the distribution of the known aquatic ammonia oxidizer Thaumarchaea?”
-
-## **CQ4** “What is the relationship between environmental variables and (species diversity?) 
-
-bacterial alpha diversity and environmental variables such as phosphate, pH, temperature, depth, chlorophyll a, and salinity?”
-
 
 
 
@@ -51,6 +60,8 @@ use for **CQ2**
 ### [Phylogenetic and functional alpha and beta diversity in temperate and tropical tree communities]()   (Swenson et al. 2012)
 
 > Analyses of functional beta diversity have also become more common with a large sum of work focusing on the development of functional beta diversity metrics that are often implemented in relatively species-poor temperate systems (e.g., Ricotta and Burrascano 2009), with only one study, to our knowledge, being conducted in a highly diverse tropical system (Swenson et al. 2011).
+
+Can reuse this idea for ordination method reduce dimentinaly for large sparse datasets. 
 
 ### [Functional Diversity of Bacterioplankton in Three North Florida Freshwater Lakes over an Annual Cycle](https://link.springer.com/article/10.1007/s00248-013-0304-2)  (Dickerson and Williams 2014)
 
