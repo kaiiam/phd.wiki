@@ -2,6 +2,16 @@
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
 
+
+# Papers and ideas
+
+[Best practices for analysing microbiomes](https://www.nature.com/articles/s41579-018-0029-9)
+
+> Another common analysis approach is to look at differentially abundant microorganisms or functional elements (for example, genes and pathways) in the comparison groups of interest (that is, treatment versus control). Identifying microbial taxa that explain differences between communities is particularly challenging because microbiome data sets are high-dimensional (that is, they include thousands of taxa), sparse and compositional. 
+
+Perhaps Cite this and talk about how this can automate the identification of microbial taxa that explain differences between environments. 
+
+
 **Ideas for potential questions to try and ask:**
 
 # GO
