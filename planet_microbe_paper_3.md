@@ -34,7 +34,7 @@ New: insights from using multiple datasets,  questions about specific metabolism
 PCoA is a common ordination technique for beta diversity in microbial ecology (Knight et al. 2018). This new method (USING GO) enables us to study the functional beta-diversity by comparing the relative abundances of GO-specified gene families from various ecosystems. 
 
 
-
+see [mixomics](http://mixomics.org/rcca-nutrimouse/) for rcca
 
 
 
