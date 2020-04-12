@@ -41,6 +41,23 @@ PCoA is a common ordination technique for beta diversity in microbial ecology (K
 
 # Papers and ideas
 
+### [Diversity, Physiology, and Niche Differentiation of Ammonia-Oxidizing Archaea](https://aem.asm.org/content/78/21/7501)
+
+This paper is a gold mine for AOA
+
+
+from wiki: AOA dominate in both soils and marine environments,[2][6][7] suggesting that Thaumarchaeota may be greater contributors to ammonia oxidation in these environments (this paper).
+
+
+### [Archaeal nitrification in the ocean](https://www.pnas.org/content/103/33/12317)
+
+> Positive correlations between the abundance of Crenarchaeota and nitrite were observed in the Arabian Sea (11) and the Santa Barbara Channel time series (12) and with particulate organic nitrogen in Arctic waters (13)
+
+
+### [Ammonia oxidation kinetics determine niche separation of nitrifying Archaea and Bacteria.](https://www.ncbi.nlm.nih.gov/pubmed/19794413?dopt=Abstract)
+
+> Here we report oligotrophic ammonia oxidation kinetics and cellular characteristics of the mesophilic crenarchaeon ‘Candidatus Nitrosopumilus maritimus’ strain SCM1. Unlike characterized ammonia-oxidizing bacteria, SCM1 is adapted to life under extreme nutrient limitation, sustaining high specific oxidation rates at ammonium concentrations found in open oceans.
+
 ### [Best practices for analysing microbiomes](https://www.nature.com/articles/s41579-018-0029-9)
 
 > Another common analysis approach is to look at differentially abundant microorganisms or functional elements (for example, genes and pathways) in the comparison groups of interest (that is, treatment versus control). Identifying microbial taxa that explain differences between communities is particularly challenging because microbiome data sets are high-dimensional (that is, they include thousands of taxa), sparse and compositional. 
