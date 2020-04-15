@@ -13,3 +13,7 @@
 [ESIP - 2019 Schema.org Cluster Meeting Notes](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit)
 
 [science-on-schema.org github repo](https://github.com/ESIPFed/science-on-schema.org)
+
+# Semantic Harmonization
+
+[Semantic Harmonization Running Meeting notes](https://docs.google.com/document/d/1IFA6AsCdxESh9mZB5W1bZ_vARFkF3OvnL-KgdGNcp60/edit?pli=1#)
