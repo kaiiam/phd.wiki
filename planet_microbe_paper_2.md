@@ -12,10 +12,10 @@ https://www.go-fair.org/fair-principles/
 
 
 
-
-
 ## perspective paper examples:
 
 [Preprinting Microbiology](https://mbio.asm.org/content/8/3/e00438-17)
 
 [Towards FAIR Paleomagnetic Data Management Through Paleomagnetism.org 2.0](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019GC008838?casa_token=wY7LVNc4Y-gAAAAA%3A2W8szHl0uMFmjnka4ivfnLN1O9-bX6TI6I9ILJEWIZ9d5gGV7nMhfjHtvrIdJcz8Hv_cBHbA1rbjHg)
+
+[Scientists' data discovery and reuse behavior: (Meta)data fitness for use and the FAIR data principles](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.4?casa_token=yLRKttK1rtcAAAAA%3AVDmDtrUgZQZ_fpcdHbQmvwCny9psLZ0JIBtYLFm_xrEWQJaKP3HW1Kjo75P0J3U6bImK2crIq-eLFQ)
