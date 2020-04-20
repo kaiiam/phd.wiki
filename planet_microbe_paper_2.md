@@ -14,6 +14,11 @@ https://www.go-fair.org/fair-principles/
 
 # perspective paper 
 
+Frontiers perspective paper:
+
+> Perspective articles present a viewpoint on a specific area of investigation. They should provide the following: 1) Discuss current advances and future directions, 2) Clear presentation of the authors’ perspective, 3) Accurate presentation and citations of other authors’ work, 4) May include original data as well as personal insights and opinions. Perspective articles are peer-reviewed, have a maximum word count of 3,000 and may contain no more than 2 Figures/Tables. Authors are required to pay a fee (B-type article) to publish a Perspective article. Perspective articles should have the following format: 1) Abstract, 2) Introduction, 3) Subsections relevant for the subject, 4) Discussion. 
+
+
 Frontiers in marine science special issue on  [Coastal Extension of CMEMS Products. Models, Data and Applications](https://www.frontiersin.org/research-topics/12984/coastal-extension-of-cmems-products-models-data-and-applications)
 
 ### examples:
