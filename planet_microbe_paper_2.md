@@ -4,3 +4,9 @@ From Aim2 of my proposal: OFO-frictionless datapackages.
 
 
 https://www.go-fair.org/fair-principles/
+
+## perspective paper examples:
+
+[Preprinting Microbiology](https://mbio.asm.org/content/8/3/e00438-17)
+
+[Towards FAIR Paleomagnetic Data Management Through Paleomagnetism.org 2.0](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019GC008838?casa_token=wY7LVNc4Y-gAAAAA%3A2W8szHl0uMFmjnka4ivfnLN1O9-bX6TI6I9ILJEWIZ9d5gGV7nMhfjHtvrIdJcz8Hv_cBHbA1rbjHg)
