@@ -6,11 +6,11 @@ From Aim2 of my proposal: OFO-frictionless datapackages.
 https://www.go-fair.org/fair-principles/
 
 
-# technical note examples
+# technical note 
 
 [Giga Science Technical note](https://academic.oup.com/gigascience/pages/technical_note)
 
-
+[Scalable Bioinformatics: Methods, Software Tools, and Hardware Architectures](https://www.frontiersin.org/research-topics/13815/scalable-bioinformatics-methods-software-tools-and-hardware-architectures) june/october deadlines. could be cool for paper 2 maybe?
 
 # perspective paper 
 
