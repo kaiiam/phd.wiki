@@ -2,6 +2,16 @@
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
 
+Frontiers special edition: [Microbial Response to a Rapidly Changing Marine Environment: Global Warming and Ocean Acidification](https://www.frontiersin.org/research-topics/13497/microbial-response-to-a-rapidly-changing-marine-environment-global-warming-and-ocean-acidification#overview)could be a place to put the 3rd pm paper as they deal with 
+
+```
+• Physiological responding and metabolism.
+• Identification, community structure, and biodiversity.
+• Quantification of microbial biomass and productivity.
+• Microbial-mediated biogeochemical cycling.
+• Biological response and feedback. 
+```
+
 # Competency Questions
 
 ## **CQ1** “Does the new method give comparable results to those published in the literature when re-analyzing published studies analyzed with different methods?”
