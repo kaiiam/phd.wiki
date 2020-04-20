@@ -5,6 +5,15 @@ From Aim2 of my proposal: OFO-frictionless datapackages.
 
 https://www.go-fair.org/fair-principles/
 
+
+## technical note examples
+
+[Giga Science Technical note](https://academic.oup.com/gigascience/pages/technical_note)
+
+
+
+
+
 ## perspective paper examples:
 
 [Preprinting Microbiology](https://mbio.asm.org/content/8/3/e00438-17)
