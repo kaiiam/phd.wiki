@@ -6,13 +6,17 @@ From Aim2 of my proposal: OFO-frictionless datapackages.
 https://www.go-fair.org/fair-principles/
 
 
-## technical note examples
+# technical note examples
 
 [Giga Science Technical note](https://academic.oup.com/gigascience/pages/technical_note)
 
 
 
-## perspective paper examples:
+# perspective paper 
+
+Frontiers in marine science special issue on  [Coastal Extension of CMEMS Products. Models, Data and Applications](https://www.frontiersin.org/research-topics/12984/coastal-extension-of-cmems-products-models-data-and-applications)
+
+### examples:
 
 [Preprinting Microbiology](https://mbio.asm.org/content/8/3/e00438-17)
 
