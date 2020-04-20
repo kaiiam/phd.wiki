@@ -2,7 +2,7 @@
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
 
-Frontiers special edition: [Microbial Response to a Rapidly Changing Marine Environment: Global Warming and Ocean Acidification](https://www.frontiersin.org/research-topics/13497/microbial-response-to-a-rapidly-changing-marine-environment-global-warming-and-ocean-acidification#overview)could be a place to put the 3rd pm paper as they deal with 
+Frontiers special edition: [Microbial Response to a Rapidly Changing Marine Environment: Global Warming and Ocean Acidification](https://www.frontiersin.org/research-topics/13497/microbial-response-to-a-rapidly-changing-marine-environment-global-warming-and-ocean-acidification#overview). Abstract due in June manuscript October.  could be a place to put the 3rd pm paper as they deal with 
 
 ```
 • Physiological responding and metabolism.
