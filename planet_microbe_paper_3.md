@@ -18,6 +18,7 @@ Abstract due in June manuscript October.  could be a place to put the 3rd pm pap
 
 ### [NAR Genomics and Bioinformatics](https://academic.oup.com/nargab/pages/General_Instructions)
 
+### [Scalable Bioinformatics: Methods, Software Tools, and Hardware Architectures](https://www.frontiersin.org/research-topics/13815/scalable-bioinformatics-methods-software-tools-and-hardware-architectures) june/october deadlines. could be cool for paper 1 or 3 maybe?
 
 # Competency Questions
 
