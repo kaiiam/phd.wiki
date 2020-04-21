@@ -10,7 +10,20 @@ https://www.go-fair.org/fair-principles/
 
 ### [Giga Science Technical note](https://academic.oup.com/gigascience/pages/technical_note)
 
-### [Scalable Bioinformatics: Methods, Software Tools, and Hardware Architectures](https://www.frontiersin.org/research-topics/13815/scalable-bioinformatics-methods-software-tools-and-hardware-architectures) june/october deadlines. could be cool for paper 2 maybe?
+### [Briefings in Bioinformatics](https://academic.oup.com/bib/pages/msprep_submission#Types%20of%20Manuscript) This seems very relevant for OBO-frictionless story. 
+
+> Problem solving protocols: protocols for solving a specific problem using different sets of programs (2000-5000 words)
+
+### [Database](https://academic.oup.com/database/pages/instructions_for_authors) 
+
+seems relevant for paper2 looks like it could also be perspective. 
+
+> Descriptions of the development and content of ontologies of relevance to the biomedical community and the tools specific to the use of these ontologies.
+
+> Articles relevant to the annotation process such as standards for curation, annotation best practices, annotation methodologies, the use of automated and semi-automated methods for annotation and the measures for annotation consistency.
+
+> Perspective manuscripts describing novel approaches, technologies, standards, or methods for database and/or annotation explorations including comparisons of state-of-the-art approaches. Perspectives can also include opinion pieces addressing challenges or debates in the field of biological databases and biocuration.
+
 
 ### Frontiers: Technology and Code [see bottom of page](https://www.frontiersin.org/journals/genetics#article-types)
 
@@ -18,19 +31,10 @@ https://www.go-fair.org/fair-principles/
 
 ### [Bioinformatics Databases and Ontologies](https://academic.oup.com/bioinformatics/pages/scope_guidelines) application note here perhaps. 
 
+Maybe paper3?
+
 > This category includes: Curated biological databases, data warehouses, eScience, web services, database integration, biologically-relevant ontologies. We will consider applications in any of the above areas. Descriptions of databases will not be published if they have been previously described unless there have been substantial changes or enhancements that represent a fundamental change in the database. We encourage Application Notes describing programmatic interfaces to biological data and services.
 
-### [Briefings in Bioinformatics](https://academic.oup.com/bib/pages/msprep_submission#Types%20of%20Manuscript) This seems very relevant for OBO-frictionless story. 
-
-> Problem solving protocols: protocols for solving a specific problem using different sets of programs (2000-5000 words)
-
-### [Database](https://academic.oup.com/database/pages/instructions_for_authors) seems relevant
-
-> Descriptions of the development and content of ontologies of relevance to the biomedical community and the tools specific to the use of these ontologies.
-
-> Articles relevant to the annotation process such as standards for curation, annotation best practices, annotation methodologies, the use of automated and semi-automated methods for annotation and the measures for annotation consistency.
-
-> Perspective manuscripts describing novel approaches, technologies, standards, or methods for database and/or annotation explorations including comparisons of state-of-the-art approaches. Perspectives can also include opinion pieces addressing challenges or debates in the field of biological databases and biocuration.
 
 
 ### [ICES Journal of Marine Science](https://academic.oup.com/icesjms/pages/General_Instructions) less relevant
