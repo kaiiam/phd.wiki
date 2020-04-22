@@ -5,6 +5,8 @@ From Aim2 of my proposal: OFO-frictionless datapackages.
 
 https://www.go-fair.org/fair-principles/
 
+**CITE THIS** [Experiment design driven FAIRification of omics data matrices, an exemplar](https://www.nature.com/articles/s41597-019-0286-0)
+
 
 # technical paper: 
 
