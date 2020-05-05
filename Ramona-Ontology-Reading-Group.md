@@ -50,3 +50,21 @@ SPARQL
 https://ieeexplore.ieee.org/abstract/document/8873596
 3. Using SPARQL in research: https://ieeexplore.ieee.org/abstract/document/8873596
 4. An optional tutorial: https://jena.apache.org/tutorials/sparql.html
+
+
+# May 5
+
+
+https://link.springer.com/content/pdf/10.1007%2F11574620_21.pdf
+
+https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0126-0
+
+Reference (at least have a look):
+
+http://ontologydesignpatterns.org/wiki/Main_Page
+
+Additional reading:
+
+http://ceur-ws.org/Vol-668/paper12.pdf 
+
+https://daselab.cs.ksu.edu/sites/default/files/modl_paper.pdf
