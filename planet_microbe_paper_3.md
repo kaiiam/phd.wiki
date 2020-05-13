@@ -27,6 +27,8 @@ Thus in total we have 1121 prokaryotic fraction samples.
 
 multiply this by the over-estimate of 180 KB for each GO file: which is ~200 MB 
 
+The metadata file is on the order of 2kb definitely less then 10. 
+
 ## from Matt B
 
 He setup some scripts for running/loading Blazegraph here if you decide to go that route:
