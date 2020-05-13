@@ -1,3 +1,13 @@
+## from Matt B
+
+He setup some scripts for running/loading Blazegraph here if you decide to go that route:
+https://github.com/hurwitzlab/planet-microbe-scripts/tree/master/blazegraph
+
+And here it is hosted:
+https://www.planetmicrobe.org/blazegraph/ (console)
+https://www.planetmicrobe.org/blazegraph/sparql (SPARQL endpoint)
+
+
 # Aim 3 
 
 Using GO/NCIB taxon ontologies to "learn more from omics data"
