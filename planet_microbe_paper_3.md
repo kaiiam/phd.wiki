@@ -1,3 +1,32 @@
+# benchmarking
+
+## data to go into the app:
+
+**Prokaryotic WGS only**
+
+
+Amazon continnuum 100 total ( plume 50 samples, river 50 samples)
+
+BATS 63 (smaller files too might not want to use)
+
+CDEBI 20
+
+GOS 70 (very low quality might not want to use)
+
+HOT Chisholm 70 (smaller files too might not want to use)
+
+HOT DeLong 40 (smaller files too might not want to use)
+
+HOT Timeseries 460 samples 
+
+OSD 162 (smaller files)
+
+Tara's GO term csv files are ~ 180 KB each. Tara's APY (prokaryote shotgun sequencing) and it only 136 samples. (Tara polar is only virus). 
+
+Thus in total we have 1121 prokaryotic fraction samples.
+
+multiply this by the over-estimate of 180 KB for each GO file: which is ~200 MB 
+
 ## from Matt B
 
 He setup some scripts for running/loading Blazegraph here if you decide to go that route:
