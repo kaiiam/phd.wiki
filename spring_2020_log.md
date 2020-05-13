@@ -235,3 +235,7 @@ From Matt Jones: [Semantic Sensor Network Ontology](https://www.w3.org/TR/vocab-
 # May.04
 
 Check out and respond to https://github.com/ESIPFed/science-on-schema.org/issues/27 with my aim2 suggestions and coordinate with Mark S. 
+
+# May.13
+
+[The Trouble with Ontologies, or, How to Build an Ontology](https://cthoyt.com/2020/05/12/building-an-ontology.html)
