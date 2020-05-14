@@ -1,3 +1,7 @@
+# from Peter W
+
+Try tarql for tsv to rdf. 
+
 # benchmarking
 
 ## data to go into the app:
