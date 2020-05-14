@@ -1,6 +1,6 @@
 # from Peter W
 
-Try tarql for tsv to rdf. 
+Try tarql for tsv to rdf, and instead of blazegraph use tdb2 and the most recent Fuseki as a front end for data management. It's easy and you can include shiro for security if we want to go public.
 
 # benchmarking
 
