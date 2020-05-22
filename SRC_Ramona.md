@@ -15,3 +15,5 @@ It will draw other terms from things like the [SDGIO ontology](https://github.co
 3) Work on BCO add therms there 
 
 4) Work on review manuscript
+
+5) Help with [MIxS RDF](https://github.com/GenomicsStandardsConsortium/mixs-rdf)
