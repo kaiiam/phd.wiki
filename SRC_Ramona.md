@@ -10,7 +10,7 @@ May also have some other medical terms following the same design pattern.
 
 2) build up the [SRC application ontology](https://github.com/UA-SRC-data/srpdio)  
 
-It will draw other terms from things like the [SDGIO ontology](https://github.com/SDG-InterfaceOntology/sdgio) to add resiliency, vulnerability, number of households with cellphone service, number of households with med insurance etc. 
+It will draw other terms from things like the [SDGIO ontology](https://github.com/SDG-InterfaceOntology/sdgio) to add resiliency, vulnerability, number of households with cellphone service, number of households with med insurance etc. see the [Ramirez-IUC-DataScience-attributes spreadsheet](https://docs.google.com/spreadsheets/d/15CLF4Z2y42XjNpiDLPTD7VFdYYOBtoE9DWERDxy18to/edit#gid=680514408) for the terms needed. 
 
 3) Work on BCO add therms there 
 
