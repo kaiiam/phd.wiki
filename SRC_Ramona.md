@@ -4,8 +4,10 @@ https://github.com/UA-SRC-data
 
 **objectives**
 
-1) Get concentration classes into ENVO
+1) Add SRC-relevant concentration classes into ENVO. 
 
-2) build up src application ontology   
+May also have some other medical terms following the same design pattern. 
+
+2) build up the [SRC application ontology](https://github.com/UA-SRC-data/srpdio)  
 
 It will draw other terms from things like SDGIO to add resiliency, vulnerability, number of households with cellphone service, number of households with med insurance etc. 
