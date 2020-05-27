@@ -10,8 +10,8 @@
 
 ## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors-1)
 
-# Daily work flow 
-to make changes to github repo via pull requests [see GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
+# ENVO editors daily work flow 
+To make changes to github repository via pull requests [protocol based on GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
 
 0) Make sure you're up to date
 
