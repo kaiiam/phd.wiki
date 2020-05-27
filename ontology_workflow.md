@@ -43,7 +43,7 @@ click on ``Compare and Create Pull Request``
 
 8) Request reviews of pull request and or make changes as necessary
 
-click ``Merge Pull Request``
+**Leave this step for the lead ENVO editors** click ``Merge Pull Request``
 
 9) Switch from branch back to master
 
