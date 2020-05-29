@@ -56,9 +56,28 @@ all values (unless specified) are elemental Fe = elemental iron
 
 for Chris' data the material is freshwater
 
+[tidycensus repo](https://github.com/walkerke/tidycensus)
 
 [owl_patternizer](https://github.com/cmungall/owl_patternizer) from Chris, to find template-able axioms from ontologies, to ingest into templates. Pretty cool. 
 
 [CyVerse Data Store instructions](https://wiki.cyverse.org/wiki/display/DS/Using+iCommands)
 
-[tidycensus repo](https://github.com/walkerke/tidycensus)
+get data using irods do iinit with input fields first (I think only first time). 
+
+`iget -K -r /iplant/home/rwalls/ua-src-data/csm/water_chem/data`
+
+get the unique field ID's from the csm data:
+
+```
+cut -d "," -f 1 *doc_toc.csv > ../test/doc_toc.txt 
+sort -u ../test/doc_toc.txt > ../test/doc_toc_unique.txt
+
+cut -d "," -f 1 *field_data.csv > ../test/field_data.txt 
+sort -u ../test/field_data.txt > ../test/field_data_unique.txt
+
+cut -d "," -f 1 *ic.csv > ../test/ic.txt 
+sort -u ../test/ic.txt > ../test/ic_unique.txt
+
+cut -d "," -f 1 *icp_aes.csv > ../test/icp_aes.txt 
+sort -u ../test/icp_aes.txt > ../test/icp_aes_unique.txt
+```
