@@ -81,3 +81,11 @@ sort -u ../test/ic.txt > ../test/ic_unique.txt
 cut -d "," -f 1 *icp_aes.csv > ../test/icp_aes.txt 
 sort -u ../test/icp_aes.txt > ../test/icp_aes_unique.txt
 ```
+
+# 06.02
+
+From Ramona: Here is how to deal with large ontology files you need for imports: use ODK.
+
+The standard ODK set up will create lines in the makefile that import the source ontologies locally the first time, and then check for new versions whenever you make the imports. It stores those source ontologies in a directory called /src/ontology/mirror. It also adds a gitignore file that tells git not to archive anything in mirror, so the source ontologies are only stored locally.
+
+You can see an example of the lines in the FuTRES ontology makefile at https://github.com/futres/fovt/blob/master/src/ontology/Makefile starting at line 220. You can see the corresponding git ignore file at https://github.com/futres/fovt/blob/master/.gitignore, lines 10 and 11.
