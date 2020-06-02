@@ -4,6 +4,8 @@ https://github.com/UA-SRC-data
 
 [SRC-data-supplement drive folder](https://drive.google.com/drive/folders/17IN4Wbd1jDps9hsH51kExynW7PJKXqxX)
 
+[SRC Data Suppl. Meeting Notes](https://docs.google.com/document/d/1XH4gQKLf8x_agRSDn08VgTPFqiVPRkf8xqdjNCxfWHk/edit)
+
 **objectives**
 
 1) Add SRC-relevant concentration classes into ENVO. 
