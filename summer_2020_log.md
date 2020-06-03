@@ -89,3 +89,10 @@ From Ramona: Here is how to deal with large ontology files you need for imports:
 The standard ODK set up will create lines in the makefile that import the source ontologies locally the first time, and then check for new versions whenever you make the imports. It stores those source ontologies in a directory called /src/ontology/mirror. It also adds a gitignore file that tells git not to archive anything in mirror, so the source ontologies are only stored locally.
 
 You can see an example of the lines in the FuTRES ontology makefile at https://github.com/futres/fovt/blob/master/src/ontology/Makefile starting at line 220. You can see the corresponding git ignore file at https://github.com/futres/fovt/blob/master/.gitignore, lines 10 and 11.
+
+# 06.03
+
+Meeting with Dartmouth folks
+
+OBA traits for metazoans 
+
