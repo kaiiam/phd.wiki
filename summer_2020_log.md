@@ -92,7 +92,17 @@ You can see an example of the lines in the FuTRES ontology makefile at https://g
 
 # 06.03
 
-Meeting with Dartmouth folks
+### Meeting with Dartmouth folks
 
 OBA traits for metazoans 
 
+### metadata standards
+to add to Mark's schema.org list:
+Darwin Core
+EML
+ISO
+WoRMS
+ITIS
+Genomic Standards Consortium
+NetCDF/ Climate and Forecast
+Acoustic Backscatter Standards
