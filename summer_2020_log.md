@@ -92,9 +92,9 @@ You can see an example of the lines in the FuTRES ontology makefile at https://g
 
 # 06.03
 
-### Meeting with Dartmouth folks
+**Meeting with Dartmouth folks** OBA traits for metazoans 
 
-OBA traits for metazoans 
+Lili submitted to ICBO https://icbo2020.inf.unibz.it/call-for-papers/
 
 ### metadata standards
 to add to Mark's schema.org list:
