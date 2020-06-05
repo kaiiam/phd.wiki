@@ -110,3 +110,7 @@ Acoustic Backscatter Standards
 # 06.05
 
 meeting notes. keeping BDL. 
+
+ENVO editors meeting:
+http://bit.ly/cjmzoom
+Rolling Agenda: https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit
