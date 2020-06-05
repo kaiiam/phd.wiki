@@ -106,3 +106,7 @@ ITIS
 Genomic Standards Consortium
 NetCDF/ Climate and Forecast
 Acoustic Backscatter Standards
+
+# 06.05
+
+meeting notes. keeping BDL. 
