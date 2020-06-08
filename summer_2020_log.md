@@ -155,4 +155,28 @@ modeling from `https://github.com/futres/fovt/blob/master/src/ontology/Makefile`
 
 Try adding it to DEMO see if that works `./run.sh make all_imports`. -> `*** No rule to make target 'imports/chebi_import.owl', needed by 'all_imports'.  Stop.` Add lines to demo.Makefile. Fixed that but it's still giving the same issue. 
 
-I noticed in the odk repos example [envo config](https://github.com/INCATools/ontology-development-kit/blob/master/configs/envo-odk.yaml) they have the line `robot_java_args: '-Xmx8G'` which I believe has to do with the java memory assigning 8G which I believe is related to the `java.lang.OutOfMemoryError`.
+I noticed in the odk repos example [envo config](https://github.com/INCATools/ontology-development-kit/blob/master/configs/envo-odk.yaml) they have the line `robot_java_args: '-Xmx8G'` which I believe has to do with the java memory assigning 8G which I believe is related to the `java.lang.OutOfMemoryError`. Tried again with new version of ODK pulled from github (just in case) same issue 
+
+```
+ERROR:root:b'Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded\n\tat java.util.Arrays.copyOfRange(Arrays.java:3664)\n\tat java.lang.String.<init>(String.java:207)\n\tat java.lang.StringBuilder.toString(StringBuilder.java:407)\n\tat org.semanticweb.owlapi.rdf.rdfxml.parser.ResourceOrLiteralElement.endElement(StartRDF.java:504)\n\tat org.semanticweb.owlapi.rdf.rdfxml.parser.RDFParser.endElement(RDFParser.java:206)\n\tat com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:609)\n\tat com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1782)\n\tat com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2967)\n\tat com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:602)\n\tat com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:112)\n\tat com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:505)\n\tat com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:842)\n\tat com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:771)\n\tat com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)\n\tat com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1213)\n\tat com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:643)\n\tat com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:327)\n\tat org.semanticweb.owlapi.rdf.rdfxml.parser.RDFParser.parse(RDFParser.java:145)\n\tat org.semanticweb.owlapi.rdf.rdfxml.parser.RDFXMLParser.parse(RDFXMLParser.java:73)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLOntologyFactoryImpl.loadOWLOntology(OWLOntologyFactoryImpl.java:220)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.actualParse(OWLOntologyManagerImpl.java:1254)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.loadOntology(OWLOntologyManagerImpl.java:1208)\n\tat uk.ac.manchester.cs.owl.owlapi.OWLOntologyManagerImpl.loadOntologyFromOntologyDocument(OWLOntologyManagerImpl.java:1151)\n\tat org.obolibrary.robot.IOHelper.loadOntology(IOHelper.java:476)\n\tat org.obolibrary.robot.CommandLineHelper.getInputOntology(CommandLineHelper.java:489)\n\tat org.obolibrary.robot.CommandLineHelper.updateInputOntology(CommandLineHelper.java:583)\n\tat org.obolibrary.robot.CommandLineHelper.updateInputOntology(CommandLineHelper.java:541)\n\tat org.obolibrary.robot.ConvertCommand.execute(ConvertCommand.java:130)\n\tat org.obolibrary.robot.CommandManager.executeCommand(CommandManager.java:248)\n\tat org.obolibrary.robot.CommandManager.execute(CommandManager.java:192)\n\tat org.obolibrary.robot.CommandManager.main(CommandManager.java:139)\n\tat org.obolibrary.robot.CommandLineInterface.main(CommandLineInterface.java:58)\nmake: *** [mirror/chebi.owl] Error 1\n'
+Traceback (most recent call last):
+  File "/tools/odk.py", line 770, in <module>
+    cli()
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 829, in __call__
+    return self.main(*args, **kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 782, in main
+    rv = self.invoke(ctx)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1259, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 1066, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/usr/local/lib/python3.6/dist-packages/click/core.py", line 610, in invoke
+    return callback(*args, **kwargs)
+  File "/tools/odk.py", line 735, in seed
+    runcmd("cd {}/src/ontology && make && git commit -m 'initial commit' -a && make prepare_initial_release && git commit -m 'first release'".format(outdir))
+  File "/tools/odk.py", line 764, in runcmd
+    raise Exception('Failed: {}'.format(cmd))
+Exception: Failed: cd target/demo/src/ontology && make && git commit -m 'initial commit' -a && make prepare_initial_release && git commit -m 'first release'
+```
+
+
