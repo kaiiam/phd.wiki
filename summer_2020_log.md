@@ -146,3 +146,8 @@ import_group:
 See `https://github.com/kaiiam/demo/blob/master/src/ontology/README-editors.md`
 
 It doesn't work with CHEBI get the error `Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded`
+
+### Trying to add new imports
+
+modeling from `https://github.com/futres/fovt/blob/master/src/ontology/Makefile` added the following to [demo.Makefile](https://github.com/kaiiam/DEMO/blob/master/src/ontology/demo.Makefile)
+`./run.sh make all_imports_owl`
