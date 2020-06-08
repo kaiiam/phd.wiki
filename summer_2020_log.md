@@ -124,3 +124,5 @@ Playing around with ODK
 `git remote add origin git\@github.com:kaiiam/demo.git`
 
 `git push -u origin master --force`
+
+See `https://github.com/kaiiam/demo/blob/master/src/ontology/README-editors.md`
