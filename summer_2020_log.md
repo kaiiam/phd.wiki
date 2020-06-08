@@ -120,3 +120,7 @@ Rolling Agenda: https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMV
 Playing around with ODK
 
 `./../ontology-development-kit/seed-via-docker.sh -cC project.yaml`
+
+`git remote add origin git\@github.com:kaiiam/demo.git`
+
+`git push -u origin master --force`
