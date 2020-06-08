@@ -179,4 +179,11 @@ Traceback (most recent call last):
 Exception: Failed: cd target/demo/src/ontology && make && git commit -m 'initial commit' -a && make prepare_initial_release && git commit -m 'first release'
 ```
 
-Trying to add it to DEMO afterward: copied the ecocore version of [chebi_import.owl](https://github.com/EcologicalSemantics/ecocore/blob/master/src/ontology/imports/chebi_import.owl) then ran: `./run.sh make all_imports` didn't work (didn't modify the chebi_import.owl file), try instead using the ECOCORE version of chebi_terms.txt. 
+Trying to add it to DEMO afterward: copied the ecocore version of [chebi_import.owl](https://github.com/EcologicalSemantics/ecocore/blob/master/src/ontology/imports/chebi_import.owl) then ran: `./run.sh make all_imports` didn't work (didn't modify the chebi_import.owl file), try instead using the ECOCORE version of chebi_terms.txt. Failed again with memory error:
+
+```
+Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded
+	at uk.ac.manchester.cs.owl.owlapi.OWLDataFactoryImpl.getOWLAnnotationAssertionAxiom(OWLDataFactoryImpl.java:1673)
+	at Makefile:298: recipe for target 'mirror/chebi.owl' failed
+...
+make: *** [mirror/chebi.owl] Error 1
