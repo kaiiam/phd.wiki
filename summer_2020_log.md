@@ -155,3 +155,4 @@ modeling from `https://github.com/futres/fovt/blob/master/src/ontology/Makefile`
 
 Try adding it to DEMO see if that works `./run.sh make all_imports`. -> `*** No rule to make target 'imports/chebi_import.owl', needed by 'all_imports'.  Stop.` Add lines to demo.Makefile. Fixed that but it's still giving the same issue. 
 
+I noticed in the odk repos example [envo config](https://github.com/INCATools/ontology-development-kit/blob/master/configs/envo-odk.yaml) they have the line `robot_java_args: '-Xmx8G'` which I believe has to do with the java memory assigning 8G which I believe is related to the `java.lang.OutOfMemoryError`.
