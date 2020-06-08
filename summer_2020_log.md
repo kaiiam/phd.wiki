@@ -114,3 +114,9 @@ meeting notes. keeping BDL.
 ENVO editors meeting:
 http://bit.ly/cjmzoom
 Rolling Agenda: https://docs.google.com/document/d/1t5tn-YMA0RJl0ZZHegYBBSgWCTMVx3tB0tSVemCQ2GI/edit
+
+# 06.08
+
+Playing around with ODK
+
+`./../ontology-development-kit/seed-via-docker.sh -cC project.yaml`
