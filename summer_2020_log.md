@@ -121,6 +121,24 @@ Playing around with ODK
 
 `./../ontology-development-kit/seed-via-docker.sh -cC project.yaml`
 
+
+`project.yaml`
+
+```
+id: demo
+title: Demonstration Ontology
+github_org: kaiiam
+repo: demo
+import_group:
+  products:
+    - id: ro
+    - id: bfo
+    - id: pato
+    - id: envo
+    - id: bco
+
+```
+
 `git remote add origin git\@github.com:kaiiam/demo.git`
 
 `git push -u origin master --force`
