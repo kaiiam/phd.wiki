@@ -153,4 +153,5 @@ modeling from `https://github.com/futres/fovt/blob/master/src/ontology/Makefile`
 
 `./run.sh make all_imports` -> didn't add an oba.owl to imports also tried `./run.sh make mirror/oba.owl` no results. I don't think this will work as the [fovt](https://github.com/futres/fovt/blob/master/src/ontology/Makefile) has `IMPORTS =  uberon oba bco`. Check how [ECOCORE](https://github.com/EcologicalSemantics/ecocore/) is getting CHEBI, they just have it in their IMPORTS line. 
 
-Try adding it to DEMO see if that works `./run.sh make all_imports`. 
+Try adding it to DEMO see if that works `./run.sh make all_imports`. -> `*** No rule to make target 'imports/chebi_import.owl', needed by 'all_imports'.  Stop.` Add lines to demo.Makefile. Fixed that but it's still giving the same issue. 
+
