@@ -144,3 +144,5 @@ import_group:
 `git push -u origin master --force`
 
 See `https://github.com/kaiiam/demo/blob/master/src/ontology/README-editors.md`
+
+It doesn't work with CHEBI get the error `Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded`
