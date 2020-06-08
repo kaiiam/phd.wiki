@@ -150,4 +150,5 @@ It doesn't work with CHEBI get the error `Exception in thread "main" java.lang.O
 ### Trying to add new imports
 
 modeling from `https://github.com/futres/fovt/blob/master/src/ontology/Makefile` added the following to [demo.Makefile](https://github.com/kaiiam/DEMO/blob/master/src/ontology/demo.Makefile)
-`./run.sh make all_imports_owl`
+
+`./run.sh make all_imports_owl` -> didn't add an oba.owl to imports also tried `./run.sh make mirror/oba.owl` no results. I don't think this will work as the [fovt](https://github.com/futres/fovt/blob/master/src/ontology/Makefile) has `IMPORTS =  uberon oba bco`. Check how [ECOCORE](https://github.com/EcologicalSemantics/ecocore/) is getting CHEBI, they just have it in their IMPORTS line. Try adding it to DEMO see if that works. 
