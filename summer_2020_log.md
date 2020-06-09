@@ -187,3 +187,14 @@ Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceede
 	at Makefile:298: recipe for target 'mirror/chebi.owl' failed
 ...
 make: *** [mirror/chebi.owl] Error 1
+
+had an issue with the ~/.gitconfig file it though it was a directory, so I followed the directions [here](https://stackoverflow.com/questions/51451095/git-warning-unable-to-access-home-user-gitconfig-is-a-directory#51452198) and moved the old version, then made a new `~/.gitconfig` file from the one on my computer 
+```
+# This is Git's per-user configuration file.
+[user]
+# Please adapt and uncomment the following lines:
+        name = Kai Blumberg
+        email = kblumberg@email.arizona.edu
+```
+
+That worked to run the ODK example triffo 
