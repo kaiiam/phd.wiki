@@ -132,6 +132,11 @@ Plan of action for PMO releases when I make a new PMO release I run will ``./run
 
 Then manually delete the problematic axioms: the bad equivalence axiom in OBI:``comment on investigation`` and ``subclass of disposition`` in PATO:``fluorescence``), then run ``./run.sh make prepare_release``. Finally un-comment or don't save the changes to the makefile. 
 
+# CHEBI
+
+CHEBI submission tool: You can request access to this via https://www.ebi.ac.uk/chebi/submission/login. The submission tool will allow you to draw in the chemical structure, add in the synonyms, add any ontology terms and appropriate citations. The information becomes visible on the ChEBI website within 24 hrs. They then check and annotate the entries.
+
+Request new terms is via [CHEBI Github](https://github.com/ebi-chebi/ChEBI/issues). Please only use this channel if the number of terms you are requesting are less than 5. If you continuously want to submit new terms to ChEBI, then using the submission tool is the best option.
 
 # Editors:
 
