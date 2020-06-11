@@ -6,6 +6,8 @@
 
 ## [ENVO](https://github.com/kaiiam/phd/wiki/ontology_workflow#envo-1)
 
+## [CHEBI](https://github.com/kaiiam/phd/wiki/ontology_workflow#chebi)
+
 ## [PMO](https://github.com/kaiiam/phd/wiki/ontology_workflow#pmo-1)
 
 ## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors-1)
