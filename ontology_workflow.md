@@ -140,6 +140,10 @@ CHEBI submission tool: You can request access to this via https://www.ebi.ac.uk/
 
 Request new terms is via [CHEBI Github](https://github.com/ebi-chebi/ChEBI/issues). Please only use this channel if the number of terms you are requesting are less than 5. If you continuously want to submit new terms to ChEBI, then using the submission tool is the best option.
 
+# UO
+
+[github repo](https://github.com/bio-ontology-research-group/unit-ontology)
+
 # Editors:
 
 Kai Blumberg http://orcid.org/0000-0002-3410-4655
