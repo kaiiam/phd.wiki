@@ -199,3 +199,21 @@ had an issue with the ~/.gitconfig file it though it was a directory, so I follo
 ```
 
 That worked to run the ODK example triffo 
+
+
+Got this verions of `project.yaml` to run too: just needed a better comp did it with a `medium3 (CPU: 4, Mem: 32 GB, Disk: 240 GB root)` atmosphere vm with linux/docker, specifically `Ubuntu_CCTools_Docker `
+
+```
+id: demo
+title: Demonstration Ontology
+github_org: kaiiam
+repo: demo
+import_group:
+  products:
+    - id: ro
+    - id: bfo
+    - id: pato
+    - id: envo
+    - id: bco
+    - id: chebi
+```
