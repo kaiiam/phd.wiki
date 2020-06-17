@@ -34,6 +34,19 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 
 ## Internal Use Case
 
+* Monica's data: 
+  * Make sure to get links/find it from ken
+    * 1) Garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water.
+      * [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
+        * TOASK Ken/Monica: Where is this in cyverse or in the drive folder.
+        * TODO KAI: make sheet in `SRC Variables`
+
+    * 2) ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
+      * `SRC Variables`: `Vulnerability and resilience` sheet
+      * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
+
+* USGS water data metal concentrations in water, for Monica separate form the garden roots. (should be same metal in maybe another material)
+  * TOASK where is the cyverse path, and header info for these? 
 
 ## External Use Case
 
@@ -47,23 +60,9 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 
 
 
-
-
-
-* Meeting with Ramona june 16th:
-
     * Priyanka to send me her data headers. (double check with her)
       * Is the `Env. concentrations` sheet of the `SRC Variables` her data? She wasn't sure but she though it should be. COMBO of Priyanka Monica and Chris, maybe not comprehensive. Check to make sure it's all there, split it up into the sheets for each project.
        
 
  * for Priyanka: data for plants in mine tailing w/wout compost, has metal [] in plain compost might have it in minetailing/compost. Also has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for concentrations. Also has rna seq gene expression data might not may it to ontology terms.
 
-        * Is this list correct in terms of metals measured for that project? Can I start making these as well?
-    * Monica's data: (ramona will send me the links/find it from ken)
-        * 1) garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water.
-        * 2) ACS Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
-        * Can explore SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio.  OK TO MAKE IN SRPDIO for now.
-    
-    * The `Other env. qualities` sheet from `SRC Variables` what dataset is this associated with? Priyanka's?
-
-  * USGS water data metal concentrations in water, for Monica separate form the garden roots. (should be same metal in maybe another material)
