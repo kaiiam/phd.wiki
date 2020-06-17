@@ -35,17 +35,17 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 ## Internal Use Case
 
 * Monica's data:  (Make sure to get links/find it from ken)
-  * 1) Garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water.
-    * [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
-      * Soil
-      * Water
-      * Plant
-      * DUST: Ramona said I can ignore this **@Monica** is that true?
+  * Garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water. [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
+    * Soil
+    * Water
+    * Plant
+    * DUST: Ramona said I can ignore this **@Monica** is that true?
+    * TOASK Ken/Monica: Where is this in cyverse or in the drive folder.
+    * TODO KAI: make sheets in `SRC Variables`
 
-      * TOASK Ken/Monica: Where is this in cyverse or in the drive folder.
-      * TODO KAI: make sheets in `SRC Variables`
-
-  * 2) ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
+  * ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
+  * EJ Screen
+  * Census data
     * `SRC Variables`: `Vulnerability and resilience` sheet
     * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
 
@@ -53,7 +53,7 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
   * Greenhouse Plant data
     * data for plants in mine tailing with/without compost, has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for 
   * Greenhouse Soil data
-    * has metal [] in plain compost might have it in minetailing/compost.
+    * has metal concentrations in plain compost might have it in mine tailing/compost.
 
   * Also has RNA-seq gene expression data might not may it to ontology terms.
 
