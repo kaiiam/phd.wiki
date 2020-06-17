@@ -1,3 +1,5 @@
+# Links
+
 [SRC Variables](https://docs.google.com/spreadsheets/d/1i0SuD0C0WkhlTJyicP-LY2ncUF03E1PjSTGQ9UPdZec/edit?ts=5e5d891b#gid=0) 
 
 [SRC-data-supplement drive folder](https://drive.google.com/drive/folders/17IN4Wbd1jDps9hsH51kExynW7PJKXqxX)
@@ -8,7 +10,7 @@
 
 [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
 
-**objectives**
+# objectives 
 
 1) Add SRC-relevant concentration classes into ENVO. 
 
@@ -25,3 +27,12 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 4) Work on review manuscript
 
 5) Help with [MIxS RDF](https://github.com/GenomicsStandardsConsortium/mixs-rdf)
+
+
+# Datasets/projects
+
+
+## Internal Use Case
+
+
+## External Use Case
