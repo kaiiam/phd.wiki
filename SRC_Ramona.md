@@ -46,6 +46,7 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
   * ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
   * EJ Screen
   * Census data
+    * [tidycensus](https://github.com/walkerke/tidycensus), [example](https://walker-data.com/tidycensus/articles/other-datasets.html)
     * `SRC Variables`: `Vulnerability and resilience` sheet
     * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
 
