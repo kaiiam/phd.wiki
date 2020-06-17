@@ -38,8 +38,8 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 ## External Use Case
 
 * Colorado School of Mines (CSM) 
- * Chemical concentration data 
- * abundance data taxa counts -> need to figure out how to represent this maybe in BCO just highest level of taxonomic resolution?
+  * Chemical concentration data 
+  * abundance data taxa counts -> need to figure out how to represent this maybe in BCO just highest level of taxonomic resolution?
     * Use Deign patten like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
     * or do it in srpdio applicaiton ontology? **DO IT IN SRPDIO** Make first draft
     * bco taxonomic inventory process
