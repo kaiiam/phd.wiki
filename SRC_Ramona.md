@@ -38,11 +38,11 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 ## External Use Case
 
 * Colorado School of Mines (CSM) 
-  * Chemical concentration data 
-  * abundance data taxa counts -> need to figure out how to represent this maybe in BCO just highest level of taxonomic resolution?
-    * Use Deign patten like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
-    * or do it in srpdio applicaiton ontology? **DO IT IN SRPDIO** Make first draft
-    * bco taxonomic inventory process
+  * Chemical concentration data
+    * `Cyverse`: `/iplant/home/rwalls/ua-src-data/csm/water_chem/data`
+    * `SRC Variables`: `csm_freshwater_chemistry` sheet
+  * Benthic Organismal abundance data taxa counts 
+    * For now create these taxa classes in SRPDIO with a design pattern using something like `bco taxonomic inventory process` and NCBITaxon purls. If successful could later add it to BCO module. Could use Deign pattern like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
 
 
 
