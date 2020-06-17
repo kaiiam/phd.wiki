@@ -217,3 +217,46 @@ import_group:
     - id: bco
     - id: chebi
 ```
+
+# 06.16
+
+
+* Meeting with Ramona june 16th:
+  * SRC project: (want functional version by the end of the summer)
+    * Priyanka to send me her data headers. (double check with her)
+      * Is the `Env. concentrations` sheet of the `SRC Variables` her data? She wasn't sure but she though it should be. COMBO of Priyanka Monica and Chris, maybe not comprehensive. Check to make sure it's all there, split it up into the sheets for each project.
+        * for Priyanka: data for plants in mine tailing w/wout compost, has metal [] in plain compost might have it in minetailing/compost. Also has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for concentrations. Also has rna seq gene expression data might not may it to ontology terms.
+
+        * Is this list correct in terms of metals measured for that project? Can I start making these as well?
+    * Monica's data: (ramona will send me the links/find it from ken)
+        * 1) garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water.
+        * 2) ACS Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
+        * Can explore SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio.  OK TO MAKE IN SRPDIO for now.
+    * CSM abundance data taxa counts -> need to figure out how to represent this maybe in BCO just highest level of taxonomic resolution?
+        * Use Deign patten like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
+        * or do it in srpdio applicaiton ontology? **DO IT IN SRPDIO** Make first draft
+        * bco taxonomic inventory process
+    * The `Other env. qualities` sheet from `SRC Variables` what dataset is this associated with? Priyanka's?
+
+  * USGS water data metal concentrations in water, for Monica separate form the garden roots. (should be same metal in maybe another material)
+
+  * CDNO
+    * Launch CDNO
+    * Prep concentration of dp
+    * figure out/prep hierarchical terms
+    * figure out target `food product` or `harvested material` type terms for use in the concentration terms
+  * isamples
+    * I talked to Kirsten's postdoc and had suggested IGSN reuse everything the can from MIxS, is this the plan? If so if you fund me on this can I help develop this along with MIxS?
+
+
+* looking arcorss datastandards to store and parse interdicipliary data in a meaniful way.
+
+
+**Notes**
+
+Ramona is gone till july 6th, maybe checking email prior.
+
+Garden sites is this Priyankas data? rna seq in mine tailing and composted amended mine tailings, plant part data too.
+CSM has the invertebrate data as well.
+
+isamples internet of samples specimens needs unique resolvable identifiers. Measure lenth of fossil skeleton publish photo, data from sample can have long lifetime but they aren't connected, where was the rock from where is it now, cant currently connect derived data and images, lack of GPUIdentifiers. Shared standards: common ID, location. Mint GUID, locally indexing, connect local to global iSamples central.
