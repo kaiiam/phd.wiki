@@ -6,7 +6,7 @@
 
 [SRC Data Suppl. Meeting Notes](https://docs.google.com/document/d/1XH4gQKLf8x_agRSDn08VgTPFqiVPRkf8xqdjNCxfWHk/edit)
 
-[Gardenroots](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
+[Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
 
 **objectives**
 
