@@ -37,23 +37,26 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 * Monica's data:  (Make sure to get links/find it from ken)
   * 1) Garden soil also has metal chemical concentrations. in plants (garden) soil and (?tap) water.
     * [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
+      * Soil
+      * Water
+      * Plant
+      * DUST: Ramona said I can ignore this **@Monica** is that true?
+
       * TOASK Ken/Monica: Where is this in cyverse or in the drive folder.
-      * TODO KAI: make sheet in `SRC Variables`
+      * TODO KAI: make sheets in `SRC Variables`
 
   * 2) ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
     * `SRC Variables`: `Vulnerability and resilience` sheet
     * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
 
 * Priyanka's data:
-  * data for plants in mine tailing with/without compost, has metal [] in plain compost might have it in minetailing/compost. 
-  * Also has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for concentrations. 
+  * Greenhouse Plant data
+    * data for plants in mine tailing with/without compost, has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for 
+  * Greenhouse Soil data
+    * has metal [] in plain compost might have it in minetailing/compost.
+
   * Also has RNA-seq gene expression data might not may it to ontology terms.
 
-[Greenhouse_Plant_MetaData_01.12.2020.csv](https://mail.google.com/mail/u/0?ui=2&ik=15a6289baa&attid=0.1.0&permmsgid=msg-f:1669713797519207556&th=172c03da31b36c84&view=att&disp=safe)
-
-[Greenhouse_Soil_MetaData_06.12.2020.csv](https://mail.google.com/mail/u/0?ui=2&ik=15a6289baa&attid=0.1.1&permmsgid=msg-f:1669713797519207556&th=172c03da31b36c84&view=att&disp=safe)
-
-[Header_Descriptions_06.16.2020.xlsx](https://mail.google.com/mail/u/0?ui=2&ik=15a6289baa&attid=0.1.2&permmsgid=msg-f:1669713797519207556&th=172c03da31b36c84&view=att&disp=safe)
 
 ## External Use Case
 
