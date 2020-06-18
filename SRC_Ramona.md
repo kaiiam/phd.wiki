@@ -44,12 +44,14 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
     * TODO KAI: make sheets in `SRC Variables`
 
   * EJ Screen
+    * [ejscreen site](https://www.epa.gov/ejscreen)
+    * in [SRC Variables](https://docs.google.com/spreadsheets/d/1i0SuD0C0WkhlTJyicP-LY2ncUF03E1PjSTGQ9UPdZec/edit?ts=5e5d891b#gid=0): `Vulnerability and resilience` sheet
 
   * Census data 
     * ACS data Ken Dorsey and I all agreed to look at it to try and figure out what census vars to get, I'll help Dorsey learn some basic R to try and use the tidycensus package to explore the data.
 
     * [tidycensus](https://github.com/walkerke/tidycensus), [example](https://walker-data.com/tidycensus/articles/other-datasets.html)
-    * `SRC Variables`: `Vulnerability and resilience` sheet
+    * [SRC Variables](https://docs.google.com/spreadsheets/d/1i0SuD0C0WkhlTJyicP-LY2ncUF03E1PjSTGQ9UPdZec/edit?ts=5e5d891b#gid=0): `Vulnerability and resilience` sheet
     * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
 
   * USGS water data 
@@ -72,7 +74,7 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
 * Colorado School of Mines (CSM) 
   * Chemical concentration data
     * `Cyverse`: `/iplant/home/rwalls/ua-src-data/csm/water_chem/data`
-    * `SRC Variables`: `csm_freshwater_chemistry` sheet
+    * [SRC Variables](https://docs.google.com/spreadsheets/d/1i0SuD0C0WkhlTJyicP-LY2ncUF03E1PjSTGQ9UPdZec/edit?ts=5e5d891b#gid=0): `csm_freshwater_chemistry` sheet
   * Benthic Organismal abundance data taxa counts 
     * For now create these taxa classes in SRPDIO with a design pattern using something like `bco taxonomic inventory process` and NCBITaxon purls. If successful could later add it to BCO module. Could use Deign pattern like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
 
