@@ -260,3 +260,7 @@ Garden sites is this Priyankas data? rna seq in mine tailing and composted amend
 CSM has the invertebrate data as well.
 
 isamples internet of samples specimens needs unique resolvable identifiers. Measure lenth of fossil skeleton publish photo, data from sample can have long lifetime but they aren't connected, where was the rock from where is it now, cant currently connect derived data and images, lack of GPUIdentifiers. Shared standards: common ID, location. Mint GUID, locally indexing, connect local to global iSamples central.
+
+# 06.18
+
+[plant-trait-ontology composition pattern tsv](https://github.com/Planteome/plant-trait-ontology/blob/master/patterns/composition/composition.tsv), which is similar to the concentration of DOSDP but it uses composition instead of concentration but otherwise the axiom follows the same pattern: for example [root system cadmium content](http://purl.obolibrary.org/obo/TO_1000030)
