@@ -52,6 +52,12 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
     * `SRC Variables`: `Vulnerability and resilience` sheet
     * Can explore using terms from SDGIO but it doesn't seem to have what we need, would need to add it, I think for sake of time I'll start with adding the terms to srpdio. Ramona's OK TO MAKE IN SRPDIO for now.
 
+  * USGS water data 
+    * metal concentrations in water, for Monica separate form the garden roots. (should be same metal in maybe another material) **@Monica** is the correct?
+    * TOASK where is the cyverse path, and header info for these? 
+
+
+
 * Priyanka's data:
   * Greenhouse Plant data
     * data for plants in mine tailing with/without compost, has bulk tissue samples of plant roots, (vascular) leaves and shoots (ramona to add). for 
@@ -69,7 +75,4 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
     * `SRC Variables`: `csm_freshwater_chemistry` sheet
   * Benthic Organismal abundance data taxa counts 
     * For now create these taxa classes in SRPDIO with a design pattern using something like `bco taxonomic inventory process` and NCBITaxon purls. If successful could later add it to BCO module. Could use Deign pattern like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
-
-* USGS water data metal concentrations in water, for Monica separate form the garden roots. (should be same metal in maybe another material)
-  * TOASK where is the cyverse path, and header info for these? 
 
