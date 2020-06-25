@@ -264,3 +264,7 @@ isamples internet of samples specimens needs unique resolvable identifiers. Meas
 # 06.18
 
 [plant-trait-ontology composition pattern tsv](https://github.com/Planteome/plant-trait-ontology/blob/master/patterns/composition/composition.tsv), which is similar to the concentration of DOSDP but it uses composition instead of concentration but otherwise the axiom follows the same pattern: for example [root system cadmium content](http://purl.obolibrary.org/obo/TO_1000030)
+
+# 06.25 
+
+[CHEBI Developer Manual](https://docs.google.com/document/d/11G6SmTtQRQYFT7l9h5K0faUHiAaekcLeOweMOOTIpME/edit#heading=h.7ocxce8u265h) explains stars raiting 2 is for usersubmitted 3 is their team has currated it. 
