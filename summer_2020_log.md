@@ -272,3 +272,13 @@ isamples internet of samples specimens needs unique resolvable identifiers. Meas
 # 06.29
 
 Dooley, Damion did comparison of OBI, QUDT and OM a while back, diagrammed at bottom of https://github.com/pato-ontology/pato/issues/101
+
+trying to run CHEBI for SRPDIO got all the other ontologies imported but when I ran it with CHEBI `sudo ./run.sh make all_imports_owl` I got the following error:
+```
+Ontology IRI cannot be null
+Use the -vvv option to show the stack trace.
+Use the --help option to see usage information.
+Makefile:225: recipe for target 'imports/chebi_import.owl' failed
+make: *** [imports/chebi_import.owl] Error 1
+rm imports/to_terms_combined.txt imports/chebi_terms_combined.txt imports/pato_terms_combined.txt imports/pco_terms_combined.txt imports/bco_terms_combined.txt imports/po_terms_combined.txt imports/sdgio_terms_combined.txt imports/envo_terms_combined.txt imports/uo_terms_combined.txt imports/ro_terms_combined.txt
+```
