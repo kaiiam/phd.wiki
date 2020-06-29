@@ -282,3 +282,5 @@ Makefile:225: recipe for target 'imports/chebi_import.owl' failed
 make: *** [imports/chebi_import.owl] Error 1
 rm imports/to_terms_combined.txt imports/chebi_terms_combined.txt imports/pato_terms_combined.txt imports/pco_terms_combined.txt imports/bco_terms_combined.txt imports/po_terms_combined.txt imports/sdgio_terms_combined.txt imports/envo_terms_combined.txt imports/uo_terms_combined.txt imports/ro_terms_combined.txt
 ```
+
+Commented out all the other terms, added the list of chebi imports to the .txt file and am trying it again starting at 4:29. 
