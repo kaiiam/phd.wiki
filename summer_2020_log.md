@@ -268,3 +268,7 @@ isamples internet of samples specimens needs unique resolvable identifiers. Meas
 # 06.25 
 
 [CHEBI Developer Manual](https://docs.google.com/document/d/11G6SmTtQRQYFT7l9h5K0faUHiAaekcLeOweMOOTIpME/edit#heading=h.7ocxce8u265h) explains stars raiting 2 is for usersubmitted 3 is their team has currated it. 
+
+# 06.29
+
+Dooley, Damion did comparison of OBI, QUDT and OM a while back, diagrammed at bottom of https://github.com/pato-ontology/pato/issues/101
