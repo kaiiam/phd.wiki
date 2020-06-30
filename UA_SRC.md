@@ -78,3 +78,19 @@ Can maybe add some of the BCO relevant PMO terms. Possibly a `measure relating t
   * Benthic Organismal abundance data taxa counts 
     * For now create these taxa classes in SRPDIO with a design pattern using something like `bco taxonomic inventory process` and NCBITaxon purls. If successful could later add it to BCO module. Could use Deign pattern like Pattern similar to http://purl.obolibrary.org/obo/IDOMAL_0000428
 
+# geome 
+
+https://geome-db.org/
+
+Examples from FuTURES project: 
+
+* [template](https://github.com/futres/template) which gets uploaded to geome and contains the darwinCore data which one would specify as relevant/mandatory for a given project. People can then download this and use as the required fields to make a mapping of their dataset to these DC terms. 
+  * Meghan also sent me `FuTRES Sample Project.xlsx` which is what users can download from geome which contains the whole desired template. 
+
+* [fovt-data-mapping](https://github.com/futres/fovt-data-mapping) example projects where datasets are individually mapped to the DC and ontology terms, this should produce mapping files like the `Samples_output.csv` file Meghan sent me. 
+  * An example [script](https://github.com/futres/fovt-data-mapping/blob/master/Scripts/data_mapping_R.ipynb) where Meghan is preprocessing and mapping several datasets. steps: 1) Data cleaning, 2) Match column names to (DC) template, 3) Match traits to ontology, 4) Create long version (of dataset as dataframe), 5) Generate unique identifiers, 6) Generate new dataset (new clean dataset or dataset mapping?). 
+
+  * also see [Mapping Files directory](https://github.com/futres/fovt-data-mapping/tree/master/Mapping%20Files) has template_mapping.csv and ontology_codeBook.csv which I guess map the datasets to the DC terms and ontology terms respectively. 
+
+* [fovt (FuTURES ontology)](https://github.com/futres/fovt) has all terms needed and which gets uploaded by geome. 
+
