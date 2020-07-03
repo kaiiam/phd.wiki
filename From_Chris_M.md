@@ -1,0 +1,1 @@
+[Frazil ice issue](https://github.com/EnvironmentOntology/envo/issues/963#issuecomment-639246403) where Chris rants about equivalence classes
