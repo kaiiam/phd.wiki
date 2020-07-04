@@ -25,3 +25,30 @@ import_group:
     - id: foodon
     - id: chebi
 ```
+
+Fully version not working try launching it with less and add them later:
+
+```
+id: cdno
+title: Crop Dietary Nutrition Ontology
+github_org: Southern-Cross-Plant-Science
+repo: cdno
+import_group:
+  products:
+    - id: ro
+    - id: bfo
+    - id: pato
+    - id: obi
+    - id: uo
+    - id: envo
+```
+Add later:
+```
+    - id: po
+    - id: agro
+    - id: foodon
+    - id: chebi
+    - id: bco
+    - id: cob
+
+```
