@@ -287,7 +287,7 @@ Commented out all the other terms, added the list of chebi imports to the .txt f
 
 # 07.03
 
-Examining how to ammend an ODK makefile to add a DOSDP. Checking out the ENVO as an example, I think we'll need the following:
+Examining how to ammend an ODK makefile to add a DOSDP. Checking out the ENVO Makefile as an example, I think we'll need the following:
 
 ```
 MODS = entity_attribute_location entity_quality_location entity_attribute process_attribute chemical_concentration
@@ -295,7 +295,7 @@ ALL_MODS_OWL = $(patsubst %, modules/%.owl, $(MODS))
 ALL_MODS_CSV = $(patsubst %, modules/%.csv, $(MODS))
 ```
 
-I think that this can be added to an ODK makefile with the following: adding the list of dosdps to the `PATTERNS = ` line
+I think that this can be added to an ODK makefile with the following: adding the list of dosdps to the `PATTERNS = `  line
 
 ```
 PATTERNS = 
@@ -305,3 +305,17 @@ PATTERN_FILES = $(foreach n,$(PATTERN_ROOTS), $(n).owl)
 
 all_patterns: $(PATTERN_FILES)
 ```
+
+
+ENVO also has these lines that I think we'll need. 
+
+```
+all_modules: all_modules_owl all_modules_obo
+all_modules_owl: $(ALL_MODS_OWL)
+
+modules/%.owl: modules/%.csv patterns/%.yaml curie_map.yaml
+	dosdp-tools --table-format=csv --template=./patterns/$*.yaml --outfile=modules/$*.tmp.owl --obo-prefixes=true generate --infile=modules/$*.csv
+	$(ROBOT) annotate --input modules/$*.tmp.owl -O http://purl.obolibrary.org/obo/envo/modules/$*.owl --output modules/$*.owl && rm modules/$*.tmp.owl
+```
+
+I think that the `all_modules_owl: $(ALL_MODS_OWL)` line will produce a list from all of the entries in `MODS =` in an format like: `modules/entity_attribute_location.owl`, which I'm guessing will get compiled by the `modules/%.owl:` target? line. This line then links to the module csv, pattern yaml and curie_map.yaml needed to compile the DOSDP. 
