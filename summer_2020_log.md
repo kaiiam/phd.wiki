@@ -284,3 +284,24 @@ rm imports/to_terms_combined.txt imports/chebi_terms_combined.txt imports/pato_t
 ```
 
 Commented out all the other terms, added the list of chebi imports to the .txt file and am trying it again starting at 4:29. 
+
+# 07.03
+
+Examining how to ammend an ODK makefile to add a DOSDP. Checking out the ENVO as an example, I think we'll need the following:
+
+```
+MODS = entity_attribute_location entity_quality_location entity_attribute process_attribute chemical_concentration
+ALL_MODS_OWL = $(patsubst %, modules/%.owl, $(MODS))
+ALL_MODS_CSV = $(patsubst %, modules/%.csv, $(MODS))
+```
+
+I think that this can be added to an ODK makefile with the following: adding the list of dosdps to the `PATTERNS = ` line
+
+```
+PATTERNS = 
+
+PATTERN_ROOTS = $(patsubst %, $(PATTERNDIR)/%, $(PATTERNS))
+PATTERN_FILES = $(foreach n,$(PATTERN_ROOTS), $(n).owl)
+
+all_patterns: $(PATTERN_FILES)
+```
