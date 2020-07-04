@@ -44,11 +44,10 @@ import_group:
 ```
 Add later:
 ```
+    - id: bco
     - id: po
     - id: agro
     - id: foodon
     - id: chebi
-    - id: bco
     - id: cob
-
 ```
