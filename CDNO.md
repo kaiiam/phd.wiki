@@ -51,3 +51,26 @@ Add later:
     - id: cob ?
     - id: bco ?
 ```
+
+```
+####
+NEXT STEPS:
+ 0. Examine target/cdno and check it meets your expectations. If not blow it away and start again
+ 1. Go to: https://github.com/new
+ 2. The owner MUST be Southern-Cross-Plant-Science. The Repository name MUST be cdno
+ 3. Do not initialize with a README (you already have one)
+ 4. Click Create
+ 5. See the section under '…or push an existing repository from the command line'
+    E.g.:
+cd target/cdno
+git remote add origin git\@github.com:Southern-Cross-Plant-Science/cdno.git
+git push -u origin master
+
+BE BOLD: you can always delete your repo and start again
+
+
+FINAL STEPS:
+Folow your customized instructions here:
+
+    https://github.com/Southern-Cross-Plant-Science/cdno/blob/master/src/ontology/README-editors.md
+```
