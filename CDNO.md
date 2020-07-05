@@ -45,10 +45,10 @@ import_group:
 ```
 Add later:
 ```
-    - id: po
-    - id: agro
-    - id: foodon
-    - id: chebi
+    - id: po DONE
+    - id: agro DONE
+    - id: foodon DONE
+    - id: chebi ???
     - id: cob ?
     - id: bco ?
 ```
