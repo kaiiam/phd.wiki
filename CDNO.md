@@ -2,6 +2,7 @@
 
 [CDNO Meeting Agenda and Notes](https://docs.google.com/document/d/1zwAtfmENTzAkD8J914sIkneoEIBb58ljfIGlJi8d3n4/edit?disco=AAAAJvwf0_U&ts=5efe1268&usp_dm=false)
 
+[cdno github repo](https://github.com/Southern-Cross-Plant-Science/cdno)
 
 `project.yaml`
 
