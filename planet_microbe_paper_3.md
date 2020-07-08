@@ -271,3 +271,19 @@ has section on Motility where talk about how Motility might enable bacteria to a
 //It would be cool to cite something from this for the intro maybe: **On a global scale, cycling of nutrients also affects the concentration of atmospheric carbon dioxide. Because of their capacity for rapid growth, marine microorganisms are a major component of global nutrient cycles. Understanding what controls their distributions and their diverse suite of nutrient transformations is a major challenge facing contemporary biological oceanographers. ** (Arrigo 2005) also talks about and cites info on the long standing question of the redfield ratio, microbial metabolism affecting it cites marcel krypers :(. Could cite if I want to try and dig in on the redfield ratio question. 
 
 https://www.nature.com/articles/nrmicro1762 and https://www.nature.com/articles/nrmicro1749
+
+
+# Papers on Bacterial traits
+
+IJSEM db
+https://figshare.com/articles/International_Journal_of_Systematic_and_Evolutionary_Microbiology_IJSEM_phenotypic_database/4272392
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5541158/
+
+A synthesis of bacterial and archaeal phenotypic trait data
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7275036/
+
+BacDive
+https://academic.oup.com/nar/article/47/D1/D631/5106998
+
+Traitar
+https://msystems.asm.org/content/1/6/e00101-16
