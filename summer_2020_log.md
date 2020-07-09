@@ -347,3 +347,15 @@ see the config file(s)
 
 
 Example of data-preprocessing for the pipeline https://github.com/biocodellc/ppo-data-pipeline/blob/master/projects/npn/phenophase_descriptions.csv where they map the csv columns to ontology terms. I think this is what I need and was asking for. The Above files are more to do the rules for reasoning, setting up the whole ontology framework using an instance of a BCO observing process, attaching properties to it like lat long, then links to other classes or how they connect together. Whereas the proprocessing is the straight mapping between csv columns and ontology terms. 
+
+## Meeting with Ramona
+
+Add something like [ppo-data preprocessing csv](https://github.com/biocodellc/ppo-data-pipeline/blob/master/projects/npn/phenophase_descriptions.csv) to [ UA-SRC-data/data_loaders](https://github.com/UA-SRC-data/data_loaders) perhaps to one of the `variables.csv` files ask Ken. 
+
+[owltools](https://github.com/owlcollab/owltools/wiki/Command-Line-Examples) command line examples, but owltools is depricated in favor of ROBOT so use [robot merge](https://robot.obolibrary.org/merge) instead.
+
+CDNO nutritional framework, use a ROBOT template (see ENVO:[ebi_biomes](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/modules/ebi_biomes.csv) as example) that have columns for `is a` and `derives from` relationships. We might want to make an r/python script or office macro which pre-composes definitions based on the rows of the csv (like a dosdp would) to feed in as input to the ROBOT template. Then we can seperately make a subset that is in SKOK? Where we use SPARQL to turn the `is a` and `derives from` relationships into skos: broader or narrower? In order to haave Graham's desired hierarically structured controlled vocabulary. 
+
+Finally for the "wheat grain" terms, we could tentatively make a DOSDP which uses a derives from relationship between an NCBITaxon term and a PO term. 
+
+Make SRPDIO/ENVO concentration of x in environmental material terms, to help have those higher level terms for the reasoner to build a hierarchy under. 
