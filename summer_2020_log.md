@@ -319,3 +319,29 @@ modules/%.owl: modules/%.csv patterns/%.yaml curie_map.yaml
 ```
 
 I think that the `all_modules_owl: $(ALL_MODS_OWL)` line will produce a list from all of the entries in `MODS =` in an format like: `modules/entity_attribute_location.owl`, which I'm guessing will get compiled by the `modules/%.owl:` target? line. This line then links to the module csv, pattern yaml and curie_map.yaml needed to compile the DOSDP. 
+
+# 07.09
+
+Meeting with John deck: 
+
+https://github.com/biocodellc/ontology-data-pipeline Fork the ppo-data-pipeline 
+
+see the config file 
+
+`entity.csv` has the OWL classes (from OBO) that we need. curley braces {} will look up label in the ontology, could also put the OBO purl 
+
+`excludedtypes`: to exclue some when reasoning
+
+`mapping.csv` list of incoming columns, DarwinCore iris (which becomes a dataproperty), entity alias which links back to a class in entity.csv  
+
+
+`relations.csv` declres how clsses are related to one another, drives how the dataproperties are mapped to the entities and clsases but how the relations are built. 
+
+`ppo.owl`, the application ontology
+
+`rules.csv` stuff like lat/long has to be float etc validation logic. 
+
+`reasoner.conf`: options about the type of reasoning you use 
+
+
+Example of data-preprocessing for the pipeline https://github.com/biocodellc/ppo-data-pipeline/blob/master/projects/npn/phenophase_descriptions.csv where they map the csv columns to ontology terms. I think this is what I need and was asking for. The Above files are more to do the rules for reasoning, setting up the whole ontology framework using an instance of a BCO observing process, attaching properties to it like lat long, then links to other classes or how they connect together. Whereas the proprocessing is the straight mapping between csv columns and ontology terms. 
