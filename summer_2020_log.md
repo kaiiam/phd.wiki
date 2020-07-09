@@ -322,11 +322,13 @@ I think that the `all_modules_owl: $(ALL_MODS_OWL)` line will produce a list fro
 
 # 07.09
 
-Meeting with John deck: 
+From Matt S: http://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/ seminar series on microbial omics. 
+
+## Meeting with John deck: 
 
 https://github.com/biocodellc/ontology-data-pipeline Fork the ppo-data-pipeline 
 
-see the config file 
+see the config file(s) 
 
 `entity.csv` has the OWL classes (from OBO) that we need. curley braces {} will look up label in the ontology, could also put the OBO purl 
 
