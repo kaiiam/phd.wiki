@@ -364,3 +364,4 @@ Make SRPDIO/ENVO concentration of x in environmental material terms, to help hav
 
 https://esip-bds.qiqochat.com/breakout/0/uiuqaDDXLRRZAMlbtlTQsygZA
 
+[ESIP SUMMER MEETING Homepage Qiquochat](https://esipsummermeeting.qiqochat.com/), [ESIP figshare submit](https://esip.figshare.com/submit)
