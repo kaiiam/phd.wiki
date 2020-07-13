@@ -359,3 +359,8 @@ CDNO nutritional framework, use a ROBOT template (see ENVO:[ebi_biomes](https://
 Finally for the "wheat grain" terms, we could tentatively make a DOSDP which uses a derives from relationship between an NCBITaxon term and a PO term. 
 
 Make SRPDIO/ENVO concentration of x in environmental material terms, to help have those higher level terms for the reasoner to build a hierarchy under. 
+
+# 07.13
+
+https://esip-bds.qiqochat.com/breakout/0/uiuqaDDXLRRZAMlbtlTQsygZA
+
