@@ -8,6 +8,10 @@
 
 **Pass:** Earth111
 
+
+[SM20 Staff & Community Fellow Breakout Assignments](https://docs.google.com/spreadsheets/d/1ATl1lRlC3L4Px32WSA7BKW9HpsRruZYL60TaZ-U9zH0/edit#gid=1190381363)
+
+
 # Schema.org
 
 [ESIP - 2019 Schema.org Cluster Meeting Notes](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit)
