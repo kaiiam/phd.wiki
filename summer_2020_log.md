@@ -369,3 +369,4 @@ https://esip-bds.qiqochat.com/breakout/0/uiuqaDDXLRRZAMlbtlTQsygZA
 # 07.17
 
 https://scicrunch.org/resources RRIDs - identifiers for classes of instruments from Ted Habberman
+Also form ted check out the UD units which is the NetCDF units converstion toolkit. 
