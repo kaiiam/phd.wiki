@@ -4,11 +4,11 @@
 
 * COVID KG https://github.com/Knowledge-Graph-Hub/kg-covid-19 
 
- - https://douroucouli.wordpress.com/2019/07/11/proposed-strategy-for-semantics-in-rdf-and-property-graphs/
- - https://douroucouli.wordpress.com/2019/03/14/biological-knowledge-graph-modeling-design-patterns/
- - https://douroucouli.wordpress.com/category/knowledge-graphs/
- - https://github.com/cmungall/owlstar
- - https://kgx.readthedocs.io/
+- https://douroucouli.wordpress.com/2019/07/11/proposed-strategy-for-semantics-in-rdf-and-property-graphs/
+- https://douroucouli.wordpress.com/2019/03/14/biological-knowledge-graph-modeling-design-patterns/
+- https://douroucouli.wordpress.com/category/knowledge-graphs/
+- https://github.com/cmungall/owlstar
+- https://kgx.readthedocs.io/
 
 * An Email regarding OBO chemistry:
 
