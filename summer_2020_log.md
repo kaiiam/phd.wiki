@@ -377,7 +377,7 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * Nucleic Acids Research (NAR)
 
-* BMC Bioinformatics ?
+* BMC Bioinformatics ? some other BMC? https://www.biomedcentral.com/? something concerning standards as advised by http://www.standardsingenomics.org/  `Publication of Standards in Genomic Sciences has been transferred to a new publisher, BioMed Central on behalf of the Genomic Standards Consortium. All submissions to the journal should now be made directly through the new BioMed Central Standards in Genomic Sciences site.`
 
 * ISME???
 
@@ -387,4 +387,16 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * PLoS One? 
 
-* J Biomed Semantics ??
+* PLoS Computational Biology ??
+
+* Bioinformatics ?
+
+* Peer J?
+
+* gigascience (Bonnie's fav)
+
+* Genome Research ? 
+
+* Journal Biomed Semantics ??
+
+* Journal of Biomedical Informatics ????
