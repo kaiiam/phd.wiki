@@ -370,3 +370,21 @@ https://esip-bds.qiqochat.com/breakout/0/uiuqaDDXLRRZAMlbtlTQsygZA
 
 https://scicrunch.org/resources RRIDs - identifiers for classes of instruments from Ted Habberman
 Also form ted check out the UD units which is the NetCDF units converstion toolkit. 
+
+# 07.21
+
+Ramona says to complie list of potential journals for the reveiew paper to help structure the conclusion:
+
+* Nucleic Acids Research (NAR)
+
+* BMC Bioinformatics ?
+
+* ISME???
+
+* Frontiers in Genetics? some othe Frontiers? 
+
+* F1000 ?
+
+* PLoS One? 
+
+* J Biomed Semantics ??
