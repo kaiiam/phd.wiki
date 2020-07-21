@@ -397,6 +397,8 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * Genome Research ? 
 
+* Genome Biology ?
+
 * Journal Biomed Semantics ??
 
 * Journal of Biomedical Informatics ????
