@@ -425,3 +425,6 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 * F1000 [guidelines](https://f1000research.com/for-authors/article-guidelines) `Reviews should provide a balanced and comprehensive overview of the latest discoveries in a particular field. Note that Faculty Reviews are by invitation only.`
 
 * elife reviews are invitation only 
+
+# 07.22
+
