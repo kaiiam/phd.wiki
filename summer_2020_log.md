@@ -377,25 +377,27 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * Nucleic Acids Research (NAR)
 
+* Frontiers in Genetics 
+
+* F1000
+
 * BMC Bioinformatics ? some other BMC? https://www.biomedcentral.com/? something concerning standards as advised by http://www.standardsingenomics.org/  `Publication of Standards in Genomic Sciences has been transferred to a new publisher, BioMed Central on behalf of the Genomic Standards Consortium. All submissions to the journal should now be made directly through the new BioMed Central Standards in Genomic Sciences site.`
 
-* ISME???
+* BMC Biology? 
 
-* Frontiers in Genetics? some othe Frontiers? 
+* PLoS One? has `Collection Reviews` but I'm unclear what they mean by collection. 
 
-* F1000 ?
+* Plos Biology has [Meta-Research Articles](https://journals.plos.org/plosbiology/s/what-we-publish) `Themes include, but are not limited to, transparency, established and novel methodological standards, sources of bias (conflicts of interest, selection, inflation, funding, etc.), data sharing, evaluation metrics, assessment, reward, and funding structures.` have to check furthur into this. 
 
-* PLoS One? 
+* PLoS Computational Biology has a [Reviews section](https://journals.plos.org/ploscompbiol/s/other-article-types) maybe relevant? 
 
-* PLoS Computational Biology ??
+* Bioinformatics has [reviews](https://academic.oup.com/bioinformatics/pages/instructions_for_authors) but: `Reviews (3-8 pages): Most review papers are commissioned, although the editors welcome suggestions from prospective authors who should in the first instance submit a draft or abstract/summary no longer than a page.`
 
-* Bioinformatics ?
+* Peer J has a [Literature Review](https://peerj.com/about/author-instructions/#literature-review-sections)
 
-* Peer J?
+* gigascience (Bonnie's fav) has a [review](https://academic.oup.com/gigascience/pages/review) section: `GigaScience has long supported efforts promoting the use of reporting guidelines (see more in our editorial, FAIRsharing recommendations, and our Editorial Policies and Reporting Standards page). For more detailed information on the Editorial Policies and reporting standards we follow see the policies pages of Oxford University Press and GigaScience.` Might make sense. 
 
-* gigascience (Bonnie's fav)
-
-* Genome Research ? 
+* Genome Research Looks like it does reviews but none of the topics they are interested in are super relevant.  
 
 * Genome Biology ?
 
