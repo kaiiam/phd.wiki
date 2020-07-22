@@ -23,3 +23,9 @@
 [Semantic Harmonization Running Meeting notes](https://docs.google.com/document/d/1IFA6AsCdxESh9mZB5W1bZ_vARFkF3OvnL-KgdGNcp60/edit?pli=1#)
 
 [SWEET/ENVO paper](https://docs.google.com/document/d/1kgSK-MAvGsahsCDqHZr59JH6NGZk5rA2HPBF8KSlTmQ/edit?pli=1#)
+
+
+### Drafting guidelines for vocabulary selection by data curators and repositories
+
+[main session notes](https://qiqochat.com/breakout/13/GSlBQqAfUSqebTadpHLwUFOBy)
+[Synthesize the crowdsourced material](https://docs.google.com/document/d/1wWwcuVeVO3EB9v5B6zwuYXTwtsaPL7xrkZJbgJtrG_U/edit?ts=5f173df8)
