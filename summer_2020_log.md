@@ -382,6 +382,8 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * PLoS Computational Biology has a [Reviews section](https://journals.plos.org/ploscompbiol/s/other-article-types) maybe relevant? `Reviews reflect rapidly advancing or topical areas in computational biology research that are of broad interest to the entire biology community and have not been covered significantly by other journals. A review should aim for 3000-6000 words and two or three figures or other display items. A review should not be a mere summary of the field; it should be a critique with new points of view which are supported by existing literature from a variety of authors.` IF: 4.38
 
+* BMC environmental microbiome [review](https://environmentalmicrobiome.biomedcentral.com/submission-guidelines/preparing-your-manuscript/review) `Reviews are summaries of recent insights in Environmental Microbiome. Key aims of reviews are to provide systematic and substantial coverage of mature subjects, evaluations of progress in specified areas, and/or critical assessments of emerging technologies.` As advised by http://www.standardsingenomics.org/  `Publication of Standards in Genomic Sciences has been transferred to a new publisher, BioMed Central on behalf of the Genomic Standards Consortium. All submissions to the journal should now be made directly through the new BioMed Central Standards in Genomic Sciences site.` Standards in Genomic Sciences redirects back to [BMC environmental microbiome](https://environmentalmicrobiome.biomedcentral.com/) NO IF. 
+
 
 
 **Be cool but would have to request it**
@@ -410,7 +412,6 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * Peer J has a [Literature Review](https://peerj.com/about/author-instructions/#literature-review-sections) Doesn't give a ton of context about scope. IF: 2.34
 
-* BMC environmental microbiome [review](https://environmentalmicrobiome.biomedcentral.com/submission-guidelines/preparing-your-manuscript/review) `Reviews are summaries of recent insights in Environmental Microbiome. Key aims of reviews are to provide systematic and substantial coverage of mature subjects, evaluations of progress in specified areas, and/or critical assessments of emerging technologies.` As advised by http://www.standardsingenomics.org/  `Publication of Standards in Genomic Sciences has been transferred to a new publisher, BioMed Central on behalf of the Genomic Standards Consortium. All submissions to the journal should now be made directly through the new BioMed Central Standards in Genomic Sciences site.` Standards in Genomic Sciences redirects back to [BMC environmental microbiome](https://environmentalmicrobiome.biomedcentral.com/) NO IF. 
 
 * BMC microbiome [Review](https://microbiomejournal.biomedcentral.com/submission-guidelines/preparing-your-manuscript/review) `Reviews are summaries of recent insights in specific research areas within the scope of Microbiome. Key aims of reviews are to provide systematic and substantial coverage of mature subjects, evaluations of progress in specified areas, and/or critical assessments of emerging technologies.` [aims](https://microbiomejournal.biomedcentral.com/submission-guidelines/aims-and-scope) NO IF. 
 
