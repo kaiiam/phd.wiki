@@ -383,7 +383,11 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * BMC Bioinformatics ? some other BMC? https://www.biomedcentral.com/? something concerning standards as advised by http://www.standardsingenomics.org/  `Publication of Standards in Genomic Sciences has been transferred to a new publisher, BioMed Central on behalf of the Genomic Standards Consortium. All submissions to the journal should now be made directly through the new BioMed Central Standards in Genomic Sciences site.`
 
-* BMC Biology? 
+* BMC Biology [aims](https://bmcbiol.biomedcentral.com/submission-guidelines/aims-and-scope) does reviews can't find more info. 
+
+* BMC microbiome [Review](https://microbiomejournal.biomedcentral.com/submission-guidelines/preparing-your-manuscript/review) ``Reviews are summaries of recent insights in specific research areas within the scope of Microbiome.
+
+Key aims of reviews are to provide systematic and substantial coverage of mature subjects, evaluations of progress in specified areas, and/or critical assessments of emerging technologies.``
 
 * PLoS One? has `Collection Reviews` but I'm unclear what they mean by collection. 
 
@@ -397,10 +401,6 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * gigascience (Bonnie's fav) has a [review](https://academic.oup.com/gigascience/pages/review) section: `GigaScience has long supported efforts promoting the use of reporting guidelines (see more in our editorial, FAIRsharing recommendations, and our Editorial Policies and Reporting Standards page). For more detailed information on the Editorial Policies and reporting standards we follow see the policies pages of Oxford University Press and GigaScience.` Might make sense. 
 
-* Genome Research Looks like it does reviews but none of the topics they are interested in are super relevant.  
+* Genome Research [Looks like it does reviews but none of the topics they are interested in are super relevant](https://genome.cshlp.org/site/misc/about.xhtml).  
 
-* Genome Biology ?
-
-* Journal Biomed Semantics ??
-
-* Journal of Biomedical Informatics ????
+* Genome Biology [aim and scope](https://genomebiology.biomedcentral.com/submission-guidelines/aims-and-scope) page says they do reviews:  `Areas covered include, but are not limited to: sequence analysis; bioinformatics; insights into molecular, cellular and organismal biology; functional genomics; epigenomics; population genomics; proteomics; comparative biology and evolution; systems and network biology; genome editing and engineering; genomics of disease; and clinical genomics.`
