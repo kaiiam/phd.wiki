@@ -29,3 +29,6 @@
 
 [main session notes](https://qiqochat.com/breakout/13/GSlBQqAfUSqebTadpHLwUFOBy)
 [Synthesize the crowdsourced material](https://docs.google.com/document/d/1wWwcuVeVO3EB9v5B6zwuYXTwtsaPL7xrkZJbgJtrG_U/edit?ts=5f173df8)
+[Plenary: Proliferation of Vocabularies in Solid Earth, Space and Environmental sciences: Which one should I use and which ones can I trust?](https://qiqochat.com/breakout/0/GSlBQqAfUSqebTadpHLwUFOBy)
+
+
