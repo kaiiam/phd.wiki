@@ -426,5 +426,13 @@ Ramona says to complie list of potential journals for the reveiew paper to help 
 
 * elife reviews are invitation only 
 
-# 07.22
+# 07.23
+
+**Meeting with Chris and Stilian on Fairprotax**
+
+http://obofoundry.org/ontology/micro
+https://www.ebi.ac.uk/ols/ontologies/micro
+https://msphere.asm.org/content/2/4/e00237-17
+https://www.nature.com/articles/s41597-020-0497-4
+https://www.rhea-db.org/
 
