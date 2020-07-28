@@ -1,30 +1,64 @@
 **[Ontologies in Support of Metagenomic Annotation and Analysis a Review](https://docs.google.com/document/d/11fXSjUFg5ZxrEn9KyAR5m-68jNXdBfhOrinfbMD9iMg/edit?ts=5f16218d#)**
 
-### Potential new citations:
+# Potential new citations:
+
+**YES**
+
+[The Global Genome Biodiversity Network (GGBN) Data Standard specification](https://academic.oup.com/database/article/doi/10.1093/database/baw125/2630516) Ramona mentioned this in a comment and I should prob include GGBN. 
+
+[The Genomes OnLine Database (GOLD) v.5: a metadata management system based on a four level (meta)genome project classification](https://academic.oup.com/nar/article/43/D1/D1099/2439522) definitely should cite this poster claiming GOLD5 to be mixs compliant cites this. `GOLD is fully compliant with the GSC's MIxS standards in capturing metadata and provides a platform to query projects based on various metadata features.`
 
 [Sequencing data discovery with MetaSeek](https://academic.oup.com/bioinformatics/article/35/22/4857/5521620) Should probably add this. 
+
+[Toward richer metadata for microbial sequences: replacing strain-level NCBI taxonomy taxids with BioProject, BioSample and Assembly records](https://link.springer.com/article/10.4056/sigs.4851102) `In January 2014, NCBI will cease assigning strain-level taxids. Instead, submitters are encouraged provide strain information and rich metadata with their submission to the sequence database, BioProject and BioSample.` Might help to answer the questions of how NCBITaxon is used now in response to one of Chris' comments. 
+
+
+
+
+**MAYBE**
+
+[The Microbial Antarctic Resource System: Integrating discoverability and preservation of environmentally-annotated microbial 'omics data](https://doi.org/10.3897/biss.3.37499), [mars site](http://mars.biodiversity.aq/) Follows MiMarks template maybe worth mentioning?
+
+
+[Meta-omics data and collection objects (MOD-CO): a conceptual schema and data model for processing sample data in meta-omics research](https://academic.oup.com/database/article/doi/10.1093/database/baz002/5303972#130222282) FOG and Pelin on this, seems relevant (maybe more for paper2? or maybe for this...). 
 
 [Standardized Metadata for Human Pathogen/Vector Genomic Sequences](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0099979)
 
 [Training Biomedical Researchers in Metadata with a MIBBI-Based Ontology](https://link.springer.com/chapter/10.1007/978-3-030-36599-8_3) `generic lightweight ontology based on the Minimum Information for Biological and Biomedical Investigations (MIBBI) standard`
 
+
+[Clarifying Concepts and Terms in Biodiversity Informatics](https://link.springer.com/article/10.4056/sigs.3907833)2013 ramona and john
+
+[Genomes OnLineDatabase (GOLD) v.5: an improved metadata management system based on a four level (meta)genome project classification](https://www.researchgate.net/profile/Alex_Thomas26/publication/276267769_Genomes_OnLine_Database_GOLD_v5_an_improved_metadata_management_system_based_on_a_four_level_metagenome_project_classification/links/5553799108ae6943a86f2a74/Genomes-OnLine-Database-GOLD-v5-an-improved-metadata-management-system-based-on-a-four-level-metagenome-project-classification.pdf) poster so might not be able to cite, but it claims `GOLD is fully compliant with the Genomic Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS) standards` (see Reddy, T. B. K. et al.The Genomes OnLineDatabase (GOLD) v.5: a metadata management system based on a four level (meta)genome project classification. Nucleic Acids Res.1–6 (2014)) 
+
+**??** 
+
 [Measures for interoperability of phenotypic data: minimum information requirements and formatting](https://link.springer.com/article/10.1186/s13007-016-0144-4) `Minimum Information About a Plant Phenotyping Experiment (MIAPPE)` like MIxS maybe mention?
 
 
-
-### Minimum Information about ... papers:
+## Minimum Information about ... papers:
 
 [Minimum Information about an Uncultivated Virus Genome (MIUViG)](https://www.nature.com/articles/nbt.4306)
 
+[Minimum Information about a Biosynthetic Gene cluster](https://www.nature.com/articles/nchembio.1890)
 
 ## maybe more about biodiversity/BCO:
 
 [PlutoF: Biodiversity data management platform forthe complete data lifecycle](https://search.proquest.com/openview/c50dec07e818055a22e248f16a69eb45/1?pq-origsite=gscholar&cbl=2049297)
 
-### TDWG abstracts:
+### TDWG/Similar abstracts:
+
+[Ecobiomics: Environmental metagenomic biomonitoring](https://biss.pensoft.net/article/38439/) **Maybe try to follow up on this for the review paper??**
 
 [The Earth Microbiome Project: Planetary-scale systems ecology.](https://mbgocs.mobot.org/index.php/tdwg/2013/paper/view/465)
 
 [Linking Biodiversity Data with the Biological Collections Ontology](https://mbgocs.mobot.org/index.php/tdwg/2013/paper/view/501/0) Ramona
 
 [Standards-based management of specimen-derived DNA sequences](https://mbgocs.mobot.org/index.php/tdwg/2014/paper/view/621/0) SeqDB
+
+[Genomic Biodiversity Working Interest Group (GBWG)](https://mbgocs.mobot.org/index.php/tdwg/2013/paper/view/311/0) John Deck
+
+[Genomic Biodiversity Working Interest Group (GBWG) Meeting](https://192.104.39.235/index.php/tdwg/2014/paper/view/598) John Deck
+
+[Using the Biological Collections Ontology to Advance Biodiversity Science](https://mbgocs.mobot.org/index.php/tdwg/2014/paper/view/688) Ramona
+
