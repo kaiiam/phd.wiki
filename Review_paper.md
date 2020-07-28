@@ -14,7 +14,7 @@
 
 [Toward richer metadata for microbial sequences: replacing strain-level NCBI taxonomy taxids with BioProject, BioSample and Assembly records](https://link.springer.com/article/10.4056/sigs.4851102) `In January 2014, NCBI will cease assigning strain-level taxids. Instead, submitters are encouraged provide strain information and rich metadata with their submission to the sequence database, BioProject and BioSample.` Might help to answer the questions of how NCBITaxon is used now in response to one of Chris' comments. 
 
-
+[Microbiome Database (MDB)](https://db.cngb.org/microbiome/) Chinese equivalent to EBI MGnify, they are using the GOLD vocab to organize their terms, and the NCBITaxon for phylogeny. I think I should probably mention this in a sentence after EBI MGnify. 
 
 
 **MAYBE**
