@@ -2,7 +2,9 @@
 
 # Potential new citations:
 
-**YES**
+**Probably YES**
+
+[COVID-19 pandemic reveals the peril of ignoring metadata standards](https://www.nature.com/articles/s41597-020-0524-5), should mention this in the intro. 
 
 [The Global Genome Biodiversity Network (GGBN) Data Standard specification](https://academic.oup.com/database/article/doi/10.1093/database/baw125/2630516) Ramona mentioned this in a comment and I should prob include GGBN. 
 
@@ -19,6 +21,14 @@
 
 [The Microbial Antarctic Resource System: Integrating discoverability and preservation of environmentally-annotated microbial 'omics data](https://doi.org/10.3897/biss.3.37499), [mars site](http://mars.biodiversity.aq/) Follows MiMarks template maybe worth mentioning?
 
+[Using MIxS: An Implementation Report from Two Metagenomic Information Systems](https://biss.pensoft.net/articles.php?id=20637) talks about EMPO/ENVO `EMP ontology (EMPO), that captures the primary axes along which microbial communities tend to be structured (host-associated or not, saline or not). EMPO is an application ontology, with a formally defined W3C Web Ontology Language (OWL) document mapping to existing ontologies, enabling reuse by the microbial ecology community.` Could be some fuel to talk about their issues, Also talks about Ecobiomics, should maybe include this?
+
+[SeqDB: Biological Collection Management with Integrated DNA Sequence Tracking](https://biss.pensoft.net/articles.php?id=20608)`SeqDB tracks sampling metadata, DNA extractions, and library preparation workflow ... SeqDB implements ... the Genome Standards Consortium (GSC) Minimum Information about any (X) Sequences (MIxS) specification`
+
+[Ecobiomics: Environmental metagenomic biomonitoring](https://biss.pensoft.net/article/38439/) **Maybe try to follow up on this for the review paper??**
+
+[Qiita: rapid, web-enabled microbiome meta-analysis](https://www.nature.com/articles/s41592-018-0141-9) `[QITTA]... requires that new studies include a description of the work; relevant publications; collection and processing parameters for each sample; and relevant covariates, based on the MIxS standards.`
+
 
 [Meta-omics data and collection objects (MOD-CO): a conceptual schema and data model for processing sample data in meta-omics research](https://academic.oup.com/database/article/doi/10.1093/database/baz002/5303972#130222282) FOG and Pelin on this, seems relevant (maybe more for paper2? or maybe for this...). 
 
@@ -27,13 +37,16 @@
 [Training Biomedical Researchers in Metadata with a MIBBI-Based Ontology](https://link.springer.com/chapter/10.1007/978-3-030-36599-8_3) `generic lightweight ontology based on the Minimum Information for Biological and Biomedical Investigations (MIBBI) standard`
 
 
+
+
 [Clarifying Concepts and Terms in Biodiversity Informatics](https://link.springer.com/article/10.4056/sigs.3907833)2013 ramona and john
 
-[Genomes OnLineDatabase (GOLD) v.5: an improved metadata management system based on a four level (meta)genome project classification](https://www.researchgate.net/profile/Alex_Thomas26/publication/276267769_Genomes_OnLine_Database_GOLD_v5_an_improved_metadata_management_system_based_on_a_four_level_metagenome_project_classification/links/5553799108ae6943a86f2a74/Genomes-OnLine-Database-GOLD-v5-an-improved-metadata-management-system-based-on-a-four-level-metagenome-project-classification.pdf) poster so might not be able to cite, but it claims `GOLD is fully compliant with the Genomic Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS) standards` (see Reddy, T. B. K. et al.The Genomes OnLineDatabase (GOLD) v.5: a metadata management system based on a four level (meta)genome project classification. Nucleic Acids Res.1–6 (2014)) 
 
-**??** 
+**Things I'm unsure if we would want to mention** 
 
 [Measures for interoperability of phenotypic data: minimum information requirements and formatting](https://link.springer.com/article/10.1186/s13007-016-0144-4) `Minimum Information About a Plant Phenotyping Experiment (MIAPPE)` like MIxS maybe mention?
+
+[MIxS-Cryo:  Defining  a  minimum  information  standard  for  sequence data from the cryosphere](https://pdfs.semanticscholar.org/b30b/c0564a52d2f7ec89760c262f52a4fd0119d1.pdf#page=54) from Jose's thesis. Not published but should we mention it and cite the thesis?
 
 
 ## Minimum Information about ... papers:
@@ -42,13 +55,15 @@
 
 [Minimum Information about a Biosynthetic Gene cluster](https://www.nature.com/articles/nchembio.1890)
 
+[Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea](https://www.nature.com/articles/nbt.3893?report=reader)
+
 ## maybe more about biodiversity/BCO:
 
 [PlutoF: Biodiversity data management platform forthe complete data lifecycle](https://search.proquest.com/openview/c50dec07e818055a22e248f16a69eb45/1?pq-origsite=gscholar&cbl=2049297)
 
 ### TDWG/Similar abstracts:
 
-[Ecobiomics: Environmental metagenomic biomonitoring](https://biss.pensoft.net/article/38439/) **Maybe try to follow up on this for the review paper??**
+
 
 [The Earth Microbiome Project: Planetary-scale systems ecology.](https://mbgocs.mobot.org/index.php/tdwg/2013/paper/view/465)
 
@@ -62,3 +77,7 @@
 
 [Using the Biological Collections Ontology to Advance Biodiversity Science](https://mbgocs.mobot.org/index.php/tdwg/2014/paper/view/688) Ramona
 
+[Metadata Standards for Genomic Sequence Data: Past and Future of MIxS Standards Family](https://biss.pensoft.net/articles.php?id=20423) Pelin 2017 probably not super necessary to cite or is it? `While broadly accepted and used by the microbial (ecology) research community, MIxS has several shortcomings, as well as areas that require further development. The GSC is committed to engaging domain experts, in order to: (i) expand coverage and breadth to accommodate new data types and emerging technologies, (ii) maximize usability, (iii) expedite further evolution according to community needs, and (iv) automatize update of MIxS.` So maybe some material here?
+
+
+[Genomes OnLineDatabase (GOLD) v.5: an improved metadata management system based on a four level (meta)genome project classification](https://www.researchgate.net/profile/Alex_Thomas26/publication/276267769_Genomes_OnLine_Database_GOLD_v5_an_improved_metadata_management_system_based_on_a_four_level_metagenome_project_classification/links/5553799108ae6943a86f2a74/Genomes-OnLine-Database-GOLD-v5-an-improved-metadata-management-system-based-on-a-four-level-metagenome-project-classification.pdf) poster so might not be able to cite, but it claims `GOLD is fully compliant with the Genomic Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS) standards` (see Reddy, T. B. K. et al.The Genomes OnLineDatabase (GOLD) v.5: a metadata management system based on a four level (meta)genome project classification. Nucleic Acids Res.1–6 (2014)) 
