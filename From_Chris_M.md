@@ -22,3 +22,14 @@ Confusing article here but sort of covers it https://en.wikipedia.org/wiki/Metac
 > For example, in RDF you define a class using: ``:class rdf:type owl:Class .``
 
 Correct, but of course this disappears at the OWL-DL level
+
+
+* SSSOM
+
+Comments welcome on this proposed standard format for ontology mappings: https://github.com/OBOFoundry/SSSOM
+
+This provides a standard TSV and RDF/OWL rendering for mappings. We also have some incredibly rudimentary python tooling (https://sssom-py.readthedocs.io/) and I would like to have robot support (https://github.com/ontodev/robot/issues/312)
+
+I know mappings are not always a priority for us in OBO, we strive for orthogonality, so no need for "mappings" or equivalence pairs between named classes, when we live entirely in the OBO universe. But mappings are incredibly important for broader adoption of ontologies. We don't do a very good job in OBO of providing accurate, complete mappings with provenance and clear semantics, and this is to our detriment. (as someone partially responsible for "xref" I bear much of the blame here)
+
+Also this is a good opportunity to bring semantic standards and to generalize OBO principles to what is often acknowledged to be one of the most painful and ubiquitous problems in bioinformatics.
