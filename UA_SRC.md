@@ -10,6 +10,8 @@
 
 [Gardenroots drive folder](https://drive.google.com/drive/folders/1aMC0huZhXwEGGNJtBPMyni840OSCLdxg)
 
+[Garden roots produce classification drive sheet](https://docs.google.com/spreadsheets/d/1D01empj3hGPB5jaU9q9ZZpa8vTFq2tdKBF48oHC8NFc/edit#gid=2021456976)
+
 # objectives 
 
 1) Add SRC-relevant concentration classes into ENVO. 
