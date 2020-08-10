@@ -38,3 +38,25 @@ Also this is a good opportunity to bring semantic standards and to generalize OB
 
 https://github.com/OBOFoundry/COB/issues/35
 
+
+* Ontology Change Language Data Model
+
+I've created a draft datamodel for a high-level ontology change language:
+https://github.com/cmungall/ontology-change-language
+Comments welcome!
+
+This provides a higher-level more user-friendly way of describing changes than either RDF or OWL level diffs; for example, moving a term from one parent to another.
+
+It is designed to be used in a variety of ways
+
+ - generate a high level description of a difference between two versions of an ontology, or two analogous ontologies
+ - specify changes to be applied to an ontology
+ - a vocabulary for use in summary statistics about ontology changes between releases, similar to GO reports
+ - a vocabulary for humans to use in describing ontology changes (it is already linked to GO docs)
+ - a spec for higher level operations in tools like Protege (similar to existing diff workflow tool)
+
+It is naturally biased towards a particular abstraction over OWL, e.g. OBO-centric, relational graph centric. It may be possible to accommodate other views.
+
+It's also generic enough it could be used for any Knowledge Graph (whether LPG or RDF) or for ABoxes.
+
+There is no tooling yet, but there is a standard JSON-LD serialization, and JSON-Schema for this, as well as Python dataclasses (that auto-render to / parse from the JSON-LD).
