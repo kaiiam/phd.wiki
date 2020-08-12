@@ -62,3 +62,7 @@ It's also generic enough it could be used for any Knowledge Graph (whether LPG o
 There is no tooling yet, but there is a standard JSON-LD serialization, and JSON-Schema for this, as well as Python dataclasses (that auto-render to / parse from the JSON-LD).
 
 * [ontoTip blog on definitions](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/)
+
+* [SRS paper](https://philpapers.org/archive/SEPGFW.pdf) 
+
+That Chis says is required reading for ontologists. 
