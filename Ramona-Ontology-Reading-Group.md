@@ -69,6 +69,12 @@ http://ceur-ws.org/Vol-668/paper12.pdf
 
 https://daselab.cs.ksu.edu/sites/default/files/modl_paper.pdf
 
+# Aug 4 
+
+https://www.researchgate.net/publication/221022560_Ontology_Maturing_a_Collaborative_Web_20_Approach_to_Ontology_Engineering
+
+https://www.researchgate.net/publication/282670063_An_ontology_co-design_method_for_the_co-creation_of_a_continuous_care_ontology
+
 # Aug 18 2020
 
 [Peer-production system or collaborative ontologyengineering effort: What is Wikidata?](http://www.janette-lehmann.de/docs/pub2015_openSym.pdf), [Science Forum: Wikidata as a knowledge graph for the life sciences](https://elifesciences.org/articles/52614)
