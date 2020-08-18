@@ -68,3 +68,7 @@ Additional reading:
 http://ceur-ws.org/Vol-668/paper12.pdf 
 
 https://daselab.cs.ksu.edu/sites/default/files/modl_paper.pdf
+
+# Aug 18 2020
+
+[Peer-production system or collaborative ontologyengineering effort: What is Wikidata?](http://www.janette-lehmann.de/docs/pub2015_openSym.pdf), [Science Forum: Wikidata as a knowledge graph for the life sciences](https://elifesciences.org/articles/52614)
