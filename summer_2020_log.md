@@ -436,3 +436,6 @@ https://msphere.asm.org/content/2/4/e00237-17
 https://www.nature.com/articles/s41597-020-0497-4
 https://www.rhea-db.org/
 
+# 08.19
+
+https://wptron.com/use-a-generic-usb-2-0-10100m-to-ethernet-adaptor-on-macos-10-12-sierra/ 
