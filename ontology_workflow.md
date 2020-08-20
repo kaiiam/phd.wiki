@@ -12,6 +12,9 @@
 
 ## [UO](https://github.com/kaiiam/phd/wiki/ontology_workflow#uo-1)
 
+## [SRPDIO](https://github.com/kaiiam/phd/wiki/ontology_workflow#srpdio-1)
+
+
 ## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors-1)
 
 # ENVO editors daily work flow 
@@ -145,6 +148,32 @@ Request new terms is via [CHEBI Github](https://github.com/ebi-chebi/ChEBI/issue
 # UO
 
 [github repo](https://github.com/bio-ontology-research-group/unit-ontology)
+
+
+# SRPDIO 
+
+Entity IRI:
+
+Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
+
+Followed by: (choose) ``/``
+
+End with: (choose) Auto-generated ID
+
+Entity Label (for use with Auto-generated ID) (choose) Same as label renderer 
+
+Auto-generated ID: (choose) Numeric (iterative)
+
+prefix: ``SRPDIO_``
+
+Digit count ``7``
+
+Start: ``1``
+
+End: ``999999``
+
+
+
 
 # Editors:
 
