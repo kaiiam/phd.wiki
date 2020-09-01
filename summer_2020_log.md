@@ -439,3 +439,15 @@ https://www.rhea-db.org/
 # 08.19
 
 https://wptron.com/use-a-generic-usb-2-0-10100m-to-ethernet-adaptor-on-macos-10-12-sierra/ 
+
+# 09.01
+
+COB workshop:
+
+http://ontology.buffalo.edu/bfo/SQU.pdf
+
+https://github.com/obophenotype/upheno/blob/master/src/patterns/dosdp-dev/abnormallyFusedAnatomicalEntities.yaml
+
+https://docs.google.com/document/d/1LuUENHEwe0lKrghSpDJb8q8FUkBVakuaeZU5Z0OjorY/edit
+
+https://docs.google.com/document/d/1cX9uImaE103MRyXJ1gGXn4KN-rzocldISuCGWQ-vBPw/edit
