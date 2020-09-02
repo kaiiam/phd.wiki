@@ -12,7 +12,7 @@ https://docs.google.com/document/d/1cX9uImaE103MRyXJ1gGXn4KN-rzocldISuCGWQ-vBPw/
 
 [cob-data-demo](https://github.com/jamesaoverton/cob-data-demo) from James Overton
 
-[COB Workshop 2020 drive folder](https://drive.google.com/drive/folders/1QP-nOaGWyuyyV40e9O0Az1SZxcFlyXhp)
+[COB Workshop 2020 drive folder](https://drive.google.com/drive/folders/1QP-nOaGWyuyyV40e9O0Az1SZxcFlyXhp) need to finish watching day 1 part 2 chemistry material. 
 
 # 09.02
 
