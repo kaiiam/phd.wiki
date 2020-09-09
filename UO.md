@@ -9,3 +9,6 @@ Material relevant to or using/needing UO
 [robot #709](https://github.com/ontodev/robot/issues/709) 
 
 [HajoRijgersberg/OM](https://github.com/HajoRijgersberg/OM)
+
+
+[LOINC UO issue](https://github.com/bio-ontology-research-group/unit-ontology/issues/30)
