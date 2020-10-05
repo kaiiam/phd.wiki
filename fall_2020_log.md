@@ -25,3 +25,18 @@ Login for lytic UA netID and pass:
 Use this: https://github.com/hurwitzlab/planet-microbe-functional-annotation/blob/master/singularity/recipe.def along with one of the hurwitz lab repo perhaps something called tacc-template that has a good skeleton by which to copy for the creation of a singularity image for the EBI pipeline that Matt M has now finished. 
 
 
+# 10.05
+
+**Links from NERC** given from Mike Kittridge in this [ENVO thread](https://github.com/EnvironmentOntology/envo/issues/909#issuecomment-625990044)
+
+https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/P01/
+
+http://seadatanet.maris2.nl/bandit/browse_step.php
+
+https://github.com/nvs-vocabs/P01
+
+BODC presentation: https://github.com/nvs-vocabs/P01/blob/master/The_BODC_P01_PUV_semantic_model_Aug2019.pdf
+
+physical parameter CV http://vocab.nerc.ac.uk/collection/S29/current/
+
+chemical CV http://vocab.nerc.ac.uk/collection/S27/current/
