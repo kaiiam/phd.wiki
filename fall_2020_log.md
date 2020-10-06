@@ -43,7 +43,34 @@ chemical CV http://vocab.nerc.ac.uk/collection/S27/current/
 
 # 10.06
 
-`bcodmont.yaml`
+Create BCODMONT:
+
+Having issues on Mac, so I tried it on linux, which works. 
+
+`git clone https://github.com/INCATools/ontology-development-kit.git`
+
+`sudo docker pull obolibrary/odkfull`
+
+`mv ~/.gitconfig/ ~/.gitconfig_backup_dir`
+
+`vim ~/.gitconfig` and paste in the following:
+
+```
+# This is Git's per-user configuration file.
+[user]
+# Please adapt and uncomment the following lines:
+        name = Kai Blumberg
+        email = kblumberg@email.arizona.edu
+```
+
+
+now finally the odk example will run `sudo ./seed-via-docker.sh -d po -d ro -d pato -u cmungall -t "Triffid Behavior ontology" triffo`
+
+Now to start BCODMO:
+
+Make the file:
+
+`bcodmont.yaml` and put it in `ontology-development-kit/examples/bcodmo`
 
 ```
 id: bcodmont
@@ -60,4 +87,4 @@ import_group:
     - id: uo
 ```
 
-`./seed-via-docker.sh -C examples/bcodmont.yaml`
+`sudo ./seed-via-docker.sh -C examples/bcodmo/bcodmont.yaml`
