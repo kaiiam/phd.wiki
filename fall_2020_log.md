@@ -40,3 +40,20 @@ BODC presentation: https://github.com/nvs-vocabs/P01/blob/master/The_BODC_P01_PU
 physical parameter CV http://vocab.nerc.ac.uk/collection/S29/current/
 
 chemical CV http://vocab.nerc.ac.uk/collection/S27/current/
+
+# 10.06
+
+```
+id: pmo
+title: BCODMO Ontology
+github_org: BCODMO
+repo: bcodmont
+import_group:
+  products:
+    - id: ro
+    - id: pato
+    - id: envo
+    - id: iao
+    - id: obi
+    - id: uo
+```
