@@ -85,10 +85,52 @@ import_group:
     - id: iao
     - id: obi
     - id: uo
+    - id: uberon
 ```
 
 `sudo ./seed-via-docker.sh -C examples/bcodmo/bcodmont.yaml`
 
+```
+####
+NEXT STEPS:
+ 0. Examine target/bcodmont and check it meets your expectations. If not blow it away and start again
+ 1. Go to: https://github.com/new
+ 2. The owner MUST be BCODMO. The Repository name MUST be bcodmont
+ 3. Do not initialize with a README (you already have one)
+ 4. Click Create
+ 5. See the section under '…or push an existing repository from the command line'
+    E.g.:
+cd target/bcodmont
+git remote add origin git\@github.com:BCODMO/bcodmont.git
+git push -u origin master
+
+BE BOLD: you can always delete your repo and start again
+```
+
+try:
+```
+cd target/bcodmont
+
+git remote add origin https://github.com/BCODMO/bcodmont.git
+```
+
+From a test one:
+```
+…or push an existing repository from the command line
+
+git remote add origin https://github.com/BCODMO/test.git
+git branch -M main
+git push -u origin main
+
+```
+
+
+```
+sudo git remote add origin git\@github.com:BCODMO/bcodmont.git
+
+
+git push -u origin master
+```
 
 **Works Trying again with more imports:**
 
