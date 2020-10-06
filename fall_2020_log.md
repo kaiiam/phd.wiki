@@ -43,8 +43,10 @@ chemical CV http://vocab.nerc.ac.uk/collection/S27/current/
 
 # 10.06
 
+`bcodmont.yaml`
+
 ```
-id: pmo
+id: bcodmont
 title: BCODMO Ontology
 github_org: BCODMO
 repo: bcodmont
@@ -57,3 +59,5 @@ import_group:
     - id: obi
     - id: uo
 ```
+
+`./seed-via-docker.sh -C bcodmont.yaml`
