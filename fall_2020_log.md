@@ -43,7 +43,7 @@ chemical CV http://vocab.nerc.ac.uk/collection/S27/current/
 
 # 10.06
 
-Create BCODMONT:
+## Create BCODMONT via ODK:
 
 Having issues on Mac, so I tried it on linux, which works. 
 
@@ -85,6 +85,33 @@ import_group:
     - id: iao
     - id: obi
     - id: uo
+```
+
+`sudo ./seed-via-docker.sh -C examples/bcodmo/bcodmont.yaml`
+
+
+**Works Trying again with more imports:**
+
+`bcodmont.yaml` 
+
+```
+id: bcodmont
+title: BCODMO Ontology
+github_org: BCODMO
+repo: bcodmont
+import_group:
+  products:
+    - id: ro
+    - id: pato
+    - id: envo
+    - id: iao
+    - id: obi
+    - id: uo
+    - id: bco
+    - id: pco
+    - id: uberon
+    - id: chebi
+    - id: ncbitaxon
 ```
 
 `sudo ./seed-via-docker.sh -C examples/bcodmo/bcodmont.yaml`
