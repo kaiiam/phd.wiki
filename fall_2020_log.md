@@ -60,4 +60,4 @@ import_group:
     - id: uo
 ```
 
-`./seed-via-docker.sh -C bcodmont.yaml`
+`./seed-via-docker.sh -C examples/bcodmont.yaml`
