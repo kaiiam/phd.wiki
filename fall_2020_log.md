@@ -140,3 +140,20 @@ import_group:
     - id: ncbitaxon
 ```
 but it won't work, chebi and probably ncbitaxon are too big and might time out, will have to add manually like I did for CDNO. 
+
+
+## EBI pipeline
+
+added
+```
+export PATH=~/software/FragGeneScan1.3:$PATH
+
+export PATH=~/software/Trimmomatic-0.39:$PATH
+
+export PATH=~/software/my_interproscan/interproscan-5.44-79.0:$PATH
+
+export PATH=~/software/pear-0.9.11-linux-x86_64/bin:$PATH
+
+export PATH=~/software/vsearch-2.14.2:$PATH
+```
+to .bashrc on my EBI atmosphere VM and did `source .bashrc` to always add them. 
