@@ -108,54 +108,17 @@ BE BOLD: you can always delete your repo and start again
 ```
 
 
-**…or push an existing repository from the command line**
+**modified from the …or push an existing repository from the command line** Note you can't add a readme or license (probably .gitnore either) otherwise you won't get to here and there will be a merge conflict when you try to push the ODK created material to the new repo. 
 
 ```
+cd target/bcodmont
 sudo git remote add origin https://github.com/BCODMO/bcodmont.git
 sudo git branch -M main
 sudo git push -u origin main
 ```
 
 
-.
-.
-.
-
-
-## old::...
-try:
-```
-cd target/bcodmont
-
-git remote add origin https://github.com/BCODMO/bcodmont.git
-```
-
-From a test one:
-```
-…or push an existing repository from the command line
-
-git remote add origin https://github.com/BCODMO/test.git
-git branch -M main
-git push -u origin main
-
-```
-
-
-```
-sudo git remote add origin git\@github.com:BCODMO/bcodmont.git
-
-
-git push -u origin master
-```
-
-
-
-
-
-
-**Works Trying again with more imports:**
-
-`bcodmont.yaml` 
+Had previously tried with the `bcodmont.yaml` to be:
 
 ```
 id: bcodmont
@@ -176,5 +139,4 @@ import_group:
     - id: chebi
     - id: ncbitaxon
 ```
-
-`sudo ./seed-via-docker.sh -C examples/bcodmo/bcodmont.yaml`
+but it won't work, chebi and probably ncbitaxon are too big and might time out, will have to add manually like I did for CDNO. 
