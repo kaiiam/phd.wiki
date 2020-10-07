@@ -157,3 +157,14 @@ export PATH=~/software/pear-0.9.11-linux-x86_64/bin:$PATH
 export PATH=~/software/vsearch-2.14.2:$PATH
 ```
 to .bashrc on my EBI atmosphere VM and did `source .bashrc` to always add them. 
+
+
+Run with: `python3 pipeline/pipeline.py -c ./data/configs/config.txt`
+
+Have to change: in the pipeline.py
+
+`self.trim_executable_fp = os.environ.get('TRIMMOMATIC-0.39.JAR', default='/home/u29/mattmiller899/Trimmomatic-0.39/trimmomatic-0.39.jar')` the default to: `~/software/Trimmomatic-0.39/trimmomatic-0.39.jar`
+
+
+
+From Matt M: about singularity https://sylabs.io/guides/3.6/user-guide/build_a_container.html#creating-writable-sandbox-directories
