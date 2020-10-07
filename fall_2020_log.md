@@ -168,3 +168,6 @@ Have to change: in the pipeline.py
 
 
 From Matt M: about singularity https://sylabs.io/guides/3.6/user-guide/build_a_container.html#creating-writable-sandbox-directories
+
+
+EBI's view to get the data e.g. https://www.ebi.ac.uk/ena/browser/view/SRR1185413
