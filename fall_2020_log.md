@@ -107,6 +107,22 @@ git push -u origin master
 BE BOLD: you can always delete your repo and start again
 ```
 
+
+**…or push an existing repository from the command line**
+
+```
+sudo git remote add origin https://github.com/BCODMO/bcodmont.git
+sudo git branch -M main
+sudo git push -u origin main
+```
+
+
+.
+.
+.
+
+
+## old::...
 try:
 ```
 cd target/bcodmont
@@ -131,6 +147,11 @@ sudo git remote add origin git\@github.com:BCODMO/bcodmont.git
 
 git push -u origin master
 ```
+
+
+
+
+
 
 **Works Trying again with more imports:**
 
