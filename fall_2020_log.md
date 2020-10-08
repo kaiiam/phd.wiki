@@ -171,3 +171,32 @@ From Matt M: about singularity https://sylabs.io/guides/3.6/user-guide/build_a_c
 
 
 EBI's view to get the data e.g. https://www.ebi.ac.uk/ena/browser/view/SRR1185413
+
+
+# 10.07
+
+the bootstrap is technically the header. It's what defines the core operating system in the singularity image. A sample recipe would look like:
+
+```
+Bootstrap: docker
+from: ubuntu:16.04
+%setup
+### First thing to run after base OS is installed, can execute commands on local host environment or in the container
+### These commands have sudo privileges so it can be dangerous for the host environment. I usually don't have this section
+%files
+### This gets files from the host environment and puts them in the container
+%post
+### This is where you download files from the internet and install software, packages, etc.
+%test
+### Tests to run at the end of building
+%environment
+### Define environmental variables used at runtime (not during build time, if you need environmental variables during building you have to define them in post, but the post environmental variables will be available during runtime)
+%runscript
+### Put code you want to run when you do "singularity run my.simg arg1 arg2" or "./my.simg arg1 arg2. Receives the options as $* (single string) or $@ (quoted array)
+echo "Hello, world"
+```
+For Ocelote, you can't use anything newer than Ubuntu v16.04 (idk about other linux flavors or Puma). For learning singularity, you can build a sandbox directory ("test_simg/") from the above template recipe ("test.def") and go into it and install stuff by
+```
+sudo singularity build --sandbox test_simg/ test.def
+sudo singularity shell --writable test_simg/
+```
