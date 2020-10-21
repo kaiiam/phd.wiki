@@ -200,3 +200,14 @@ For Ocelote, you can't use anything newer than Ubuntu v16.04 (idk about other li
 sudo singularity build --sandbox test_simg/ test.def
 sudo singularity shell --writable test_simg/
 ```
+
+
+# 10.21
+
+Need to write a new ESIP session call.
+
+ESIP sem harm: [Call for Sessions WM21](https://docs.google.com/document/d/1TXVHqig7AgfGSblTR-6Qxprc-6ctbAUU4VvYpoJVszM/edit)
+
+[2021 ESIP Winter Meeting Session Proposal Form (Responses)](https://docs.google.com/spreadsheets/d/1P9fRDw1s-kSk5v4EFK3k3Qpi1eRIuosUCF3NAaUkRyo/edit#gid=1866639534)
+
+from brandon: https://github.com/ESIPFed/sweet/pull/225
