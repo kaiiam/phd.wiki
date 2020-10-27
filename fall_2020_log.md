@@ -211,3 +211,7 @@ ESIP sem harm: [Call for Sessions WM21](https://docs.google.com/document/d/1TXVH
 [2021 ESIP Winter Meeting Session Proposal Form (Responses)](https://docs.google.com/spreadsheets/d/1P9fRDw1s-kSk5v4EFK3k3Qpi1eRIuosUCF3NAaUkRyo/edit#gid=1866639534)
 
 from brandon: https://github.com/ESIPFed/sweet/pull/225
+
+# 10.27
+
+ssh kaiiam@149.165.171.138
