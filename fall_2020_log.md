@@ -215,3 +215,7 @@ from brandon: https://github.com/ESIPFed/sweet/pull/225
 # 10.27
 
 ssh kaiiam@149.165.171.138
+
+# 10.28 
+
+from bonnnie: [phyloFlash: Rapid Small-Subunit rRNA Profiling and Targeted Assembly from Metagenomes](https://msystems.asm.org/content/5/5/e00920-20)
