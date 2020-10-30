@@ -175,7 +175,7 @@ End: ``999999``
 
 # PATO
 
-Editing via [my fork](https://github.com/kaiiam/pato) see more details [](http://purl.obolibrary.org/obo/ENVO_01000299)
+Editing via [my fork](https://github.com/kaiiam/pato) see more details [here](http://purl.obolibrary.org/obo/ENVO_01000299)
 
 Entity IRI:
 
