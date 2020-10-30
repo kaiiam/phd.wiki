@@ -187,7 +187,7 @@ Entity Label (for use with Auto-generated ID) (choose) Same as label renderer
 
 Auto-generated ID: (choose) Numeric (iterative)
 
-prefix: ``SRPDIO_``
+prefix: ``PATO_``
 
 Digit count ``7``
 
