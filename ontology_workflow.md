@@ -175,6 +175,8 @@ End: ``999999``
 
 # PATO
 
+Editing via [my fork](https://github.com/kaiiam/pato) see more details [](http://purl.obolibrary.org/obo/ENVO_01000299)
+
 Entity IRI:
 
 Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
@@ -191,7 +193,7 @@ prefix: ``PATO_``
 
 Digit count ``7``
 
-Start: ``70001``
+Start: ``70002``
 
 End: ``75000``
 
