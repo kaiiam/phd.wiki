@@ -14,6 +14,7 @@
 
 ## [SRPDIO](https://github.com/kaiiam/phd/wiki/ontology_workflow#srpdio-1)
 
+## [PATO](https://github.com/kaiiam/phd/wiki/ontology_workflow#pato-1)
 
 ## [Editors](https://github.com/kaiiam/phd/wiki/ontology_workflow#editors-1)
 
@@ -172,8 +173,27 @@ Start: ``1``
 
 End: ``999999``
 
+# PATO
 
+Entity IRI:
 
+Start with: (choose) Specified IRI: ``http://purl.obolibrary.org/obo``
+
+Followed by: (choose) ``/``
+
+End with: (choose) Auto-generated ID
+
+Entity Label (for use with Auto-generated ID) (choose) Same as label renderer 
+
+Auto-generated ID: (choose) Numeric (iterative)
+
+prefix: ``SRPDIO_``
+
+Digit count ``7``
+
+Start: ``70001``
+
+End: ``75000``
 
 # Editors:
 
