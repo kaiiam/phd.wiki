@@ -219,3 +219,42 @@ ssh kaiiam@149.165.171.138
 # 10.28 
 
 from bonnnie: [phyloFlash: Rapid Small-Subunit rRNA Profiling and Targeted Assembly from Metagenomes](https://msystems.asm.org/content/5/5/e00920-20)
+
+# 10.30
+
+[Original PATO repo](https://github.com/pato-ontology/pato), made a fork of it [kaiiam/pato](https://github.com/kaiiam/pato)
+
+From [this post on keeping fork up to date](https://stackoverflow.com/questions/39819441/keeping-a-fork-up-to-date#39822102) run the following in the fork:
+
+```
+#add upstream
+git remote add upstream https://github.com/pato-ontology/pato.git
+
+#check
+git remote -v
+
+#update
+git fetch upstream
+
+# merge can maybe also do: git pull upstream master
+git merge upstream/master
+```
+
+[Pato editors readme](https://github.com/pato-ontology/pato/blob/master/src/ontology/README-editors.md) edit the `pato-edit.obo` file. Their conventions are to:
+
+1) put a `database_cross_reference` annotation property on the definition using type string. 
+
+2) looks like they also add an id field with the curie of the purl (maybe an OBO thing)
+
+3) Some terms have a `created_by` I'll add my orcid
+
+4) Some terms have a `creation date` with iso date stamp. 
+
+
+Need to give myself an ID range will add it to my PR for issue https://github.com/pato-ontology/pato/issues/345. Will add the id range: 
+
+```
+Datatype: idrange: 15
+Annotations: allocatedto: "Kai Blumberg"
+EquivalentTo: xsd:integer[> 70001 , <= 75000]
+```
