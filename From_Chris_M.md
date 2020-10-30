@@ -70,3 +70,5 @@ There is no tooling yet, but there is a standard JSON-LD serialization, and JSON
 * [SRS paper](https://philpapers.org/archive/SEPGFW.pdf) 
 
 That Chis says is required reading for ontologists. 
+
+* [chemistry-ontology](https://github.com/cmungall/chemistry-ontology), [presentation](https://docs.google.com/presentation/d/1xCHnJqGp_8jb8Btf6-JX5M_pt5j1NFiYhQFMASFanGM/edit#slide=id.p)
