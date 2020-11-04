@@ -72,3 +72,7 @@ There is no tooling yet, but there is a standard JSON-LD serialization, and JSON
 That Chis says is required reading for ontologists. 
 
 * [chemistry-ontology](https://github.com/cmungall/chemistry-ontology), [presentation](https://docs.google.com/presentation/d/1xCHnJqGp_8jb8Btf6-JX5M_pt5j1NFiYhQFMASFanGM/edit#slide=id.p)
+
+* [PEP specs](http://pep.databio.org/en/latest/specification/) this could be relevant to cite in the PM frictionless data paper. 
+
+* [SSSOM issue on how to map values](https://github.com/OBOFoundry/SSSOM/issues/43)
