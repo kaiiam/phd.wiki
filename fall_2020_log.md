@@ -272,5 +272,6 @@ https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/matrix/
 
 http://vocab.nerc.ac.uk/collection/S26/current/
 
+https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/bioentrf/
 
 example the nerc term for atmosphere is https://vocab.nerc.ac.uk/collections/S21/current/S21S001
