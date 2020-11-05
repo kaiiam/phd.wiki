@@ -258,3 +258,19 @@ Datatype: idrange: 15
 Annotations: allocatedto: "Kai Blumberg"
 EquivalentTo: xsd:integer[> 70001 , <= 75000]
 ```
+
+
+# 11.05
+
+NERC meeting: 
+
+https://github.com/adamml/opm-owl
+
+https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/
+
+https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/matrix/
+
+http://vocab.nerc.ac.uk/collection/S26/current/
+
+
+example the nerc term for atmosphere is https://vocab.nerc.ac.uk/collections/S21/current/S21S001
