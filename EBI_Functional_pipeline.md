@@ -1,3 +1,11 @@
+See [planet-microbe-functional-annotation](https://github.com/hurwitzlab/planet-microbe-functional-annotation) repo. 
+
+My install notes [in my log page](https://github.com/kaiiam/phd/wiki/fall_2020_log#ebi-pipeline), and [this issue](https://github.com/hurwitzlab/planet-microbe-functional-annotation/issues/1)
+
+
+# old
+
+
 Attempt to re-create [EBI functional pipeline version 4.1](https://www.ebi.ac.uk/metagenomics/pipelines/4.1) on cyverse ``Ubuntu 18_04 NoDesktop Base`` cloud image. 
 
 # FragGeneScan
