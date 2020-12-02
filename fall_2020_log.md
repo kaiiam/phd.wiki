@@ -275,3 +275,12 @@ http://vocab.nerc.ac.uk/collection/S26/current/
 https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/bioentrf/
 
 example the nerc term for atmosphere is https://vocab.nerc.ac.uk/collections/S21/current/S21S001
+
+# 12.02
+
+Meeting with James Overton. 
+
+[DROID user page](https://droid.ontodev.com/ONTIE/branches/droid-update?project-name=ONTIE&branch-name=droid-update#bottom), [droid github page](https://github.com/ontodev/droid) Amazing automating even more and running validation on terms in a template. Keep an eye on this in future hopefully I can beta test it. 
+
+[obook](https://github.com/jamesaoverton/obook/blob/master/other/README.md) ontology examples blog, to which he'll add the new ENVO robot merge workflow. I should check these out. 
+
