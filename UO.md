@@ -1,3 +1,5 @@
+## UO
+
 Material relevant to or using/needing UO
 
 [PATO #101](https://github.com/pato-ontology/pato/issues/101) Chris thoughts on alignment with QUDT. 
@@ -8,9 +10,16 @@ Material relevant to or using/needing UO
 
 [robot #709](https://github.com/ontodev/robot/issues/709) 
 
-[HajoRijgersberg/OM](https://github.com/HajoRijgersberg/OM)
-
-
 [LOINC UO issue](https://github.com/bio-ontology-research-group/unit-ontology/issues/30)
 
+## OM
+
+[HajoRijgersberg/OM](https://github.com/HajoRijgersberg/OM)
+
+## QUDT
+
 [QUDT's Vocab ttl](https://github.com/qudt/qudt-public-repo/blob/master/vocab/unit/VOCAB_QUDT-UNITS-ALL-v2.1.ttl)
+
+### Notes on QUDT
+
+An example QUDT class Simon Cox just added: here's the iri from opening it in protege: http://qudt.org/vocab/unit/CentiMOL-PER-KiloGM. I note two issues with this 1) The IRI doesn't resolve 2) the identifier is not opaque, instead it's a label, I understand this can be considered bad practice. 
