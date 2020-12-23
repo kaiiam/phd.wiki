@@ -12,3 +12,5 @@ Material relevant to or using/needing UO
 
 
 [LOINC UO issue](https://github.com/bio-ontology-research-group/unit-ontology/issues/30)
+
+[QUDT's Vocab ttl](https://github.com/qudt/qudt-public-repo/blob/master/vocab/unit/VOCAB_QUDT-UNITS-ALL-v2.1.ttl)
