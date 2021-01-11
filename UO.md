@@ -2,6 +2,9 @@
 
 [gdrive folder](https://drive.google.com/drive/folders/1tAWTNofQ_0O5TUM-zfOxX_nYRQ-jS3ut?usp=sharing) and [github repo](https://github.com/kaiiam/UO_revamp)
 
+Dan Berrios rad ontology needs derived units, also worked on QUDT long time ago. NASA contracted with top contract to make qudt but ended in 2010/11.
+
+mark miller also interested emailed him after ESIP
 
 
 
