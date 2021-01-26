@@ -76,3 +76,6 @@ That Chis says is required reading for ontologists.
 * [PEP specs](http://pep.databio.org/en/latest/specification/) this could be relevant to cite in the PM frictionless data paper. 
 
 * [SSSOM issue on how to map values](https://github.com/OBOFoundry/SSSOM/issues/43) links to this [biolinkml issue](https://github.com/biolink/biolinkml/issues/170)
+
+
+[mixs-demo](https://cmungall.github.io/mixs-demo/)
