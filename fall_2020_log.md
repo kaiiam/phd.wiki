@@ -254,9 +254,9 @@ git merge upstream/master
 Need to give myself an ID range will add it to my PR for issue https://github.com/pato-ontology/pato/issues/345. Will add the id range: 
 
 ```
-Datatype: idrange: 15
+Datatype: idrange: 18
 Annotations: allocatedto: "Kai Blumberg"
-EquivalentTo: xsd:integer[> 70001 , <= 75000]
+EquivalentTo: xsd:integer[> 85001 , <= 90000]
 ```
 
 
