@@ -93,13 +93,13 @@ prefix: ``ENVO_``
 
 Digit count ``8``
 
-Start: ``3,000,134``
+Start: ``3,000,146``
 
 End: ``3,100,000``
 
 Check the **Remember last ID between Protege sessions** box
 
-
+Next ID: `ENVO:03000146` updated: Feb 10 2021
 
 
 
@@ -193,9 +193,11 @@ prefix: ``PATO_``
 
 Digit count ``7``
 
-Start: ``70002``
+Start: ``85001``
 
-End: ``75000``
+End: ``90000``
+
+Next ID: `PATO:0085002` updated: Feb 10 2021
 
 # Editors:
 
