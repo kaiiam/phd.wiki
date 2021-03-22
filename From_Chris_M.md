@@ -1,3 +1,5 @@
+### [Aligning editor/contributor documentation across OBO](https://docs.google.com/presentation/d/1YyWYSetDML3nhNgMUmcrsw80Xx1Uf1n1dWI-A20PMa8/edit?disco=AAAALa0dh-I&ts=6057ef21&usp=gmail&usp_dm=false)
+
 ### [Draft of his blogpost](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit)
 
 ### [ontotips blog](https://douroucouli.wordpress.com/)
