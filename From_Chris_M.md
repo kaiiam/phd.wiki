@@ -4,6 +4,9 @@
 
 ### [ontotips blog](https://douroucouli.wordpress.com/)
 
+### [Creating package-specific term sets for sample metadata standards](https://docs.google.com/document/d/1Og8ItpyDTBZ1M6WiATTXHea-QZ_tx5ISx05dyhIfbw8/edit?pli=1)
+
+
 * [Frazil ice issue](https://github.com/EnvironmentOntology/envo/issues/963#issuecomment-639246403) where Chris rants about equivalence classes
 
 > Not necessarily opposed to a shadow, but shadows should be added using a defined DP, using an equivalence axiom with a 1:1 (functional/inverseFunctional) object property, explanation coming in a blog post near you soon....
