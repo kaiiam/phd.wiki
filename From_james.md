@@ -9,3 +9,5 @@ https://realpython.com/python-f-strings/
 https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application
 
 https://github.com/knocean/practises
+
+https://stackoverflow.com/questions/66859624/how-are-owl-defined-datatypes-intended-to-be-used/66888357#66888357
