@@ -1,3 +1,5 @@
+https://app.gitbook.com/@bcodmo/spaces
+
 New Job at BCODMO see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7OQb1rU9aoa1xPaz)
 
 SPARQL query though that returns all the master parameters that are currently active 
