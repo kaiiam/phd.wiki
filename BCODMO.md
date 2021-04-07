@@ -2,6 +2,8 @@ https://app.gitbook.com/@bcodmo/spaces
 
 New Job at BCODMO see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7OQb1rU9aoa1xPaz)
 
+[Parameters for Omics Accessions](https://docs.google.com/spreadsheets/d/1YQvOkqvhxoOffWbWLj8-8eNoEtppi9RTBs9eMOgH130/edit#gid=0) integrate into Operational module. [Guidance on ‘Omics Data Submissions](https://docs.google.com/document/d/1ycqVbFIfi2dNG7jIUzK1IewYowAcZ9-hKFNfrbomP1o/edit) from Jaci. `
+
 SPARQL query though that returns all the master parameters that are currently active 
 
 ```
