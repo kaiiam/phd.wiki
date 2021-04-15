@@ -1,0 +1,1 @@
+https://github.com/matentzn/trait-phenotype-ontology-patterns
