@@ -49,12 +49,14 @@ GXZ4BhGp4VGyx+Rm/IShisLgCvTzDW7+vCJc44CuRqSjvL3+fVtV
 Start/Stop instances:
 
 https://docs.aws.amazon.com/cli/latest/reference/ec2/start-instances.html
+
 https://docs.aws.amazon.com/cli/latest/reference/ec2/stop-instances.html
 
 
 credentials for using AWSCLI to start/stop the instance:
 
 Access Key: AKIAXLAGZQJYV4BFJSUI
+
 Secret Key: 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
 
 ## older
