@@ -1,9 +1,16 @@
 
 Job at BCODMO 
 
+## Documentation:
+
 https://app.gitbook.com/@bcodmo/spaces
 
+## Git repos:
+
 https://github.com/jaclynsaunders/AWS_BCODMO_UI_dev
+
+https://github.com/BCODMO/Ontology_Lookup_Service
+
 
 
 see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7OQb1rU9aoa1xPaz)
