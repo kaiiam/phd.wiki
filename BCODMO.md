@@ -68,6 +68,12 @@ Access Key: AKIAXLAGZQJYV4BFJSUI
 
 Secret Key: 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
 
+
+### ESIP
+
+[2021-04-08_vocabularies_in_the_marine_world](https://drive.google.com/drive/folders/1UkO4uqGKEqA0OcbxzicPJ_nHKDS4anZg) links to presentations including mine.
+
+
 ## older
 
 [Parameters for Omics Accessions](https://docs.google.com/spreadsheets/d/1YQvOkqvhxoOffWbWLj8-8eNoEtppi9RTBs9eMOgH130/edit#gid=0) integrate into Operational module. [Guidance on ‘Omics Data Submissions](https://docs.google.com/document/d/1ycqVbFIfi2dNG7jIUzK1IewYowAcZ9-hKFNfrbomP1o/edit) from Jaci. `
