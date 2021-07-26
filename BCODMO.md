@@ -81,6 +81,7 @@ https://www.youtube.com/channel/UCUT0MwXxAFnekhsSJVmHTJw
 
 [Weekly DM Meeting Agenda and Notes](https://docs.google.com/document/d/1-3jRSbqjPbj6D0FKszxPW9RAZe-rcdcgv8GJ6ZAmD8w/edit#)
 
+[2021 BCODMO folder](https://drive.google.com/drive/folders/1PQaXjRbz2brDCMW5oxdx7HdqMbgKWXtE)
 
 ## older
 
