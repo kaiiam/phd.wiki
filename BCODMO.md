@@ -77,6 +77,10 @@ Secret Key: 2vP/ncyc+Md598dyZfldL8shp8jhOgWpcIIojeuW
 
 https://www.youtube.com/channel/UCUT0MwXxAFnekhsSJVmHTJw
 
+### DM meetings:
+
+[Weekly DM Meeting Agenda and Notes](https://docs.google.com/document/d/1-3jRSbqjPbj6D0FKszxPW9RAZe-rcdcgv8GJ6ZAmD8w/edit#)
+
 
 ## older
 
