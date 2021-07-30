@@ -69,6 +69,8 @@ Access Key: AKIAXLAGZQJYV4BFJSUI
 Secret Key: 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
 
 
+Follow this to log in: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
+
 ### ESIP
 
 [2021-04-08_vocabularies_in_the_marine_world](https://drive.google.com/drive/folders/1UkO4uqGKEqA0OcbxzicPJ_nHKDS4anZg) links to presentations including mine.
