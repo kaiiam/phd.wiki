@@ -19,10 +19,10 @@ see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7
 ### Amazon EC image:
 
 
-Start: `aws ec2 start-instances --instance-ids i-059495b44127b2561`
-Get the DNS name `aws ec2 describe-instances --instance-ids i-059495b44127b2561`
-Ssh in: `ssh -i ~/.ssh/kai-ontology.pem ubuntu@DNSNAME`
-Stop: `aws ec2 stop-instances --instance-ids i-059495b44127b2561`
+1. Start: `aws ec2 start-instances --instance-ids i-059495b44127b2561`
+2. Get the DNS name `aws ec2 describe-instances --instance-ids i-059495b44127b2561`
+3. ssh in: `ssh -i ~/.ssh/kai-ontology.pem ubuntu@DNSNAME`
+4. Stop: `aws ec2 stop-instances --instance-ids i-059495b44127b2561`
 
 
 EC2 instance: http://ec2-18-234-75-158.compute-1.amazonaws.com/ 
