@@ -1,0 +1,7 @@
+Goal: to convert BCODMO's taxonomic data into NCBITaxon purls.
+
+example query:
+
+```
+https://lod.bco-dmo.org/browse/?query=++SELECT+DISTINCT+%3Fdataset+%3FdatasetDesc+%3Fdownload_url+%3Finstance+%3Ftaxa+%3FdatasetParam+%3FdatasetParamDef+%23%3Finstance+%3Ftaxa+%3Fdefinition%0D%0A+++++WHERE+%7BVALUES+%28%3Ftaxa%29+%7B+%28+%22taxon%22%40en-us+%29+%28+%22species%22%40en-us+%29+%28+%22common_name%22%40en-us+%29+%28+%22species_epithet%22%40en-us+%29+%28+%22dominant_species%22%40en-us+%29%0D%0A++++++++++++%28+%22taxon_code%22%40en-us+%29+%28+%22animal_group%22%40en-us+%29+%28+%22class%22%40en-us+%29+%28+%22order%22%40en-us+%29+%28+%22phylum%22%40en-us+%29%7D%0D%0A++++++++++++%3Finstance+a+%3Chttp%3A%2F%2Focean-data.org%2Fschema%2FMonitoredProperty%3E+.%0D%0A++++++++++++%3Finstance+skos%3AprefLabel+%3Ftaxa+.+%0D%0A++++++++++++OPTIONAL+%7B+%3Finstance+skos%3Adefinition+%3Fdefinition+.+%7D%0D%0A++++++++++++%3FdatasetParam+odo%3AisInstanceOf+%3Finstance+.%0D%0A++++++++++++OPTIONAL+%7B+%3FdatasetParam+skos%3Adefinition+%3FdatasetParamDef+.+%7D%0D%0A++++++++++++%3Fdataset+odo%3AstoresValuesFor+%3FdatasetParam+.%0D%0A++++++++++++%3Faffordance+schema%3AsubjectOf+%3Fdataset+.%0D%0A++++++++++++%3Faffordance+a+odo%3ADataDownloadAffordance+.%0D%0A++++++++++++%3Faffordance+schema%3Atarget+%5B+schema%3Aurl+%3Fdownload_url+%5D+.+%0D%0A++++++++++++FILTER+REGEX%28%3Fdataset%2C+%22%2Fdataset%2F%22%29%0D%0A++++++++++++OPTIONAL+%7B+%3Fdataset+odo%3AdatasetTitle+%3FdatasetDesc+.+%7D+%0D%0A++++++++++++%7D%0D%0AORDER+BY+%3Fdataset+%3FdatasetParam+%3Finstance+
+```
