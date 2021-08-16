@@ -101,3 +101,12 @@ SPARQL query though that returns all the master parameters that are currently ac
 ```
 https://lod.bco-dmo.org/browse/?query=SELECT+DISTINCT+%3FmasterParam+%3FshortDesc+%3Fdefinition+%3FshortName%0D%0AWHERE+%7B+%0D%0A%3FmasterParam+odo%3AhasParameterShortDescription+%3FshortDesc+.+%0D%0A%3FmasterParam+owl%3Adeprecated+0+.+%23Binay+-+only+show+those+that+are+not+deprecated%0D%0AOPTIONAL+%7B%0D%0A%3FmasterParam+skos%3Adefinition+%3Fdefinition+.+%0D%0A%3FmasterParam+odo%3AhasParameterShortName+%3FshortName.%0D%0A%7D%7D
 ```
+
+Some possible goals for year2
+```
+1) DM docs (TRAINING DMS)
+2) taxonomny (finish bio modules)
+3) constraints (coordinate with Jaci)
+4) back catologue (coordination meeting september)
+5) UNITS
+```
