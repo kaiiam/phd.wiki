@@ -49,6 +49,9 @@ Using GO/NCIB taxon ontologies to "learn more from omics data"
 
 # Publication/journal ideas:
 
+### [Proceeding of the National Academy of Sciences (PNAS) Nexus](https://academic.oup.com/pnasnexus?utm_content=mainstory%2Btitle&utm_source=adestra&utm_medium=email&utm_term=Journals&utm_campaign=oupac-campaign%3A1389295643193663389)
+
+
 ### Frontiers special edition: [Microbial Response to a Rapidly Changing Marine Environment: Global Warming and Ocean Acidification](https://www.frontiersin.org/research-topics/13497/microbial-response-to-a-rapidly-changing-marine-environment-global-warming-and-ocean-acidification#overview). 
 
 Abstract due in June manuscript October.  could be a place to put the 3rd pm paper as they deal with 
