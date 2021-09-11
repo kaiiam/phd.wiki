@@ -2,7 +2,7 @@
 
 
 
-working repo: https://github.com/units-of-measurement/units-of-measurement  [old](https://github.com/ontodev/units]
+working repo: https://github.com/units-of-measurement/units-of-measurement  [old](https://github.com/ontodev/units)
 
 Demo: https://units.ontodev.com/
 
