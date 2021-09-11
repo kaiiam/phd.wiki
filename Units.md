@@ -2,13 +2,14 @@
 
 
 
-working repo: https://github.com/ontodev/units
+working repo: https://github.com/units-of-measurement/units-of-measurement  [old](https://github.com/ontodev/units]
+
+Demo: https://units.ontodev.com/
+
+flask demo repo: https://github.com/units-of-measurement/units-of-measurement-server  [old](https://github.com/ontodev/units-demo)
 
 Beta dev repo: https://github.com/kaiiam/UO_revamp
 
-flask demo repo: https://github.com/ontodev/units-demo
-
-Demo: https://units.ontodev.com/
 
 
 ## UO revamp
