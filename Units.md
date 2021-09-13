@@ -10,7 +10,17 @@ flask demo repo: https://github.com/units-of-measurement/units-of-measurement-se
 
 Beta dev repo: https://github.com/kaiiam/UO_revamp
 
+## UCUM resources
 
+https://ucum.nlm.nih.gov/ links to https://ucum.nlm.nih.gov/ucum-lhc/demo.html
+
+https://lhcforms.nlm.nih.gov/fhir/loinc-mapping-validator/
+
+https://danielvreeman.com/units-of-measure-conversion-validation/
+
+https://www.eclipse.org/uomo/ and https://projects.eclipse.org/projects/technology.uomo/who
+
+https://code.google.com/archive/p/unitsofmeasure/
 
 ## UO revamp
 
