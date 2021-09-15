@@ -3,6 +3,12 @@
 
 modify the cluster.yml and config.yml files
 
+add `out` and `err` directories
+
+Change `run_snakemake.sh` pm_env to `snakemake` and path for cd to my version.
+
+copied matt's verison's `bowtie.simg` to my `singlarity` dir
+
 bowtie index folder is in:
 /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/planet-microbe-functional-annotation/data copy that into my version of the git repo so that the whole thing is portable
 
