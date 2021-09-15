@@ -1,4 +1,4 @@
-`cd /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai`
+`cd /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/`
 
 
 modify the cluster.yml and config.yml files
