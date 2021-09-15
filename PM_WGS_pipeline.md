@@ -21,6 +21,11 @@ bowtie index folder is in:
 `scancel job_ID_number`
 
 
+### Debugging the snakemake pipeline steps should be:
+1) Check the slurm output file and see which rule crashed
+2) Check the error file and see if there's useful information about the crash
+3) Check the log file (found at e.g. results/SRR4831664/step_01_trimming/log) for specific information about the running of that step's executable.
+
 
 
 # older
