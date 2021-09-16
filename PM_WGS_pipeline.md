@@ -58,7 +58,7 @@ mamba create -c conda-forge -c bioconda -n snakemake snakemake
 
 `conda install -c conda-forge biopython` added bioptyon
 
-`conda install -c anaconda java-1.7.0-openjdk-cos6-x86_64 ` also added java from [here](https://stackoverflow.com/questions/60755086/how-to-get-java-executable-via-conda#60755422) and [here](https://anaconda.org/anaconda/java-1.7.0-openjdk-cos6-x86_64).  this didn't stay after loging back in didn't get added to PATH? Try `conda install -c conda-forge openjdk`
+`conda install -c anaconda java-1.7.0-openjdk-cos6-x86_64 ` also added java from [here](https://stackoverflow.com/questions/60755086/how-to-get-java-executable-via-conda#60755422) and [here](https://anaconda.org/anaconda/java-1.7.0-openjdk-cos6-x86_64).  this didn't stay after loging back in didn't get added to PATH? Try `conda install -c conda-forge openjdk` from [here](https://anaconda.org/conda-forge/openjdk)
 
 ### other
 
