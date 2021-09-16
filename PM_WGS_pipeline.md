@@ -50,4 +50,16 @@ conda install -n base -c conda-forge mamba
 mamba create -c conda-forge -c bioconda -n snakemake snakemake
 ```
 
+### snakemake conda env
+
+`conda install -n base -c conda-forge mamba` install mamba to install snakemake
+
+`mamba create -c conda-forge -c bioconda -n snakemake snakemake` install snakemake this made a new conda environment called snakemake
+
+`conda install -c conda-forge biopython` added bioptyon
+
+`conda install -c anaconda java-1.7.0-openjdk-cos6-x86_64 ` also added java 
+
+### other
+
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
