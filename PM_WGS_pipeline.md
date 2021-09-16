@@ -64,4 +64,9 @@ mamba create -c conda-forge -c bioconda -n snakemake snakemake
 
 interpro docs https://interproscan-docs.readthedocs.io/en/latest/UserDocs.html [bash script](https://github.com/ebi-pf-team/interproscan/blob/ff63535bfdaba64f9b48fc0c505f2ade85bd9d64/core/jms-implementation/support-mini-x86-32/interproscan.sh#L31)
 
+`/groups/bhurwitz/tools/interproscan-5.46-81.0/interproscan.sh -appl Pfam -i results/SRR4831664/step_05_chunk_reads/SRR4831664_trimmed_qcd_frags_2047.faa -b results/SRR4831664/step_06_get_orfs/SRR4831664_trimmed_qcd_frags_2047_interpro -goterms -iprlookup -dra -cpu 4` after installing java 11 this works but I'm still getting the log for step 6 saying 
+
+> Java version 11 is required to run InterProScan. Detected version 1.8.0_292 Please install the correct version. 
+
+
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
