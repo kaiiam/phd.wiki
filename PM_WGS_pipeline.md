@@ -68,5 +68,7 @@ interpro docs https://interproscan-docs.readthedocs.io/en/latest/UserDocs.html [
 
 > Java version 11 is required to run InterProScan. Detected version 1.8.0_292 Please install the correct version. 
 
+Changed the Snakemake interproscan rule to activate the snakemake conda env
+
 
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
