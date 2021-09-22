@@ -17,12 +17,23 @@ see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7
 
 
 ### Amazon EC image:
-
+First image with less memory:
 
 1. Start: `aws ec2 start-instances --instance-ids i-059495b44127b2561`
 2. Get the DNS name `aws ec2 describe-instances --instance-ids i-059495b44127b2561`
 3. ssh in: `ssh -i ~/.ssh/kai-ontology.pem ubuntu@PublicDnsName`, e.g. PublicDnsName: `ec2-54-91-81-141.compute-1.amazonaws.com`
 4. Stop: `aws ec2 stop-instances --instance-ids i-059495b44127b2561`
+
+
+2nd image: with 32 GiB RAM and 8 CPUs
+
+`aws ec2 start-instances --instance-ids i-033969982186d628e`
+
+`aws ec2 describe-instances --instance-ids i-033969982186d628e`
+
+`ssh -i ~/.ssh/kai-ontology.pem ubuntu@ec2-3-94-80-12.compute-1.amazonaws.com`
+
+`aws ec2 stop-instances --instance-ids i-033969982186d628e`
 
 
 EC2 instance: http://ec2-18-234-75-158.compute-1.amazonaws.com/ 
