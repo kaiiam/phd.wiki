@@ -60,6 +60,16 @@ mamba create -c conda-forge -c bioconda -n snakemake snakemake
 
 `conda install -c anaconda java-1.7.0-openjdk-cos6-x86_64 ` also added java from [here](https://stackoverflow.com/questions/60755086/how-to-get-java-executable-via-conda#60755422) and [here](https://anaconda.org/anaconda/java-1.7.0-openjdk-cos6-x86_64).  this didn't stay after loging back in didn't get added to PATH? Try `conda install -c conda-forge openjdk` from [here](https://anaconda.org/conda-forge/openjdk)
 
+### irods
+
+``iinit`` standard command to get irods started doesn't work on my head node but does in interactive
+
+Command to copy files over from cyverse to my data directory. 
+```
+iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/data
+```
+
+
 ### other
 
 interpro docs https://interproscan-docs.readthedocs.io/en/latest/UserDocs.html [bash script](https://github.com/ebi-pf-team/interproscan/blob/ff63535bfdaba64f9b48fc0c505f2ade85bd9d64/core/jms-implementation/support-mini-x86-32/interproscan.sh#L31)
@@ -72,3 +82,4 @@ Changed the Snakemake interproscan rule to activate the snakemake conda env
 
 
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
+
