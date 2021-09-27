@@ -20,11 +20,22 @@ bowtie index folder is in:
 
 `scancel job_ID_number`
 
+`va` // shows allocation remaining on HPC.
+
 
 ### Debugging the snakemake pipeline steps should be:
 1) Check the slurm output file and see which rule crashed
 2) Check the error file and see if there's useful information about the crash
 3) Check the log file (found at e.g. results/SRR4831664/step_01_trimming/log) for specific information about the running of that step's executable.
+
+
+
+# job runs
+
+### Amazon Plume
+ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (Some were <1G).
+
+
 
 
 
@@ -68,13 +79,6 @@ Command to copy files over from cyverse to my data directory.
 ```
 iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/data
 ```
-
-
-# job runs
-
-### Amazon Plume
-ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (Some were <1G).
-
 
 
 ### other
