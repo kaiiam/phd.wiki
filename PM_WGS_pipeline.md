@@ -70,6 +70,13 @@ iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwi
 ```
 
 
+# job runs
+
+### Amazon Plume
+ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (Some were <1G).
+
+
+
 ### other
 
 interpro docs https://interproscan-docs.readthedocs.io/en/latest/UserDocs.html [bash script](https://github.com/ebi-pf-team/interproscan/blob/ff63535bfdaba64f9b48fc0c505f2ade85bd9d64/core/jms-implementation/support-mini-x86-32/interproscan.sh#L31)
