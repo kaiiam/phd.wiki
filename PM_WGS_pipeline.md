@@ -23,11 +23,6 @@ bowtie index folder is in:
 `va` // shows allocation remaining on HPC.
 
 
-### Debugging the snakemake pipeline steps should be:
-1) Check the slurm output file and see which rule crashed
-2) Check the error file and see if there's useful information about the crash
-3) Check the log file (found at e.g. results/SRR4831664/step_01_trimming/log) for specific information about the running of that step's executable.
-
 
 
 # job runs
@@ -40,6 +35,14 @@ ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (So
 
 
 # older
+
+
+### Debugging the snakemake pipeline steps should be:
+1) Check the slurm output file and see which rule crashed
+2) Check the error file and see if there's useful information about the crash
+3) Check the log file (found at e.g. results/SRR4831664/step_01_trimming/log) for specific information about the running of that step's executable.
+
+
 ```
 interactive
 
