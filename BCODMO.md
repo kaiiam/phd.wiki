@@ -31,7 +31,7 @@ First image with less memory:
 
 `aws ec2 describe-instances --instance-ids i-033969982186d628e`
 
-`ssh -i ~/.ssh/kai-ontology.pem ubuntu@ec2-3-94-80-12.compute-1.amazonaws.com`
+`ssh -i ~/.ssh/kai-ontology.pem ubuntu@PublicDnsName` e.g. PublicDnsName: `ec2-3-94-80-12.compute-1.amazonaws.com`
 
 `aws ec2 stop-instances --instance-ids i-033969982186d628e`
 
