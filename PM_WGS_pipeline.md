@@ -33,6 +33,12 @@ ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (So
 ### Amazon River 
 ran 24 samples for nearly 48 hours snakejob ended but not all finished. The log file said the job had timed out and there were jobs remaining but no snakemake job. So I canceled the snakejobs and resubmitted. Not using the multi threaded version. 
 
+### HOT Chisholm
+
+First job ran the smallest 24 samples. 
+
+### tests
+when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. 
 
 
 # older
