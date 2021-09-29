@@ -35,11 +35,16 @@ ran 24 samples for nearly 48 hours snakejob ended but not all finished. The log 
 
 ### HOT Chisholm
 
-First job ran the smallest 24 samples. 
+First job ran the smallest 24 samples. First time with shell parameter mistake.
 
 ### tests
-when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. 
+when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. Didn't have the interproscan working again because I pulled Matt's version of the Snakemakefile without the following shell parameters, which I added back in and re-ran the job. 
 
+```
+bash -c '
+. $HOME/.bashrc
+conda activate snakemake 
+```
 
 # older
 
