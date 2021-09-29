@@ -38,7 +38,7 @@ ran 24 samples for nearly 48 hours snakejob ended but not all finished. The log 
 First job ran the smallest 24 samples. First time with shell parameter mistake.
 
 ### tests
-when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. Didn't have the interproscan working again because I pulled Matt's version of the Snakemakefile without the following shell parameters, which I added back in and re-ran the job. 
+when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. Didn't have the interproscan working again because I pulled Matt's version of the Snakemakefile without the following shell parameters, which I added back in and re-ran the job for rule `run_pipeline`. Might need to also add it to `rule interproscan`.
 
 ```
 bash -c '
