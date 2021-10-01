@@ -117,6 +117,8 @@ Changed the Snakemake interproscan rule to activate the snakemake conda env
 
 In the directory `job_runs/snakefile_versions` we have the files `regular_Snakefile` and `Snakefile_upto_step4`
 
+From `/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation`:
+
 ```
 cp job_runs/snakefile_versions/Snakefile_upto_step4 Snakefile
 
