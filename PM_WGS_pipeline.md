@@ -115,7 +115,7 @@ Changed the Snakemake interproscan rule to activate the snakemake conda env
 
 ### Switch between pipeline Run section 4 and 7
 
-In the directory `job_runs/snakefile_versions` we have the files `regular_Snakefile` and `Snakefile_upto_step4`
+In the directory `job_runs/snakefile_versions` we have the files `regular_Snakefile` to do step 7 and `Snakefile_upto_step4` to do until step 4.
 
 From `/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation`:
 
@@ -124,3 +124,5 @@ cp job_runs/snakefile_versions/Snakefile_upto_step4 Snakefile
 
 cp job_runs/snakefile_versions/regular_Snakefile Snakefile
 ```
+
+When running the `Snakefile_upto_step4` make sure to up the time to 48hours in `run_snakemake.sh` and back to 24 to do the `regular_Snakefile`
