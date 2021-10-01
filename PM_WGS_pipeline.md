@@ -111,3 +111,14 @@ Changed the Snakemake interproscan rule to activate the snakemake conda env
 
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
 
+
+
+### Switch between pipeline Run section 4 and 7
+
+In the directory `job_runs/snakefile_versions` we have the files `regular_Snakefile` and `Snakefile_upto_step4`
+
+```
+cp job_runs/snakefile_versions/Snakefile_upto_step4 Snakefile
+
+cp job_runs/snakefile_versions/regular_Snakefile Snakefile
+```
