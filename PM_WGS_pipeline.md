@@ -125,4 +125,4 @@ cp job_runs/snakefile_versions/Snakefile_upto_step4 Snakefile
 cp job_runs/snakefile_versions/regular_Snakefile Snakefile
 ```
 
-When running the `Snakefile_upto_step4` make sure to up the time to 48hours in `run_snakemake.sh` and back to 24 to do the `regular_Snakefile`
+When running the `Snakefile_upto_step4` make sure to up the time to 48 hours in `run_snakemake.sh` and back to 24 to do the `regular_Snakefile`. Same with the `cluster.yml` file. 
