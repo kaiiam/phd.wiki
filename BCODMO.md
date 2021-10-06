@@ -1,6 +1,10 @@
 
 Job at BCODMO 
 
+###
+
+[Parameters Roadmap & Timeline](https://docs.google.com/spreadsheets/d/10Mp0STw0GlDNiqX6t1-VDqPstxcj19M72qr-OXNUHZU/edit#gid=0)
+
 ## Documentation:
 
 https://app.gitbook.com/@bcodmo/spaces
