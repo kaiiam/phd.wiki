@@ -21,12 +21,6 @@ see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7
 
 
 ### Amazon EC image:
-First image with less memory:
-
-1. Start: `aws ec2 start-instances --instance-ids i-059495b44127b2561`
-2. Get the DNS name `aws ec2 describe-instances --instance-ids i-059495b44127b2561`
-3. ssh in: `ssh -i ~/.ssh/kai-ontology.pem ubuntu@PublicDnsName`, e.g. PublicDnsName: `ec2-54-91-81-141.compute-1.amazonaws.com`
-4. Stop: `aws ec2 stop-instances --instance-ids i-059495b44127b2561`
 
 
 2nd image: with 32 GiB RAM and 8 CPUs
@@ -125,3 +119,12 @@ Some possible goals for year2
 4) back catologue (coordination meeting september)
 5) UNITS
 ```
+
+
+
+First image with less memory: (OLD)
+
+1. Start: `aws ec2 start-instances --instance-ids i-059495b44127b2561`
+2. Get the DNS name `aws ec2 describe-instances --instance-ids i-059495b44127b2561`
+3. ssh in: `ssh -i ~/.ssh/kai-ontology.pem ubuntu@PublicDnsName`, e.g. PublicDnsName: `ec2-54-91-81-141.compute-1.amazonaws.com`
+4. Stop: `aws ec2 stop-instances --instance-ids i-059495b44127b2561`
