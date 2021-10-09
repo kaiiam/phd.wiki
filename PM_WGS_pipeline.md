@@ -24,31 +24,21 @@ bowtie index folder is in:
 
 `va` // shows allocation remaining on HPC.
 
+`scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
 
 
+### irods
 
-# job runs
+``iinit`` standard command to get irods started doesn't work on my head node but does in interactive
 
-### Amazon Plume
-ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (Some were <1G). Not using the multi threaded version. 
-
-### Amazon River 
-ran 24 samples for nearly 48 hours snakejob ended but not all finished. The log file said the job had timed out and there were jobs remaining but no snakemake job. So I canceled the snakejobs and resubmitted. Not using the multi threaded version. 
-
-### HOT Chisholm
-
-First job ran the smallest 24 samples. First time with shell parameter mistake.
-
-### tests
-when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. Didn't have the interproscan working again because I pulled Matt's version of the Snakemakefile without the following shell parameters, which I added back in and re-ran the job for rule `run_pipeline`. Might need to also add it to `rule interproscan`.
-
+Command to copy files over from cyverse to my data directory. 
 ```
-bash -c '
-. $HOME/.bashrc
-conda activate snakemake 
+iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/data
 ```
 
-# older
+
+
+# old
 
 
 ### Debugging the snakemake pipeline steps should be:
@@ -88,14 +78,6 @@ mamba create -c conda-forge -c bioconda -n snakemake snakemake
 
 `conda install -c anaconda java-1.7.0-openjdk-cos6-x86_64 ` also added java from [here](https://stackoverflow.com/questions/60755086/how-to-get-java-executable-via-conda#60755422) and [here](https://anaconda.org/anaconda/java-1.7.0-openjdk-cos6-x86_64).  this didn't stay after loging back in didn't get added to PATH? Try `conda install -c conda-forge openjdk` from [here](https://anaconda.org/conda-forge/openjdk)
 
-### irods
-
-``iinit`` standard command to get irods started doesn't work on my head node but does in interactive
-
-Command to copy files over from cyverse to my data directory. 
-```
-iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/data
-```
 
 
 ### other
@@ -109,7 +91,6 @@ interpro docs https://interproscan-docs.readthedocs.io/en/latest/UserDocs.html [
 Changed the Snakemake interproscan rule to activate the snakemake conda env
 
 
-`scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
 
 
 
@@ -126,3 +107,26 @@ cp job_runs/snakefile_versions/regular_Snakefile Snakefile
 ```
 
 When running the `Snakefile_upto_step4` make sure to up the time to 48 hours in `run_snakemake.sh` and back to 24 to do the `regular_Snakefile`. Same with the `cluster.yml` file. 
+
+
+# job runs
+
+### Amazon Plume
+ran 23 samples (1 done in previous testing) for 48 hours all but 3 finished. (Some were <1G). Not using the multi threaded version. 
+
+### Amazon River 
+ran 24 samples for nearly 48 hours snakejob ended but not all finished. The log file said the job had timed out and there were jobs remaining but no snakemake job. So I canceled the snakejobs and resubmitted. Not using the multi threaded version. 
+
+### HOT Chisholm
+
+First job ran the smallest 24 samples. First time with shell parameter mistake.
+
+### tests
+when testing the multi threaded version a single job submission sent out (at least at the time I captured it) 117 of the multi threaded ips_0 nodes doing the interproscan step. Didn't have the interproscan working again because I pulled Matt's version of the Snakemakefile without the following shell parameters, which I added back in and re-ran the job for rule `run_pipeline`. Might need to also add it to `rule interproscan`.
+
+```
+bash -c '
+. $HOME/.bashrc
+conda activate snakemake 
+```
+
