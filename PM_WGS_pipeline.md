@@ -37,6 +37,12 @@ iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwi
 ```
 
 
+### UA hpc
+
+https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation
+
+https://public.confluence.arizona.edu/display/UAHPC/Puma+Quick+Start
+
 
 # old
 
