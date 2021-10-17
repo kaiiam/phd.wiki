@@ -22,6 +22,8 @@ bowtie index folder is in:
 
 `scancel job_ID_number`
 
+`scancel -u kblumberg` //cancel all my jobs
+
 `va` // shows allocation remaining on HPC.
 
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
