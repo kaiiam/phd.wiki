@@ -27,6 +27,18 @@ bowtie index folder is in:
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
 
 
+### sbatch headers
+
+```
+#SBATCH --account=bhurwitz
+#SBATCH --partition=standard
+```
+
+```
+#SBATCH --partition=windfall
+```
+
+
 ### irods
 
 ``iinit`` standard command to get irods started doesn't work on my head node but does in interactive
