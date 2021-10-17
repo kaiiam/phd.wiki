@@ -26,6 +26,8 @@ bowtie index folder is in:
 
 `va` // shows allocation remaining on HPC.
 
+`uquota`
+
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
 
 
