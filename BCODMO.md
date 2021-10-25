@@ -19,6 +19,8 @@ https://github.com/BCODMO/Ontology_Lookup_Service
 
 [Data Managers - Parameter Mapping](https://trello.com/b/zy2sQTEM/data-managers-parameter-mapping)
 
+[bco-dmo-semantic-data-project](https://trello.com/b/LQA6p4oU/bco-dmo-semantic-data-project)
+
 
 see [drive folder](https://drive.google.com/drive/u/0/folders/162WnSf6H8VH36z8A7OQb1rU9aoa1xPaz)
 
