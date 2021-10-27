@@ -31,9 +31,12 @@ sh bin/tarql --ntriples ../../examples/sample-2.sparql ../../examples/TechCrunch
 sh bin/tarql ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv
 sh bin/tarql ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv > ../../examples/outputs/test1.ttl
 sh bin/tarql --ntriples ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv > ../../examples/outputs/test1.rdf
-
-
 sh bin/tarql ../../examples/sample-arsenal-table_2.sparql ../../examples/arsenal_table_2.csv > ../../examples/outputs/arsenal.ttl
 
+tarql /Users/kai/Desktop/software/tarql/examples/sample-2.sparql /Users/kai/Desktop/software/tarql/examples/TechCrunchcontinentalUSA.csv
 
 ```
+
+in `~/Desktop/scratch/planet_microbe/planet_microbe_functional_annotation_scripts/triples`
+
+Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_out.ttl`
