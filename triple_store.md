@@ -48,3 +48,15 @@ Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_ou
 
 > Tarql is actually built using the Jena toolkit (ARQ), which means that it has many of the same capabilities and limitations that the Jena/Fuseki2 RDF server has, and can be extended in the same way that ARQ can (see https://jena.apache.org/documentation/query/library-function.html for details about the ARQ extension library).
 
+## [ARQ (SPARQL)](https://jena.apache.org/documentation/query/index.html)
+
+For RDF queries (I'm pretty sure this is what I used in my masters).
+
+## [TDB](https://jena.apache.org/documentation/tdb/index.html)
+
+Tripple store, Peter said to use tbd2. [TDB2](https://jena.apache.org/documentation/tdb2/)
+
+
+## [Fuseki](https://jena.apache.org/documentation/fuseki2/index.html)
+
+Expose triples as a SPARQL end-point accessible over HTTP. Peter said to use most recent Fuseki as a front end for data management (along with TBD). 
