@@ -39,4 +39,6 @@ tarql /Users/kai/Desktop/software/tarql/examples/sample-2.sparql /Users/kai/Desk
 
 in `~/Desktop/scratch/planet_microbe/planet_microbe_functional_annotation_scripts/triples`
 
-Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_out.ttl`
+Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_out.ttl` //original csv version with just go term and count
+
+`tarql --tabs --dedup 100 mini_test_go_out_sample.sparql mini_test_go_out_sample.tsv > mini_test_go_out_sample.ttl`
