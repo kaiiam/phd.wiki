@@ -6,7 +6,7 @@ https://tarql.github.io/
 
 https://github.com/tarql/tarql
 
-blog posts about Tarql: https://www.bobdc.com/blog/tarql/ https://thecaglereport.com/2021/05/18/using-tarql-to-convert-excel-spreadsheets-to-rdf/
+blog posts about Tarql: https://www.bobdc.com/blog/tarql/, https://thecaglereport.com/2021/05/18/using-tarql-to-convert-excel-spreadsheets-to-rdf/, https://www.bobdc.com/blog/sparqlcsvjoin/
 
 ### From https://tarql.github.io/docs/:
 
@@ -42,3 +42,9 @@ in `~/Desktop/scratch/planet_microbe/planet_microbe_functional_annotation_script
 Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_out.ttl` //original csv version with just go term and count
 
 `tarql --tabs --dedup 100 mini_test_go_out_sample.sparql mini_test_go_out_sample.tsv > mini_test_go_out_sample.ttl`
+
+
+# [Apache Jena](https://jena.apache.org/)
+
+> Tarql is actually built using the Jena toolkit (ARQ), which means that it has many of the same capabilities and limitations that the Jena/Fuseki2 RDF server has, and can be extended in the same way that ARQ can (see https://jena.apache.org/documentation/query/library-function.html for details about the ARQ extension library).
+
