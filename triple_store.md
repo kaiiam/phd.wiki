@@ -20,11 +20,18 @@ brew install maven //On my mac linux different
 mvn clean install -DskipTests //Make sure to be in the tarql/ directory
 
 
+// probably be good to add the `/target/appassembler/bin/` to PATH so it can be used anywhere
+
 ### testing
 
 cd target/appassembler //get to tarql executable
 
 
 sh bin/tarql --ntriples ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv
+
+sh bin/tarql ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv
+
+sh bin/tarql --ntriples ../../examples/sample-2.sparql ../../examples/TechCrunchcontinentalUSA.csv > ../../examples/outputs/test1.rdf
+
 
 ```
