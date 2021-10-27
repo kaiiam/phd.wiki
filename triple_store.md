@@ -6,7 +6,7 @@ https://tarql.github.io/
 
 https://github.com/tarql/tarql
 
-https://www.bobdc.com/blog/tarql/ blog post about Tarql
+blog posts about Tarql: https://www.bobdc.com/blog/tarql/ https://thecaglereport.com/2021/05/18/using-tarql-to-convert-excel-spreadsheets-to-rdf/
 
 ### From https://tarql.github.io/docs/:
 
