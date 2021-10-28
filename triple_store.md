@@ -51,6 +51,9 @@ in `test3`
 
 `tarql -H --tabs --dedup 100 test2.sparql test_headerless.tsv > test3.ttl`
 
+in `test4`
+
+`tarql -H --tabs --dedup 100 go.sparql go_input.tsv > test4.ttl`
 
 
 
