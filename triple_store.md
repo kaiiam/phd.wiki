@@ -99,6 +99,12 @@ For RDF queries (I'm pretty sure this is what I used in my masters).
 
 Tripple store, Peter said to use tbd2. [TDB2](https://jena.apache.org/documentation/tdb2/)
 
+https://jena.apache.org/documentation/tdb2/tdb2_admin.html
+
+https://jena.apache.org/documentation/tdb2/tdb2_cmds.html // this is super helpful
+
+https://jena.apache.org/documentation/tdb/faqs.html
+
 
 ## [Fuseki](https://jena.apache.org/documentation/fuseki2/index.html)
 
