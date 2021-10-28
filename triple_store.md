@@ -39,9 +39,20 @@ tarql /Users/kai/Desktop/software/tarql/examples/sample-2.sparql /Users/kai/Desk
 
 in `~/Desktop/scratch/planet_microbe/planet_microbe_functional_annotation_scripts/triples`
 
+in `test1`
+
 Run `tarql --tabs mini_test_go_out.sparql mini_test_go_out.tsv > mini_test_go_out.ttl` //original csv version with just go term and count
 
+in `test2`
+
 `tarql --tabs --dedup 100 mini_test_go_out_sample.sparql mini_test_go_out_sample.tsv > mini_test_go_out_sample.ttl`
+
+in `test3`
+
+`tarql -H --tabs --dedup 100 test2.sparql test_headerless.tsv > test3.ttl`
+
+
+
 
 
 # [Apache Jena](https://jena.apache.org/)
