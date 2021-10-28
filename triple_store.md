@@ -62,6 +62,35 @@ in `test4`
 
 > Tarql is actually built using the Jena toolkit (ARQ), which means that it has many of the same capabilities and limitations that the Jena/Fuseki2 RDF server has, and can be extended in the same way that ARQ can (see https://jena.apache.org/documentation/query/library-function.html for details about the ARQ extension library).
 
+### installing apache jena
+
+downloaded tar.gz from https://jena.apache.org/download/index.cgi
+
+`gunzip -c apache-jena-4.2.0.tar.gz | tar xopf -`
+
+add to path
+
+```
+# Apache Jena
+export JENA_HOME=/Users/kai/scripts/apache-jena-4.2.0/
+export PATH=$PATH:$JENA_HOME/bin
+```
+
+unfortunately this didn't quite work it sees the scripts but the java version is wrong. Probably like [this post](https://stackoverflow.com/questions/52671412/error-a-jni-error-has-occurred-please-check-your-installation-and-try-again#52671484)
+
+fixed it with the following to my .bash_profile
+
+```
+export JAVA_8_HOME=$(/usr/libexec/java_home -v1.8)
+export JAVA_12_HOME=$(/usr/libexec/java_home -v12)
+
+alias java8='export JAVA_HOME=$JAVA_8_HOME'
+alias java12='export JAVA_HOME=$JAVA_12_HOME'
+
+# default to Java 12
+java12
+```
+
 ## [ARQ (SPARQL)](https://jena.apache.org/documentation/query/index.html)
 
 For RDF queries (I'm pretty sure this is what I used in my masters).
