@@ -112,7 +112,20 @@ Expose triples as a SPARQL end-point accessible over HTTP. Peter said to use mos
 
 [fuseki-quick-start](https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html) will need [Apache Tomcat](http://tomcat.apache.org/) for it's webapp service.
 
+https://jena.apache.org/documentation/fuseki2/fuseki-layout.html
+
+[This post](http://wiki.bitplan.com/index.php/Apache_Jena) has some scripts to automate these processes which might be useful.
+
+
+in theory the following command should work `fuseki-server --tdb2 --loc=DB --update /test_DB` but it's giving an error about the db is TBD2 and I'm not using the right version of the server so I should use the --tbd2 flag but I am maybe a mac OS issue?
 
 ### [Apache Tomcat](http://tomcat.apache.org/)
 
+[downloads](https://tomcat.apache.org/download-80.cgi)
+
 To install on my computer followed the directions in [this post](https://jeongwhanchoi.medium.com/how-to-install-apache-tomcat-on-mac-os-x-605b1cb55252) it worked when I go to `http://localhost:8080/`
+
+```
+apache-tomcat-8.5.72/bin$ ./startup.sh
+
+```
