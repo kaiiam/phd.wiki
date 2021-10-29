@@ -110,14 +110,29 @@ https://jena.apache.org/documentation/tdb/faqs.html
 
 Expose triples as a SPARQL end-point accessible over HTTP. Peter said to use most recent Fuseki as a front end for data management (along with TBD). 
 
-[fuseki-quick-start](https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html) will need [Apache Tomcat](http://tomcat.apache.org/) for it's webapp service.
+[fuseki-quick-start](https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html) will need [Apache Tomcat](http://tomcat.apache.org/) for it's webapp service. 
 
 https://jena.apache.org/documentation/fuseki2/fuseki-layout.html
 
 [This post](http://wiki.bitplan.com/index.php/Apache_Jena) has some scripts to automate these processes which might be useful.
 
+````
+./fuseki-server
+http://localhost:3030/
+```
+works to get the local host version
 
-in theory the following command should work `fuseki-server --tdb2 --loc=DB --update /test_DB` but it's giving an error about the db is TBD2 and I'm not using the right version of the server so I should use the --tbd2 flag but I am maybe a mac OS issue?
+in theory from [fuseki-webapp docs](https://jena.apache.org/documentation/fuseki2/fuseki-webapp.html) the following command should work `fuseki-server --tdb2 --loc=DB --update /test_DB` but it's giving an error about the db is TBD2 and I'm not using the right version of the server so I should use the --tbd2 flag but I am maybe a mac OS issue? I also tried the following with the same issue.
+
+```
+java -jar fuseki-server.jar --tdb2 --loc=/Users/kai/Desktop/scratch/planet_microbe/planet_microbe_functional_annotation_scripts/triples/tbd2/DB /test_DB
+```
+
+Other posts [fuseki-it-really-is-that-easy](https://semanticwebrecipes.wordpress.com/2014/07/17/fuseki-it-really-is-that-easy/) with some java code for queries. [JENA-1930](https://issues.apache.org/jira/browse/JENA-1930?attachmentSortBy=fileName), https://stackoverflow.com/questions/63874908/fuseki-configuration, https://github.com/apache/jena/blob/main/jena-fuseki2/jena-fuseki-webapp/src/main/java/org/apache/jena/fuseki/cmd/FusekiCmd.java, http://loopasam.github.io/jena-doc/documentation/serving_data/
+
+More doc pages: [fuseki-configuration](https://jena.apache.org/documentation/fuseki2/fuseki-configuration.html)
+
+
 
 ### [Apache Tomcat](http://tomcat.apache.org/)
 
