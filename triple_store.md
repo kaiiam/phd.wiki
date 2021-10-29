@@ -109,3 +109,5 @@ https://jena.apache.org/documentation/tdb/faqs.html
 ## [Fuseki](https://jena.apache.org/documentation/fuseki2/index.html)
 
 Expose triples as a SPARQL end-point accessible over HTTP. Peter said to use most recent Fuseki as a front end for data management (along with TBD). 
+
+[fuseki-quick-start](https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html) will need [Apache Tomcat](http://tomcat.apache.org/) for it's webapp service.
