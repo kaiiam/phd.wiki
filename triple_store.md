@@ -111,3 +111,8 @@ https://jena.apache.org/documentation/tdb/faqs.html
 Expose triples as a SPARQL end-point accessible over HTTP. Peter said to use most recent Fuseki as a front end for data management (along with TBD). 
 
 [fuseki-quick-start](https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html) will need [Apache Tomcat](http://tomcat.apache.org/) for it's webapp service.
+
+
+### [Apache Tomcat](http://tomcat.apache.org/)
+
+To install on my computer followed the directions in [this post](https://jeongwhanchoi.medium.com/how-to-install-apache-tomcat-on-mac-os-x-605b1cb55252) it worked when I go to `http://localhost:8080/`
