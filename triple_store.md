@@ -134,6 +134,8 @@ Other posts [fuseki-it-really-is-that-easy](https://semanticwebrecipes.wordpress
 More doc pages: [fuseki-configuration](https://jena.apache.org/documentation/fuseki2/fuseki-configuration.html)
 
 
+https://github.com/apache/jena/tree/main/jena-fuseki2/examples from example `config-text-tdb2.ttl` I can run `fuseki-server --config=config2.ttl` with the location of the TBD2 database modified and it works to query it. 
+
 
 ### [Apache Tomcat](http://tomcat.apache.org/)
 
