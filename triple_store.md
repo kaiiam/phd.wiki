@@ -136,6 +136,8 @@ More doc pages: [fuseki-configuration](https://jena.apache.org/documentation/fus
 
 https://github.com/apache/jena/tree/main/jena-fuseki2/examples from example `config-text-tdb2.ttl` I can run `fuseki-server --config=config2.ttl` with the location of the TBD2 database modified and it works to query it. Perhaps see https://jena.apache.org/documentation/fuseki2/fuseki-configuration.html and https://jena.apache.org/documentation/fuseki2/fuseki-main.html
 
+[apache sparql tutorials](https://jena.apache.org/tutorials/sparql.html)
+
 
 ### [Apache Tomcat](http://tomcat.apache.org/)
 
