@@ -50,6 +50,8 @@ in `results/completed/`
 
 `rm */step_05_chunk_reads/ -r`
 
+`rm */step_06_get_orfs/ -r`
+
 
 ### irods
 
