@@ -44,6 +44,12 @@ bowtie index folder is in:
 #SBATCH --partition=windfall
 ```
 
+### Cleaning up to save space
+
+in `results/completed/`
+
+`rm */step_05_chunk_reads/ -r`
+
 
 ### irods
 
