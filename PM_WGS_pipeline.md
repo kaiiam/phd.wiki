@@ -69,6 +69,32 @@ https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation
 
 https://public.confluence.arizona.edu/display/UAHPC/Puma+Quick+Start
 
+### Redo List
+
+
+```
+SRR5002349
+SRR9178501_1
+SRR9178319_1
+SRR9178098_1
+SRR9178375_1
+SRR5002378
+SRR5002337
+SRR9178233_1
+SRR9178483_1
+SRR9178089_1
+SRR5002311
+SRR5002344
+SRR9178407_1
+SRR9178147_1
+SRR9178359_1
+SRR9178281_1
+SRR5002319
+SRR9178156_1
+SRR9178118_1
+```
+
+
 
 ### run failures
 
