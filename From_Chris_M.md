@@ -6,6 +6,12 @@
 
 ### [Creating package-specific term sets for sample metadata standards](https://docs.google.com/document/d/1Og8ItpyDTBZ1M6WiATTXHea-QZ_tx5ISx05dyhIfbw8/edit?pli=1)
 
+
+### PM paper 3
+
+https://microbiomedata.github.io/nmdc-schema/OmicsProcessing/ https://bioregistry.io/registry/biosample http://bioregistry.io/registry/insdc.run
+
+
 ### [Modularization on OBO, with focus on ENVO](https://docs.google.com/document/d/1i0-mj_gY42h9Ko8ij4SQ4LvCAXKCRwXXSAFyNsbQomU/edit#)
 
 [yasgui](https://triply.cc/docs/yasgui) SPARQL Editor and more.
