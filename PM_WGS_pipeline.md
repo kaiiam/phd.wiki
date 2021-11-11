@@ -11,6 +11,8 @@ copied matt's verison's `bowtie.simg` to my `singlarity` dir
 bowtie index folder is in:
 /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/planet-microbe-functional-annotation/data copy that into my version of the git repo so that the whole thing is portable
 
+`bash/run_start_lookup_server.sh` has the wall time for the interpro server this was only at 12 hence why thing were failing. Matt will make some fixes and I'll reclone the repo and start it again. Making sure that jobs are finishing correctly. I can also use elgato windfall to potentially get lots of nodes.
+
 **submit the main snakemake job which will submit other jobs** need to make sure this isnt' submitting too many 
 
 `sbatch run_snakemake.sh` //submission for single-threaded version
