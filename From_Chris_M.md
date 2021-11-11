@@ -8,6 +8,7 @@
 
 ### [Modularization on OBO, with focus on ENVO](https://docs.google.com/document/d/1i0-mj_gY42h9Ko8ij4SQ4LvCAXKCRwXXSAFyNsbQomU/edit#)
 
+[yasgui](https://triply.cc/docs/yasgui) SPARQL Editor and more.
 
 * [Frazil ice issue](https://github.com/EnvironmentOntology/envo/issues/963#issuecomment-639246403) where Chris rants about equivalence classes
 
