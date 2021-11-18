@@ -15,9 +15,11 @@ bowtie index folder is in:
 
 **submit the main snakemake job which will submit other jobs** need to make sure this isnt' submitting too many 
 
-`sbatch run_snakemake.sh` //submission for single-threaded version
+`sh submit_snakemake.sh` // New version submisson
 
-//old  `sbatch submit_snakemake.sh` //submission for multi-threaded version
+`sbatch run_snakemake.sh` //submission for old single-threaded version
+
+//old  `sbatch submit_snakemake.sh` //submission for old multi-threaded version
 
 
 `squeue -u kblumberg`
