@@ -2,6 +2,8 @@
 
 https://github.com/jamesaoverton/cob-data-demo
 
+https://drive.google.com/drive/u/0/folders/13Ema8Ev-7fiP-pAvJIFtS9rZIV2rs5es Update version see COBQuantatativeValues-20210914.pdf
+
 # Units
 
 [Units for OBO doc](https://docs.google.com/document/d/1_YAvYsaPWpwN35laB27k2vDFv_dOGk-o0jYz5uRn9aU/edit#)
