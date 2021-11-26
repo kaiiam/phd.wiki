@@ -17,10 +17,7 @@ bowtie index folder is in:
 
 `sh submit_snakemake.sh` // New version submisson Can change `JOBNAME` for batches.
 
-`sbatch run_snakemake.sh` //submission for old single-threaded version
-
-//old  `sbatch submit_snakemake.sh` //submission for old multi-threaded version
-
+For `run_snakemake.sh` // Modify the `-j` job number for number of snakejobs. Note I have slighly modified this to be on windfall
 
 `squeue -u kblumberg`
 
@@ -122,6 +119,11 @@ SRR9178118_1
 
 
 # old
+
+`sbatch run_snakemake.sh` //submission for old single-threaded version
+
+//old  `sbatch submit_snakemake.sh` //submission for old multi-threaded version
+
 
 
 ### Debugging the snakemake pipeline steps should be:
