@@ -1,17 +1,5 @@
 `cd /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/`
 
-modify the cluster.yml and config.yml files
-
-add `out` and `err` directories
-
-Change `run_snakemake.sh` pm_env to `snakemake` and path for cd to my version.
-
-copied matt's verison's `bowtie.simg` to my `singlarity` dir
-
-bowtie index folder is in:
-/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/planet-microbe-functional-annotation/data copy that into my version of the git repo so that the whole thing is portable
-
-`bash/run_start_lookup_server.sh` has the wall time for the interpro server this was only at 12 hence why thing were failing. Matt will make some fixes and I'll reclone the repo and start it again. Making sure that jobs are finishing correctly. I can also use elgato windfall to potentially get lots of nodes.
 
 **submit the main snakemake job which will submit other jobs** need to make sure this isnt' submitting too many 
 
@@ -32,6 +20,23 @@ For `run_snakemake.sh` // Modify the `-j` job number for number of snakejobs. No
 `du -sh kai/` size of directory 
 
 `scp kblumberg@sftp.hpc.arizona.edu:/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/bash/check_qc.sh .`
+
+
+### Initial setup
+
+modify the cluster.yml and config.yml files
+
+add `out` and `err` directories
+
+Change `run_snakemake.sh` pm_env to `snakemake` and path for cd to my version.
+
+copied matt's verison's `bowtie.simg` to my `singlarity` dir
+
+bowtie index folder is in:
+/xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/planet-microbe-functional-annotation/data copy that into my version of the git repo so that the whole thing is portable
+
+`bash/run_start_lookup_server.sh` has the wall time for the interpro server this was only at 12 hence why thing were failing. Matt will make some fixes and I'll reclone the repo and start it again. Making sure that jobs are finishing correctly. I can also use elgato windfall to potentially get lots of nodes.
+
 
 
 ### sbatch headers
@@ -69,53 +74,6 @@ iget -PT /iplant/home/shared/planetmicrobe/sra/SRR4831663.fastq.gz /xdisk/bhurwi
 https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation
 
 https://public.confluence.arizona.edu/display/UAHPC/Puma+Quick+Start
-
-### Redo List
-
-
-```
-SRR5002308
-SRR5002313
-SRR9178237_1
-SRR5002388
-SRR5720237_1
-SRR9178091_1
-SRR5720251_1
-SRR5720282_1
-SRR5720279_1
-SRR5002397
-SRR5720342_1
-SRR9178489_1
-SRR5720276_1
-SRR9178197_1
-SRR5720233_1
-SRR5720337_1
-SRR5002331
-SRR5720231_1
-SRR5002401
-SRR9178082_1
-SRR9178356_1
-SRR9178101_1
-SRR5002349
-SRR9178501_1
-SRR9178319_1
-SRR9178098_1
-SRR9178375_1
-SRR5002378
-SRR5002337
-SRR9178233_1
-SRR9178483_1
-SRR9178089_1
-SRR5002311
-SRR5002344
-SRR9178407_1
-SRR9178147_1
-SRR9178359_1
-SRR9178281_1
-SRR5002319
-SRR9178156_1
-SRR9178118_1
-```
 
 
 # old
