@@ -39,6 +39,19 @@ bowtie index folder is in:
 
 `bash/run_start_lookup_server.sh` has the wall time for the interpro server this was only at 12 hence why thing were failing. Matt will make some fixes and I'll reclone the repo and start it again. Making sure that jobs are finishing correctly. I can also use elgato windfall to potentially get lots of nodes.
 
+### TODO
+
+
+Write 3 scripts to get quality report normalization and sample cutoff information
+
+1) for step 2 to grep > for the number of reads that passed qc then | wc -l 
+
+2) For step 4 to get the number of predicted ORFS from the .faa files again grep for > 
+
+3) For the data files: do something like `gunzip -c SRR1786608_1.fastq.gz | wc -l` to see how many reads we actually have divide by 4 we should drop samples that reduce too much between this and step 2
+
+
+
 
 
 ### sbatch headers
