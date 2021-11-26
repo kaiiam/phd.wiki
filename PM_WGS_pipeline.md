@@ -1,11 +1,13 @@
 `cd /xdisk/bhurwitz/mig2020/rsgrps/bhurwitz/kai/planet-microbe-functional-annotation/`
 
 
-**submit the main snakemake job which will submit other jobs** need to make sure this isnt' submitting too many 
+**submit the main snakemake job which will submit other jobs** 
 
 `sh submit_snakemake.sh` // New version submisson Can change `JOBNAME` for batches.
 
 For `run_snakemake.sh` // Modify the `-j` job number for number of snakejobs. Note I have slighly modified this to be on windfall
+
+Make sure to clean `out` and `err` directories.
 
 `squeue -u kblumberg`
 
