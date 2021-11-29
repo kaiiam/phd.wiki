@@ -100,6 +100,11 @@ SRR9178506_1/
 
 in `results/completed/`
 
+
+`rm */bowtie/ -r`
+
+`rm */step_01_trimming/ -r`
+
 `rm */step_05_chunk_reads/ -r`
 
 `rm */step_06_get_orfs/ -r`
