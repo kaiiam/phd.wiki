@@ -44,7 +44,9 @@ bowtie index folder is in:
 
 Write 3 scripts to get quality report normalization and sample cutoff information
 
-1) for step 2 to grep > for the number of reads that passed qc then | wc -l 
+1) for step 2 to grep > for the number of reads that passed qc then | wc -l, instead can do `grep -r "sequences" log` to get the line from the log.
+
+
 
 2) For step 4 to get the number of predicted ORFS from the .faa files again grep for > e.g. `grep -c "^>" file.faa`
 
