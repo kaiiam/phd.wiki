@@ -46,41 +46,9 @@ Write 3 scripts to get quality report normalization and sample cutoff informatio
 
 1) for step 2 to grep > for the number of reads that passed qc then | wc -l 
 
-2) For step 4 to get the number of predicted ORFS from the .faa files again grep for > e.g. `grep -c "^>" file.fasta`
+2) For step 4 to get the number of predicted ORFS from the .faa files again grep for > e.g. `grep -c "^>" file.faa`
 
 3) For the data files: do something like `gunzip -c SRR1786608_1.fastq.gz | wc -l` to see how many reads we actually have divide by 4 we should drop samples that reduce too much between this and step 2
-
-
-
-
-## Redo Lists
-
-### Run_1
-
-```
-SRR1787940_1/
-SRR1790676_1/
-SRR5002313/
-SRR5002373/
-SRR5002379/
-SRR5002384/
-SRR5002401/
-SRR5123274/
-SRR5123275/
-SRR5720230_1/
-SRR5720255_1/
-SRR5720261_1/
-SRR9178082_1/
-SRR9178218_1/
-SRR9178274_1/
-SRR9178275_1/
-SRR9178287_1/
-SRR9178317_1/
-SRR9178372_1/
-SRR9178498_1/
-SRR9178506_1/
-```
-
 
 
 
