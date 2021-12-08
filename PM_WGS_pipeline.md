@@ -7,6 +7,8 @@
 
 For `run_snakemake.sh` // Modify the `-j` job number for number of snakejobs. Note I have slighly modified this to be on windfall
 
+Modify the `config/config.yml` file to the list of samples. 
+
 Make sure to clean `out` and `err` directories.
 
 `squeue -u kblumberg`
