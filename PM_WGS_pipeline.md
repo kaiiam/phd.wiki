@@ -42,15 +42,22 @@ bowtie index folder is in:
 `bash/run_start_lookup_server.sh` has the wall time for the interpro server this was only at 12 hence why thing were failing. Matt will make some fixes and I'll reclone the repo and start it again. Making sure that jobs are finishing correctly. I can also use elgato windfall to potentially get lots of nodes.
 
 
-### last samples:
+### Final data trim list:
 
 ```
-ERR599105_1
-ERR599131_1
-ERR599155_1
+ERR599230_1
+ERR599162_1
+ERR599220_1
+ERR873960_1
+ERR873967_1
+ERR873963_1
+ERR873959_1
+ERR599213_1
+ERR599227_1
+ERR873968_1
 ```
 
-### TODO
+### Stats Done
 
 
 Write 3 scripts to get quality report normalization and sample cutoff information see `summary_stats/` dir. Have these along with scripts for functional and taxonomic richness. 
