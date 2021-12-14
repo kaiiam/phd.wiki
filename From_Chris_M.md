@@ -11,7 +11,9 @@
 
 https://microbiomedata.github.io/nmdc-schema/OmicsProcessing/ https://bioregistry.io/registry/biosample http://bioregistry.io/registry/insdc.run
 
-### ontolog discussion form https://groups.google.com/g/ontolog-forum/c/qBROcUuycdI
+### ontolog discussion form Dec 2021
+
+https://groups.google.com/g/ontolog-forum/c/qBROcUuycdI
 
 https://github.com/SDG-InterfaceOntology/sdgio/issues/237 -> Add ontology-term-root annotations to hide BFO terms
 
