@@ -11,6 +11,12 @@
 
 https://microbiomedata.github.io/nmdc-schema/OmicsProcessing/ https://bioregistry.io/registry/biosample http://bioregistry.io/registry/insdc.run
 
+### ontolog discussion form https://groups.google.com/g/ontolog-forum/c/qBROcUuycdI
+
+https://github.com/SDG-InterfaceOntology/sdgio/issues/237 -> Add ontology-term-root annotations to hide BFO terms
+
+https://github.com/BFO-ontology/BFO/issues/221 -> BFON Normalized BFO
+
 
 ### [Modularization on OBO, with focus on ENVO](https://docs.google.com/document/d/1i0-mj_gY42h9Ko8ij4SQ4LvCAXKCRwXXSAFyNsbQomU/edit#)
 
