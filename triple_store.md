@@ -116,7 +116,8 @@ https://jena.apache.org/documentation/fuseki2/fuseki-layout.html
 
 [This post](http://wiki.bitplan.com/index.php/Apache_Jena) has some scripts to automate these processes which might be useful.
 
-````
+
+```
 ./fuseki-server
 http://localhost:3030/
 ```
