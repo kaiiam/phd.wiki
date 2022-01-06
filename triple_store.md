@@ -120,6 +120,7 @@ https://jena.apache.org/documentation/fuseki2/fuseki-layout.html
 ./fuseki-server
 http://localhost:3030/
 ```
+
 works to get the local host version
 
 in theory from [fuseki-webapp docs](https://jena.apache.org/documentation/fuseki2/fuseki-webapp.html) the following command should work `fuseki-server --tdb2 --loc=DB --update /test_DB` but it's giving an error about the db is TBD2 and I'm not using the right version of the server so I should use the --tbd2 flag but I am maybe a mac OS issue? I also tried the following with the same issue.
