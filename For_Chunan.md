@@ -1,4 +1,6 @@
 
+# From EBI
+
 https://www.ebi.ac.uk/metagenomics/browse?lineage=root:Host-associated:Human:Skin#studies 35 studies, sort by samples
 
 1) Gene-Environment Interactions at the Skin Surface, says it has timepoints, amplicon
@@ -146,3 +148,32 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 Says only 1 sample but ther are actually 531 samples. Has an associated paper maybe worth looking at the paper and seeing if there anything to it that you can use. 
 
 > Skin swabs were collected from the lesional skin of a large cohort of atopic dermatitis and psoriasis patients and subjected to 16S rRNA sequencing on the Roche 454 platform.
+
+
+# From NCBI
+
+### https://www.ncbi.nlm.nih.gov/bioproject/782120 `human skin metagenome`
+
+Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
+One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/779324 `Skin microbiota in atopic dermatitis` maybe? Lots of samples but less metadata. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/750391 `The human skin and oral microbiome in healthy individuals with psoriasis risk factor LCE3B/C-del` Maybe metadata is a bit subpar. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/743060 if you can find (Nejman et al. Science 2020) as a paper to get context. Biosamples are soil. Forget this. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/736423 Aging Associated Changes in the Adult Human Skin Microbiome and the Host Factors That Affect Skin Microbiome Composition lots of samples but doesnt' look like we can infer the ages. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/735376 `Human Skin Microbiome Data` treatments of skin before and after swimming in the ocean. Maybe could work. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/715292 `human skin microbe` 
+
+
+> To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
