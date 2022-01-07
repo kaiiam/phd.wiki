@@ -17,7 +17,7 @@ Lots of samples 1484, theoretical has different treatment groups but lacks metad
 
 4) Flores_forehead_EBI
 
-760 samples all forehead skin, amplicon. Might be timepoints based on the lables but hard to tell. Unpublished and not well doccumented.
+760 samples all forehead skin, amplicon. Might be timepoints based on the lables but hard to tell. Unpublished and not well doccumented. https://www.ncbi.nlm.nih.gov/bioproject/265952 better on NCBI.
 
 5) Body site is a more determinant factor than human population diversity in healthy skin microbiome
 
@@ -81,7 +81,7 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 19) Flores_palm_EBI	
 
-109 samples, seem like it's related to 4. May or maynot be able to make sense of these labels to make a coherent dataset. No publication. Amplicon
+109 samples, seem like it's related to 4. May or maynot be able to make sense of these labels to make a coherent dataset. No publication. Amplicon. Better on NCBI https://www.ncbi.nlm.nih.gov/bioproject/265951 932 samples PCR amplicon. Lots of metadata in biosamples uberon terms diseases like chicken pox etc could be cool. 
 
 20) Human Skin Microbiome Metagenome
 
@@ -525,6 +525,23 @@ and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontac
 > In this study, we explored the differences in the bacterial community structure associated with seven skin sites in 71 healthy Chinese over six days and its correlations with age, gender, physical skin parameters, and whether participants lived in an urban versus suburban location of the same city
 
 In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/268694
+
+`Skin microbiome associated with atopic dermatitis` 324 samples legion and non legion. Adult vs child (or similar factor). I think has associated metatranscriptom https://www.ncbi.nlm.nih.gov/bioproject/268353 but not public.
+
+
+### https://www.ncbi.nlm.nih.gov/biosample/3198317
+
+`The microbiological signature of human cutaneous leishmaniasis lesions` chronic skin ulcers only 10 samples but maybe enough metadata to be interesting disease stage treatment age sex sample location. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/266117
+
+Viruses if desired? Some more similar things not noted above. 
+
+
 
 
 ## NEXT STEPS
