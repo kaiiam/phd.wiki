@@ -177,3 +177,113 @@ One of the most prevalence and challenging problems for elderly in Japan is the 
 
 
 > To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
+
+Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/707369 
+
+`Deciphering the role of skin surface microbiome on skin health: an integrative multi-omics approach reveals three distinct microbial / metabolic clusters` Has age gender and skin site. Only 16 samples but decent metadata. Amplicon. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/704382
+
+Puberty associated changes in skin (longitudinal study) 327 samples has associated paper could mine this. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/701447
+
+70 samples has data on patient age and gender but just "skin" nothing more specific. Amplicon. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/668051
+
+`Allergy, living environment, lifestyle as well as skin and gut microbiota in dogs and their owners` sounds like Alise's Lab with a large questionaire, unfortunately useless without the metadata bout the dogs/environments. Alise?
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/657878
+
+`16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study`
+
+2 associated publications a ton of supplemental metadata could be interesting. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/650212
+
+idea is good but metadata is missing. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/649052
+
+`Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` Mabye. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/636582
+
+`Perioral skin in healthy subjects vs. perioral dermatitis`
+
+has data on dermitological disorder sex face or hand dominant hand. Could be cool 88 samples. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/627798
+
+`Human Facial Skin Mycobiomes in Korea Women with Sensitive and Non-sensitive Skin`
+
+Maybe if you want fungus. Has seemingly assocatied project `Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` https://www.ncbi.nlm.nih.gov/bioproject/627788 which is microbiomes. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/609424
+
+`Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers` Could be cool if you can figure out the treaments, not clear from the metadata but age and sex it. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA604820
+
+would be very cool with antibiotic treatments but I don't see any data. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/599738
+
+Could be cool across elevations but data isn't clear. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/723064
+
+`Taxonomic profiling of skin microbiome and correlation with clinical skin parameters in healthy Koreans.` Can get young vs old and male vs female 102 samples. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/687260
+
+`Fecal and skin sample collection from hidradenitis suppurativa and healthy subjects` lesion non-lesions but only a few skin samples. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/655369
+
+`Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa` 
+
+> Eight DEB patients were sampled at three different sites: untreated wound, perilesional skin and normal (uninvolved) skin.
+
+Maybe
+
+### https://www.ncbi.nlm.nih.gov/bioproject/614390
+
+`Knight infant time series - 1` massive 1000 sample dataset with lots of metadata maybe look at?
+
+### https://www.ncbi.nlm.nih.gov/bioproject/614389
+
+`MG_baby timeseries` similar to above also about babies and metadata about parents. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/612439
+
+`Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds`
+
+Wounds mabye relevant but metadata is unclear to me
+
+### https://www.ncbi.nlm.nih.gov/bioproject/561219
+
+`Microbial composition of diabetic skin`
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/559803
+
+`Impact of topical emollient therapy with sunflower seed oil on the skin and gut microbiomes of children with severe acute malnutrition in Bangladesh` 1190 samples with treatment famine status and skin or fecal samples. Maybe not. 
+
+## NEXT STEPS
+
+Continue with search `https://www.ncbi.nlm.nih.gov/bioproject` with `human skin metagenome` 251 results some are the above but there are new different ones. At result 96
