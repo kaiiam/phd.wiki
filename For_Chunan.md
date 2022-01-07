@@ -25,7 +25,7 @@ Lots of samples 1484, theoretical has different treatment groups but lacks metad
 
 6) Dorrestein_3D_metabolic_map
 
-585 samples, amplicon. Sample lables have free text body sites. Could ontologize and search for these. 
+585 samples, amplicon. Sample lables have free text body sites. Could ontologize and search for these. https://www.ncbi.nlm.nih.gov/bioproject/251922 900 samples in NCBI. Could be used to populate a catolog of UBERON body sites. Lots of metadata but not much more that can be done than that. 
 
 7) Patterns in the skin microbiota differ in children and teenagers between rural and urban environments
 
@@ -543,7 +543,47 @@ Viruses if desired? Some more similar things not noted above.
 
 
 
+### https://www.ncbi.nlm.nih.gov/bioproject/255629
+
+Longitudinal 1625 samples `Longitudinal analysis of microbial interaction between humans and the indoor environment` env skin interplay may or maynot be relevant but could be a good dataset if we choose to do something like that. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/204832
+
+FACTOR experiment. 
+
+89 samples. Comparison of skin microbial communities at the site of mosquito bites. Probaby can get the 2 conditions bit unbit although 16 maybe unavailable? Maybe. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/biosample/994780
+
+FACTOR experiment. `Environmental biodiversity, human microbiota and allergy` Helsinki again Decent metadata stuff about allergy tests etc. Cool if this is something of interest. Have other Factor exps to use if not. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/62343
+
+FACTOR exp? 
+
+`Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/51439
+
+
+Factor experiment. 
+
+`Metagenomic study of the human skin microbiome associated with acne - Demonstration project for Human Microbiome Project (HMP)` 300 biosamples 209 SRA. I see dbGaP study so maybe related to https://www.ncbi.nlm.nih.gov/bioproject/507062? Might be able to scrape subject affected by acne, sex and skin, `study disease	Acne Vulgaris`. Could work. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/46333
+
+Possibly Longitudinal
+
+`Gene-Environment Interactions at the Skin Surface` looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results. 
+
+
 
 ## NEXT STEPS
 
 Continue with search `https://www.ncbi.nlm.nih.gov/bioproject` with `human skin metagenome` 251 results some are the above but there are new different ones. At result 96
+
+
