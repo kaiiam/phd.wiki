@@ -57,7 +57,7 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
 
-191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. 
+191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
 
 14) Understanding the microbial basis of body odor in teenagers and kids
 
@@ -427,6 +427,104 @@ Ulcers  but only 3 samples no.
 ### https://www.ncbi.nlm.nih.gov/bioproject/361246
 
 `Global patterns of 16S rRNA diversity at a depth of millions of sequences per sample - 3 prime` Some skin samples but only has useful metadata about uberon site. 
+
+
+### https://www.ncbi.nlm.nih.gov/biosample/6132259
+
+`Antimicrobial function of skin microbiome in atopic dermatitis` only 40 samples but has skin with/without staph infection lesion site and tissue sample site. Maybe. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/345497
+
+340 SRA. Relationship between the skin microbial communities from a variety of body regions of intimate cohabiting couples. Lots of metadata surveys, where the skin is from. Worth checking out. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/329072
+
+`Puerto Rico and Plantanal` 767  Samples. Lots of metadata longitudinal baby study. Oral Skin and other sites. Perhaps interesting, Questions like the microbiome of any babies that had a C-section.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/326354
+
+`Bacterial colonization and succession in a newly opened hospital` 2756 samples UBERON site data could be to just populate the get me any data bout x body site. Interesting though Not a timeseries. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/325156
+
+`Temporal stability in chronic wound microbiota is associated with poor healing` 382 samples. About diabetic foot ulcers. Lots of metdata (also lots of NA's) but could be interesting about wound healing, diabetes types etc. Timeseries though maybe a bit unclear how to work it out. Amplicon.  Has this seemingly parallel project https://www.ncbi.nlm.nih.gov/bioproject/324668 about fungi same grants and researchers.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/323839
+
+20 more samples about atopic dermatitis (AD). Maybe if you do that topic. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/314604
+
+> Body site is a more determinant factor than human population diversity in healthy skin microbiome
+
+645 more skin site examples. Also has ethic group but probably not a useful metadata field. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/308665
+
+
+More helsinki stuff. 64 samples about skin melanomas decent metadata. 
+
+
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/757535
+
+`An 8-week single centre, double-blind, randomised controlled, home-use study to evaluate effects on skin bacteria and protection of skin with resilience under tracked city environmental aggressors` 582 samples. Can extract timeseries from biosamples along with UBERON terms for sites. Consider checking out. I think pairs with https://www.ncbi.nlm.nih.gov/bioproject/757525 for fungus. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/307679
+
+`Developmental Ecology of the Human Microbiome - Restoration Study of babies.` 1016 samples About vaginal vs C section births but has lots of metdata may or maynot be able to reconstruct the time series or which mother is with which baby. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/298871
+
+`American Gut Project` 32100 biosamples from a vareity of body sites with a ton of metdata maybe not as much skin and the questions are more about diet but could be cool to take the skin from this if making a larger DB of UBERON annotated SKIN sites. MAYBE. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/295605
+
+150 samples metadata not great prob no. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/293586
+
+`Cutaneous Burn Injury Promotes Defects in the Bacterial Microbiome in Autologous Donor Skin: Implications for Skin Grafting Outcomes` Only 25 samples but seems to be burn and not burnt and I think skin grafts. MAYBE. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/286273
+
+Many like this from City University of Hong Kong but barley any metadata so probably not worth it even if 200 samples. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/281460
+
+and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontacted indegious people in South America contains skin samples could be interesting to compare to non indeginous modern folk. 66 samples each.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/270626
+
+300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without absescesses metadata not great but can prob get those control and condition. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/269787
+
+`Human skin microbiota Metagenome` 1364 samples 
+
+> In this study, we explored the differences in the bacterial community structure associated with seven skin sites in 71 healthy Chinese over six days and its correlations with age, gender, physical skin parameters, and whether participants lived in an urban versus suburban location of the same city
+
+In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
 
 
 ## NEXT STEPS
