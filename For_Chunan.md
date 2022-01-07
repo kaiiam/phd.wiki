@@ -284,6 +284,27 @@ Wounds mabye relevant but metadata is unclear to me
 
 `Impact of topical emollient therapy with sunflower seed oil on the skin and gut microbiomes of children with severe acute malnutrition in Bangladesh` 1190 samples with treatment famine status and skin or fecal samples. Maybe not. 
 
+### https://www.ncbi.nlm.nih.gov/bioproject/543491
+
+`Skin microbiome from hidradenitis suppurativa patients`
+
+Maybe has some metadata like `dermatology disorder`.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/542898
+
+`"New insights into the factors driving the skin microbiome"` 2548 samples different skin locations 16S, said they did a questionaire, but it's not linked if you could find it i'd be great, but otherwise it's just decent. Maybe. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/531864
+
+`Longitudinal assessment of the influence of lifestyle homogenization on the microbiome in a cohort of United States Air Force Cadets` Might be cool but it's mostly dust not skin samples it seems. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/522202
+
+`The Fecal, Oral, and Skin Microbiota of Children with Chagas Disease treated with Benznidazole` Work looking into 255 samples (I guess a 3rd of which skin) Lots of metadata including UBERON terms and treatment type. Maybe a time sereies with at least pre and post treatment. **Investigate**
+
+
+
 ## NEXT STEPS
 
 Continue with search `https://www.ncbi.nlm.nih.gov/bioproject` with `human skin metagenome` 251 results some are the above but there are new different ones. At result 96
