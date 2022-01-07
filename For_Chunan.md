@@ -9,11 +9,11 @@ Seems good, lots of samples 2758, part of HMP, MGNIFY has some metadata per samp
 
 2) Moving pictures of the human microbiome
 
-Many samples 1968, has skin oral and fecal, (could subset down to only skin). Amplicon, has some metadata.
+Many samples 1968, has skin oral and fecal, (could subset down to only skin). Amplicon, has some metadata. https://www.ncbi.nlm.nih.gov/bioproject/378368
 
 3) Topical treatment interventions elicit personalized and site-specific shifts in human skin bacterial communities
 
-Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon
+Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon https://www.ncbi.nlm.nih.gov/bioproject/395539 has  it  on NCBI this could be interesting.
 
 4) Flores_forehead_EBI
 
@@ -69,7 +69,7 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 16)  EMG produced TPA metagenomics assembly of PRJNA415710 data set (Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it).	
 
-143 samples. Links to EBI paper maybe. 
+143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710
 
 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
 
@@ -101,7 +101,7 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 23) EMG produced TPA metagenomics assembly of the Human Skin Microbiome Metagenome (human skin metagenome) data set.
 
-94 Samples. Links to 19 and an EBI paper [EBI Metagenomics in 2017: enriching the analysis of microbial communities, from sequence reads to assemblies.](https://www.ebi.ac.uk/metagenomics/publications/29069476)  maybe can get something from there? Maybe of these dataset link to that paper or similar EBI papers. Unfortunately here the metadata is very minimal. Amplicon and assembly probably not useful. 
+94 Samples. Links to 19 and an EBI paper [EBI Metagenomics in 2017: enriching the analysis of microbial communities, from sequence reads to assemblies.](https://www.ebi.ac.uk/metagenomics/publications/29069476)  maybe can get something from there? Maybe of these dataset link to that paper or similar EBI papers. Unfortunately here the metadata is very minimal. Amplicon and assembly probably not useful. https://www.ncbi.nlm.nih.gov/bioproject/496628 
 
 24) Skin metagenomes 
 
@@ -117,7 +117,7 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
 
-33 samples, links to 22) above `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. 
+33 samples, links to 22) above `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
 
 28) EMG produced TPA metagenomics assembly of the Isolation and Identification of the Follicular Microbiome: Implications for Acne Research (PRJNA435265) data set.	
 
@@ -303,6 +303,130 @@ Maybe has some metadata like `dermatology disorder`.
 
 `The Fecal, Oral, and Skin Microbiota of Children with Chagas Disease treated with Benznidazole` Work looking into 255 samples (I guess a 3rd of which skin) Lots of metadata including UBERON terms and treatment type. Maybe a time sereies with at least pre and post treatment. **Investigate**
 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/515382
+
+`Human Skin Microbiomes in Young and Old Women Raw sequence reads` more from Chung-Ang University (Korea). Has young and old skin samples. Many datasets like this. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/510725
+
+`human skin metagenome Targeted loci environmental` 170  samples Maybe has dermis and epidermis  samples and body site. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/507575
+
+`Acne microbiome modulation` 241 biosamples. Description  has  enough  metadata that you might be able to piece this together. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/507062
+
+`Human skin metagenome associated with acne (human)` 82  samples. Has decent metadata and a way to get more though  the dbGaP authorized access system. https://www.ncbi.nlm.nih.gov/bioproject/507061  also  seems to be the same.
+
+
+###  https://www.ncbi.nlm.nih.gov/bioproject/506988
+
+`Metagenomics samples from neuropathic diabetic foot ulcer (DFU) Metagenome` 199  biosamples lots of metadata relevant to  topic.  Check it's  the same as the MGNFIY study. **YES**
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/494939
+
+`Saudi Diabetic foot ulcer microbiome "Investigation of the neuropathic and neuroischemic Diabetic Foot Ulcer Microbiome"`  76SRA  38 biosamples.  ION Torrent WGS but one useful metadata field isolation source  about  the condition.  SRA name also could be  useful e.g. Neuroischaimic ulcer  **Could fit into analysis**.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/493883
+
+`Bacteria communities of human skin` skin several  sites on children between 1 and 10 years of age, along with the participants’ mothers.  Maybe can piece  it together from  metadata?  Maybe not.  
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/483888
+
+`Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on  disease state and skin location. Could be ok.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/482046
+
+`human skin metagenome in Atopic Dermatitis` 29 SRA EXPs which have basic metadata on disease vs control/
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/478488
+
+`Chinese human skin metagenome` 860 samples metdata about sample location but  nothing  interesting  like treatments
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/475901
+
+`16S amplicon sequence analysis of skin microbiomes from Japanese individual` 148 samples  from various skin sites. This could work with other  projects if  we want to do general comparisons like scalp vs Forehead etc.
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/472006
+
+`Human skin metagenome and 16S` Swabs and scrapes from different skin types 188 SRA Experiments various body sites in metadata maybe scrap vs swab but not clear.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/438584
+
+`PMS Skin microbiome data` 52 healthy skins with age no.  
+
+
+###  https://www.ncbi.nlm.nih.gov/bioproject/432399
+
+Ulcers  but only 3 samples no.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/413900
+
+`The impact of skin care products on skin chemistry and microbiome` timeseries with products but may not be able to piece  together from metadata. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/400762
+
+`The Effect of Dog Ownership on the Microbiome of Elderly Humans` 544 samples  lots of metadata!  pretty cool study if topical. Time points after getting a dog. Could be cool as an example of timepoints with a treatment. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/398765
+
+`Isotretinoin and lymecycline treatments modify the skin microbiota in acne` 133 samples good metadata Treatments with diff drugs different sites. Could be a decent example. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/390784
+
+
+`Microbiome of healthy and leprous skin over multi-drug therapy` disease vs healthy but no obvious data on treatments so  no. 
+
+
+### https://www.ncbi.nlm.nih.gov/biosample/7197036
+
+`human skin temporal metagenome Raw sequence reads` 484 samples with some metadata of where on body. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/383404
+
+
+`Topical antimicrobial treatments elicit shifts to resident skin bacterial communities and reduce colonization by Staphylococcus aureus competitors` 608 samples but I think it's mouse and maybe also human. Effects of antibiotics on recolonization by staph. MAYBE. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/377461
+
+`The skin microbiome of very low birth weight neonates`  Helsinki Finland again sounds like alise's lab. Decent metadata but is more about neonatal babies.  https://www.ncbi.nlm.nih.gov/bioproject/377454 is similar also finland but no metdata about age
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/377450
+
+`Skin microbiome in small and large plaque parapsoriasis`  52 samples  Helsinki Finland again Better metadata stuff like `earlier parapsoriasis diagnoses	==07/2013 parapsoriasis` Maybe can do  something with this. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/375819
+
+`Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds` 82 samples chronic wounds maybe interesting. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/361246
+
+`Global patterns of 16S rRNA diversity at a depth of millions of sequences per sample - 3 prime` Some skin samples but only has useful metadata about uberon site. 
 
 
 ## NEXT STEPS
