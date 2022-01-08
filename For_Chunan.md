@@ -582,8 +582,9 @@ Possibly Longitudinal
 
 
 
+**Finished** lookin at all of the `https://www.ncbi.nlm.nih.gov/bioproject` with `human skin metagenome` 251 results 
+
 ## NEXT STEPS
 
-Continue with search `https://www.ncbi.nlm.nih.gov/bioproject` with `human skin metagenome` 251 results some are the above but there are new different ones. At result 96
-
+Organize these down to find relevant datasets
 
