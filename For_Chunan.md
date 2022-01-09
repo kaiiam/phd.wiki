@@ -39,6 +39,12 @@ Lots of samples 1484, theoretical has different treatment groups but lacks metad
 
 760 samples all forehead skin, amplicon. Might be timepoints based on the lables but hard to tell. Unpublished and not well doccumented. https://www.ncbi.nlm.nih.gov/bioproject/265952 better on NCBI.
 
+related to: `19) Flores_palm_EBI`
+
+109 samples, seem like it's related to 4. May or maynot be able to make sense of these labels to make a coherent dataset. No publication. Amplicon. Better on NCBI https://www.ncbi.nlm.nih.gov/bioproject/265951 932 samples PCR amplicon. Lots of metadata in biosamples uberon terms diseases like chicken pox etc could be cool. 
+
+
+
 5) Body site is a more determinant factor than human population diversity in healthy skin microbiome
 
 644 samplels amplicon. Has publication which might have more metadata if not skip. 
@@ -99,9 +105,6 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 120 samples. Links to EBI paper. Assemblies sparse metadata. 
 
-19) Flores_palm_EBI	
-
-109 samples, seem like it's related to 4. May or maynot be able to make sense of these labels to make a coherent dataset. No publication. Amplicon. Better on NCBI https://www.ncbi.nlm.nih.gov/bioproject/265951 932 samples PCR amplicon. Lots of metadata in biosamples uberon terms diseases like chicken pox etc could be cool. 
 
 20) Human Skin Microbiome Metagenome
 
