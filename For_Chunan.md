@@ -75,13 +75,16 @@ Works as a SURVERY
 In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
 
 
+## EMG produced TPA metagenomics assembly ...
+
+
 ### 9) EMG produced TPA metagenomics assembly of the PRJNA266117 data set (Human skin bacterial metagenome and Virome Metagenome).
 
 504 samples, From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. 
 
 ### 10) Human skin bacterial metagenome and Virome Metagenome
 
-503 Samples but not in MGNIFY links to the above study so it's just a dulicate of the above. 
+503 Samples but not in MGNIFY links to the above study so it's just a dulicate of the above `9)`. 
 
 ### 11) Longitudinal study of the diabetic skin and wound microbiome
 
@@ -113,7 +116,7 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 ### 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
 
-142 samples I think related to or same as above no samples on EBI so probably the same as above or not usable.
+142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
 
 ### 18) EMG produced TPA metagenomics fasta_path of the Longitudinal_Nasopharyngeal_Microbiome_Dynamics_in_Infants_from_the_Maela_ARI_Birth_Cohort (PRJEB25223) data set.
 
@@ -150,15 +153,15 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 ### 26) MTR skin microbiome	
 
-46 samples, linked to above project but no samples here so only above has value. This and above are probably not useful unless there is something about them in the paper. 
+46 samples, linked to above `25)` project but no samples here so only above has value. This and above are probably not useful unless there is something about them in the paper. 
 
 ### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
 
-33 samples, links to 22) above `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
+33 samples, links to 22) above `26)` `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
 
 ### 28) EMG produced TPA metagenomics assembly of the Isolation and Identification of the Follicular Microbiome: Implications for Acne Research (PRJNA435265) data set.	
 
-16 samples. Links to 21) above Probably the assemblies to the metagenomes in the above project, which lacks metadata. 
+16 samples. Links to `21)` above Probably the assemblies to the metagenomes in the above project, which lacks metadata. 
 
 ### 29) Microbiome samples derived from Buruli ulcer wounds and non-Buruli ulcer skin ulcerations
 
@@ -304,7 +307,7 @@ Maybe
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/614389
 
-`MG_baby timeseries` similar to above also about babies and metadata about parents. 
+`MG_baby timeseries` similar to above `Knight infant time series - 1` also about babies and metadata about parents. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/612439
 
