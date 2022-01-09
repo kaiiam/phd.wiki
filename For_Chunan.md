@@ -47,7 +47,18 @@ related to: `19) Flores_palm_EBI`
 
 5) Body site is a more determinant factor than human population diversity in healthy skin microbiome
 
+Works as a SURVERY
+
 644 samplels amplicon. Has publication which might have more metadata if not skip. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/314604
+
+> Body site is a more determinant factor than human population diversity in healthy skin microbiome
+
+645 more skin site examples. Also has ethic group but probably not a useful metadata field. 
+
+
+
 
 6) Dorrestein_3D_metabolic_map
 
@@ -485,11 +496,6 @@ Ulcers  but only 3 samples no.
 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/314604
-
-> Body site is a more determinant factor than human population diversity in healthy skin microbiome
-
-645 more skin site examples. Also has ethic group but probably not a useful metadata field. 
 
 
 
