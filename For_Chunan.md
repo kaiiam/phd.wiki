@@ -134,6 +134,14 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 13 samples but not actually anthying there. Also links to the EBI 2017 paper. Check that paper but this is not useful. 
 
+
+#### 18) EMG produced TPA metagenomics fasta_path of the Longitudinal_Nasopharyngeal_Microbiome_Dynamics_in_Infants_from_the_Maela_ARI_Birth_Cohort (PRJEB25223) data set.
+
+120 samples. Links to EBI paper. Assemblies sparse metadata. 
+
+
+
+
 ***
 
 
@@ -158,10 +166,6 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 ### 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
 
 142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
-
-### 18) EMG produced TPA metagenomics fasta_path of the Longitudinal_Nasopharyngeal_Microbiome_Dynamics_in_Infants_from_the_Maela_ARI_Birth_Cohort (PRJEB25223) data set.
-
-120 samples. Links to EBI paper. Assemblies sparse metadata. 
 
 
 
