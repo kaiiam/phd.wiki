@@ -68,6 +68,13 @@ Works as a SURVERY
 
 527 samples. Study seemed good ` explored the differences in the bacterial community structure associated with seven skin sites in 71 healthy Chinese over six days and its correlations with age, gender, physical skin parameters ....` but unfotunately the info didn't make it into MGNIFY and there's not publication. Looking on NCBI https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269787 there might be enough info in the sample names to piece this together. E.g. lable `DNA-Seq of subject 1111's back of hands: elderly Male suburb P1` can work with this. **INVESTIGATE**
 
+#### https://www.ncbi.nlm.nih.gov/bioproject/269787 1364 samples on NCBI
+
+> In this study, we explored the differences in the bacterial community structure associated with seven skin sites in 71 healthy Chinese over six days and its correlations with age, gender, physical skin parameters, and whether participants lived in an urban versus suburban location of the same city
+
+In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
+
+
 ### 9) EMG produced TPA metagenomics assembly of the PRJNA266117 data set (Human skin bacterial metagenome and Virome Metagenome).
 
 504 samples, From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. 
@@ -543,13 +550,6 @@ and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontac
 300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without absescesses metadata not great but can prob get those control and condition. 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/269787
-
-`Human skin microbiota Metagenome` 1364 samples 
-
-> In this study, we explored the differences in the bacterial community structure associated with seven skin sites in 71 healthy Chinese over six days and its correlations with age, gender, physical skin parameters, and whether participants lived in an urban versus suburban location of the same city
-
-In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/268694
