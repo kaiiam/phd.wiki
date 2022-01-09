@@ -74,6 +74,7 @@ Works as a SURVERY
 
 In theory this is a cool timeseries but the Biosample data isn't great, SRAs are better maybe able to piece together the timeseries. Be cool if we can make this work. TBD. Idea from Ramona's playbook we can compare data of ages against qualtiative terms like adolescence with a bit of reasoning or a script as to normalize that data using semantics. to compare across datasets. 
 
+***
 
 ## EMG produced TPA metagenomics assembly ...
 
