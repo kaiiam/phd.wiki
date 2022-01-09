@@ -60,6 +60,52 @@ Ulcers  but only 3 samples no.
 
 
 
+## Acne
+
+
+### 21) Isolation and Identification of the Follicular Microbiome: Implications for Acne Research	
+
+101 samples, lack of metadata be hard to use.
+
+
+### 32) Metagenomic study of healthy subject using P. acnes SLST	
+
+8 samples Links to a paper which might be relvant but in MGNIFY there is no data here. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/507575
+
+`Acne microbiome modulation` 241 biosamples. Description  has  enough  metadata that you might be able to piece this together. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/507062
+
+`Human skin metagenome associated with acne (human)` 82  samples. Has decent metadata and a way to get more though  the dbGaP authorized access system. https://www.ncbi.nlm.nih.gov/bioproject/507061  also  seems to be the same.
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/398765
+
+`Isotretinoin and lymecycline treatments modify the skin microbiota in acne` 133 samples good metadata Treatments with diff drugs different sites. Could be a decent example. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/51439
+
+
+Factor experiment. 
+
+`Metagenomic study of the human skin microbiome associated with acne - Demonstration project for Human Microbiome Project (HMP)` 300 biosamples 209 SRA. I see dbGaP study so maybe related to https://www.ncbi.nlm.nih.gov/bioproject/507062? Might be able to scrape subject affected by acne, sex and skin, `study disease	Acne Vulgaris`. Could work. 
+
+
+
+
+
+
+
+
+
+
+
+
 ## Atopic dermatitis
 
 
@@ -282,10 +328,6 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 
 
-### 21) Isolation and Identification of the Follicular Microbiome: Implications for Acne Research	
-
-101 samples, lack of metadata be hard to use.
-
 ### 22) Human skin bacterial and fungal microbiotas analyses
 
 96 samples. 
@@ -306,9 +348,6 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 10 samples Illumina WGS metagenomes Metadata is not great maybe can make sense of lables `AD posterior_thigh PT NON_LES` Probably not worth it. 
 
-### 32) Metagenomic study of healthy subject using P. acnes SLST	
-
-8 samples Links to a paper which might be relvant but in MGNIFY there is no data here. 
 
 ### 33) Whole genome sequencing of metagenomes extracted from palms of two individuals
 
@@ -459,14 +498,7 @@ Maybe has some metadata like `dermatology disorder`.
 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/507575
 
-`Acne microbiome modulation` 241 biosamples. Description  has  enough  metadata that you might be able to piece this together. 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/507062
-
-`Human skin metagenome associated with acne (human)` 82  samples. Has decent metadata and a way to get more though  the dbGaP authorized access system. https://www.ncbi.nlm.nih.gov/bioproject/507061  also  seems to be the same.
 
 
 
@@ -512,11 +544,6 @@ Maybe has some metadata like `dermatology disorder`.
 ### https://www.ncbi.nlm.nih.gov/bioproject/400762
 
 `The Effect of Dog Ownership on the Microbiome of Elderly Humans` 544 samples  lots of metadata!  pretty cool study if topical. Time points after getting a dog. Could be cool as an example of timepoints with a treatment. 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/398765
-
-`Isotretinoin and lymecycline treatments modify the skin microbiota in acne` 133 samples good metadata Treatments with diff drugs different sites. Could be a decent example. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/390784
@@ -656,14 +683,6 @@ FACTOR experiment.
 
 FACTOR experiment. `Environmental biodiversity, human microbiota and allergy` Helsinki again Decent metadata stuff about allergy tests etc. Cool if this is something of interest. Have other Factor exps to use if not. 
 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/51439
-
-
-Factor experiment. 
-
-`Metagenomic study of the human skin microbiome associated with acne - Demonstration project for Human Microbiome Project (HMP)` 300 biosamples 209 SRA. I see dbGaP study so maybe related to https://www.ncbi.nlm.nih.gov/bioproject/507062? Might be able to scrape subject affected by acne, sex and skin, `study disease	Acne Vulgaris`. Could work. 
 
 
 
