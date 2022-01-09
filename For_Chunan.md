@@ -1,3 +1,66 @@
+# Topics
+
+
+## Atopic dermatitis
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/46333
+
+Possibly Longitudinal
+
+`Gene-Environment Interactions at the Skin Surface` looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results. 
+
+
+### 34) 16S rRNA gene profiling of atopic dermatitis and psoriasis patients compared to healthy volunteers
+
+Says only 1 sample but ther are actually 531 samples. Has an associated paper maybe worth looking at the paper and seeing if there anything to it that you can use. 
+
+> Skin swabs were collected from the lesional skin of a large cohort of atopic dermatitis and psoriasis patients and subjected to 16S rRNA sequencing on the Roche 454 platform.
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/779324 `Skin microbiota in atopic dermatitis` maybe? Lots of samples but less metadata. 
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/715292 `human skin microbe` 
+
+
+> To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
+
+Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients. 
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/657878
+
+`16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study`
+
+2 associated publications a ton of supplemental metadata could be interesting. 
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/482046
+
+`human skin metagenome in Atopic Dermatitis` 29 SRA EXPs which have basic metadata on disease vs control/
+
+
+#### https://www.ncbi.nlm.nih.gov/biosample/6132259
+
+`Antimicrobial function of skin microbiome in atopic dermatitis` only 40 samples but has skin with/without staph infection lesion site and tissue sample site. Maybe. 
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/323839
+
+20 more samples about atopic dermatitis (AD). Maybe if you do that topic. 
+
+
+
+#### https://www.ncbi.nlm.nih.gov/bioproject/268694
+
+`Skin microbiome associated with atopic dermatitis` 324 samples legion and non legion. Adult vs child (or similar factor). I think has associated metatranscriptom https://www.ncbi.nlm.nih.gov/bioproject/268353 but not public.
+
+
+
+
+
+
+
 
 # From EBI
 
@@ -13,14 +76,6 @@ Seems good, lots of samples 2758, part of HMP, MGNIFY has some metadata per samp
 FACTOR exp? 
 
 `Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
-
-
-#### https://www.ncbi.nlm.nih.gov/bioproject/46333
-
-Possibly Longitudinal
-
-`Gene-Environment Interactions at the Skin Surface` looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results. 
-
 
 
 
@@ -212,12 +267,6 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 2 samples WGS from palms not super helpful.
 
-### 34) 16S rRNA gene profiling of atopic dermatitis and psoriasis patients compared to healthy volunteers
-
-Says only 1 sample but ther are actually 531 samples. Has an associated paper maybe worth looking at the paper and seeing if there anything to it that you can use. 
-
-> Skin swabs were collected from the lesional skin of a large cohort of atopic dermatitis and psoriasis patients and subjected to 16S rRNA sequencing on the Roche 454 platform.
-
 
 # From NCBI
 
@@ -226,8 +275,6 @@ Says only 1 sample but ther are actually 531 samples. Has an associated paper ma
 Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
 One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/779324 `Skin microbiota in atopic dermatitis` maybe? Lots of samples but less metadata. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/750391 `The human skin and oral microbiome in healthy individuals with psoriasis risk factor LCE3B/C-del` Maybe metadata is a bit subpar. 
@@ -242,12 +289,6 @@ One of the most prevalence and challenging problems for elderly in Japan is the 
 ### https://www.ncbi.nlm.nih.gov/bioproject/735376 `Human Skin Microbiome Data` treatments of skin before and after swimming in the ocean. Maybe could work. 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/715292 `human skin microbe` 
-
-
-> To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
-
-Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/707369 
@@ -268,11 +309,6 @@ Puberty associated changes in skin (longitudinal study) 327 samples has associat
 `Allergy, living environment, lifestyle as well as skin and gut microbiota in dogs and their owners` sounds like Alise's Lab with a large questionaire, unfortunately useless without the metadata bout the dogs/environments. Alise?
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/657878
-
-`16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study`
-
-2 associated publications a ton of supplemental metadata could be interesting. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/650212
 
@@ -413,10 +449,6 @@ Maybe has some metadata like `dermatology disorder`.
 
 `Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on  disease state and skin location. Could be ok.
 
-### https://www.ncbi.nlm.nih.gov/bioproject/482046
-
-`human skin metagenome in Atopic Dermatitis` 29 SRA EXPs which have basic metadata on disease vs control/
-
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/478488
 
@@ -498,10 +530,6 @@ Ulcers  but only 3 samples no.
 `Global patterns of 16S rRNA diversity at a depth of millions of sequences per sample - 3 prime` Some skin samples but only has useful metadata about uberon site. 
 
 
-### https://www.ncbi.nlm.nih.gov/biosample/6132259
-
-`Antimicrobial function of skin microbiome in atopic dermatitis` only 40 samples but has skin with/without staph infection lesion site and tissue sample site. Maybe. 
-
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/345497
 
@@ -523,11 +551,6 @@ Ulcers  but only 3 samples no.
 ### https://www.ncbi.nlm.nih.gov/bioproject/325156
 
 `Temporal stability in chronic wound microbiota is associated with poor healing` 382 samples. About diabetic foot ulcers. Lots of metdata (also lots of NA's) but could be interesting about wound healing, diabetes types etc. Timeseries though maybe a bit unclear how to work it out. Amplicon.  Has this seemingly parallel project https://www.ncbi.nlm.nih.gov/bioproject/324668 about fungi same grants and researchers.
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/323839
-
-20 more samples about atopic dermatitis (AD). Maybe if you do that topic. 
 
 
 
@@ -582,11 +605,6 @@ and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontac
 300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without absescesses metadata not great but can prob get those control and condition. 
 
 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/268694
-
-`Skin microbiome associated with atopic dermatitis` 324 samples legion and non legion. Adult vs child (or similar factor). I think has associated metatranscriptom https://www.ncbi.nlm.nih.gov/bioproject/268353 but not public.
 
 
 ### https://www.ncbi.nlm.nih.gov/biosample/3198317
