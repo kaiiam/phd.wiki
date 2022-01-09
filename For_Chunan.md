@@ -1,6 +1,6 @@
 # Topics
 
-## Ulcers
+## Ulcers diabetic and wounds
 
 
 ### 11) Longitudinal study of the diabetic skin and wound microbiome
@@ -54,6 +54,18 @@ Ulcers  but only 3 samples no.
 
 `The microbiological signature of human cutaneous leishmaniasis lesions` chronic skin ulcers only 10 samples but maybe enough metadata to be interesting disease stage treatment age sex sample location. 
 
+### https://www.ncbi.nlm.nih.gov/bioproject/561219
+
+`Microbial composition of diabetic skin`
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/655369
+
+`Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa` 
+
+> Eight DEB patients were sampled at three different sites: untreated wound, perilesional skin and normal (uninvolved) skin.
+
+Maybe
 
 
 
@@ -436,13 +448,6 @@ Could be cool across elevations but data isn't clear.
 `Fecal and skin sample collection from hidradenitis suppurativa and healthy subjects` lesion non-lesions but only a few skin samples. 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/655369
-
-`Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa` 
-
-> Eight DEB patients were sampled at three different sites: untreated wound, perilesional skin and normal (uninvolved) skin.
-
-Maybe
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/614390
 
@@ -457,10 +462,6 @@ Maybe
 `Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds`
 
 Wounds mabye relevant but metadata is unclear to me
-
-### https://www.ncbi.nlm.nih.gov/bioproject/561219
-
-`Microbial composition of diabetic skin`
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/559803
