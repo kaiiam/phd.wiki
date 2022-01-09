@@ -1,5 +1,64 @@
 # Topics
 
+## Ulcers
+
+
+### 11) Longitudinal study of the diabetic skin and wound microbiome
+
+258 samples. Is this one that you've seen before? from http://dx.doi.org/10.7717/peerj.3543 
+
+> Ten type II diabetic subjects with chronic foot ulcers were followed over a time course of 10 weeks
+
+Some metadata, I'm guessing you've seen this or this is one of the studies you already have/want to use? Can mine info from the samples names: `Sample Patient 5 skin adjacent to wound time 4`
+
+
+### 29) Microbiome samples derived from Buruli ulcer wounds and non-Buruli ulcer skin ulcerations
+
+14 Samples topic is related to what you want. Has an associated paper, Metadata on MGNIFY isn't great but the paper might have stuff that's useful. Worth checking out. Amplicon. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/782120 `human skin metagenome`
+
+Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
+One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/609424
+
+`Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers` Could be cool if you can figure out the treaments, not clear from the metadata but age and sex it. 
+
+
+###  https://www.ncbi.nlm.nih.gov/bioproject/506988
+
+`Metagenomics samples from neuropathic diabetic foot ulcer (DFU) Metagenome` 199  biosamples lots of metadata relevant to  topic.  Check it's  the same as the MGNFIY study. **YES**
+
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/494939
+
+`Saudi Diabetic foot ulcer microbiome "Investigation of the neuropathic and neuroischemic Diabetic Foot Ulcer Microbiome"`  76SRA  38 biosamples.  ION Torrent WGS but one useful metadata field isolation source  about  the condition.  SRA name also could be  useful e.g. Neuroischaimic ulcer  **Could fit into analysis**.
+
+
+###  https://www.ncbi.nlm.nih.gov/bioproject/432399
+
+Ulcers  but only 3 samples no.
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/325156
+
+`Temporal stability in chronic wound microbiota is associated with poor healing` 382 samples. About diabetic foot ulcers. Lots of metdata (also lots of NA's) but could be interesting about wound healing, diabetes types etc. Timeseries though maybe a bit unclear how to work it out. Amplicon.  Has this seemingly parallel project https://www.ncbi.nlm.nih.gov/bioproject/324668 about fungi same grants and researchers.
+
+
+### https://www.ncbi.nlm.nih.gov/biosample/3198317
+
+`The microbiological signature of human cutaneous leishmaniasis lesions` chronic skin ulcers only 10 samples but maybe enough metadata to be interesting disease stage treatment age sex sample location. 
+
+
+
+
+
+
 
 ## Atopic dermatitis
 
@@ -211,14 +270,6 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 
 
-### 11) Longitudinal study of the diabetic skin and wound microbiome
-
-258 samples. Is this one that you've seen before? from http://dx.doi.org/10.7717/peerj.3543 
-
-> Ten type II diabetic subjects with chronic foot ulcers were followed over a time course of 10 weeks
-
-Some metadata, I'm guessing you've seen this or this is one of the studies you already have/want to use? Can mine info from the samples names: `Sample Patient 5 skin adjacent to wound time 4`
-
 ### 12) Impact of the Mk VI SkinSuit on skin microbiota of terrestrial volunteers and an International Space Station-bound astronaut
 
 204 samples. Maybe not relevant? Has an associated publication. Basically no metadata on MGNIFY. 
@@ -250,10 +301,6 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 
 
-### 29) Microbiome samples derived from Buruli ulcer wounds and non-Buruli ulcer skin ulcerations
-
-14 Samples topic is related to what you want. Has an associated paper, Metadata on MGNIFY isn't great but the paper might have stuff that's useful. Worth checking out. Amplicon. 
-
 
 ### 31) These samples are selections from a larger cohort that were selected for the participation in the EBI metagenomics training in Sept. 2015	
 
@@ -269,11 +316,6 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 
 # From NCBI
-
-### https://www.ncbi.nlm.nih.gov/bioproject/782120 `human skin metagenome`
-
-Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
-One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
 
 
 
@@ -333,9 +375,6 @@ has data on dermitological disorder sex face or hand dominant hand. Could be coo
 Maybe if you want fungus. Has seemingly assocatied project `Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` https://www.ncbi.nlm.nih.gov/bioproject/627788 which is microbiomes. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/609424
-
-`Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers` Could be cool if you can figure out the treaments, not clear from the metadata but age and sex it. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA604820
@@ -430,14 +469,6 @@ Maybe has some metadata like `dermatology disorder`.
 `Human skin metagenome associated with acne (human)` 82  samples. Has decent metadata and a way to get more though  the dbGaP authorized access system. https://www.ncbi.nlm.nih.gov/bioproject/507061  also  seems to be the same.
 
 
-###  https://www.ncbi.nlm.nih.gov/bioproject/506988
-
-`Metagenomics samples from neuropathic diabetic foot ulcer (DFU) Metagenome` 199  biosamples lots of metadata relevant to  topic.  Check it's  the same as the MGNFIY study. **YES**
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/494939
-
-`Saudi Diabetic foot ulcer microbiome "Investigation of the neuropathic and neuroischemic Diabetic Foot Ulcer Microbiome"`  76SRA  38 biosamples.  ION Torrent WGS but one useful metadata field isolation source  about  the condition.  SRA name also could be  useful e.g. Neuroischaimic ulcer  **Could fit into analysis**.
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/493883
@@ -471,9 +502,6 @@ Maybe has some metadata like `dermatology disorder`.
 `PMS Skin microbiome data` 52 healthy skins with age no.  
 
 
-###  https://www.ncbi.nlm.nih.gov/bioproject/432399
-
-Ulcers  but only 3 samples no.
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/413900
@@ -548,10 +576,6 @@ Ulcers  but only 3 samples no.
 
 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/325156
-
-`Temporal stability in chronic wound microbiota is associated with poor healing` 382 samples. About diabetic foot ulcers. Lots of metdata (also lots of NA's) but could be interesting about wound healing, diabetes types etc. Timeseries though maybe a bit unclear how to work it out. Amplicon.  Has this seemingly parallel project https://www.ncbi.nlm.nih.gov/bioproject/324668 about fungi same grants and researchers.
-
 
 
 
@@ -607,9 +631,6 @@ and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontac
 
 
 
-### https://www.ncbi.nlm.nih.gov/biosample/3198317
-
-`The microbiological signature of human cutaneous leishmaniasis lesions` chronic skin ulcers only 10 samples but maybe enough metadata to be interesting disease stage treatment age sex sample location. 
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/266117
