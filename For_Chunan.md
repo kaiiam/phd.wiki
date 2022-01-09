@@ -92,6 +92,14 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 175 samples, I think this is the same as or related to 14) but the assemblies done for a separate EBI paper. Group together with 14. 
 
+#### 14) Understanding the microbial basis of body odor in teenagers and kids
+
+179 samples. Metagenomics samples of multiple skin sites (underarm, neck & head scalp) from teenagers and kids. Has a publication associated with it.   Might be able to infer from lables e.g. `Underarm_kid_1h`, Assemblies not amplicon. Paper associated with it. 
+
+
+
+
+
 #### 16)  EMG produced TPA metagenomics assembly of PRJNA415710 data set (Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it).	
 
 143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710
@@ -145,10 +153,6 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 ### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
 
 191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
-
-### 14) Understanding the microbial basis of body odor in teenagers and kids
-
-179 samples. Metagenomics samples of multiple skin sites (underarm, neck & head scalp) from teenagers and kids. Has a publication associated with it.   Might be able to infer from lables e.g. `Underarm_kid_1h`, Assemblies not amplicon. Paper associated with it. 
 
 
 ### 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
