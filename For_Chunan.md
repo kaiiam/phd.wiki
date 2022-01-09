@@ -124,6 +124,11 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 47 samples Links to EBI 2017 paper. Assemblies and I think these are about skin contact with trains. Assemblies 
 
+#### 26) MTR skin microbiome	
+
+46 samples, linked to above `25)` project but no samples here so only above has value. This and above are probably not useful unless there is something about them in the paper. 
+
+
 
 #### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
 
@@ -188,9 +193,6 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 73 samples. `Skin shotgun metagenomes from psoriasis patients`. Links to a publication can maybe get more metadata from it. Some metadata maybe useful? 
 
 
-### 26) MTR skin microbiome	
-
-46 samples, linked to above `25)` project but no samples here so only above has value. This and above are probably not useful unless there is something about them in the paper. 
 
 
 ### 29) Microbiome samples derived from Buruli ulcer wounds and non-Buruli ulcer skin ulcerations
