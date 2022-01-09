@@ -70,6 +70,24 @@ Maybe
 
 
 
+### https://www.ncbi.nlm.nih.gov/bioproject/375819
+
+`Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds` 82 samples chronic wounds maybe interesting. 
+
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/612439
+
+`Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds`
+
+Wounds mabye relevant but metadata is unclear to me
+
+
+
+
+
+
+
 
 
 ## Acne
@@ -457,12 +475,6 @@ Could be cool across elevations but data isn't clear.
 
 `MG_baby timeseries` similar to above `Knight infant time series - 1` also about babies and metadata about parents. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/612439
-
-`Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds`
-
-Wounds mabye relevant but metadata is unclear to me
-
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/559803
 
@@ -573,11 +585,6 @@ Maybe has some metadata like `dermatology disorder`.
 ### https://www.ncbi.nlm.nih.gov/bioproject/377450
 
 `Skin microbiome in small and large plaque parapsoriasis`  52 samples  Helsinki Finland again Better metadata stuff like `earlier parapsoriasis diagnoses	==07/2013 parapsoriasis` Maybe can do  something with this. 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/375819
-
-`Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds` 82 samples chronic wounds maybe interesting. 
 
 
 
