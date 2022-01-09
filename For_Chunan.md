@@ -104,6 +104,11 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710
 
+#### 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
+
+142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
+
+
 
 #### 20) Human Skin Microbiome Metagenome
 
@@ -163,9 +168,6 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
 
 
-### 17) Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it	
-
-142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
 
 
 
