@@ -1,3 +1,11 @@
+# Intro
+
+This page is now organized by Topics. Original search was based on https://www.ebi.ac.uk/metagenomics/browse?lineage=root:Host-associated:Human:Skin#studies in which I searched MGNIFY for Skin samples to find the 35 studies. They are sort by samples and numbered throughout this page e.g. `1)`. The other search was FROM NCBI where I searched `Human skin microbiome` and trolled through the 251 results to find potentially useful datasets. 
+
+
+
+
+
 # Topics
 
 ## Ulcers diabetic and wounds
@@ -286,7 +294,6 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 # From EBI
 
-https://www.ebi.ac.uk/metagenomics/browse?lineage=root:Host-associated:Human:Skin#studies 35 studies, sort by samples
 
 ***
 
