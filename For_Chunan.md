@@ -82,15 +82,7 @@ Wounds mabye relevant but metadata is unclear to me
 
 
 
-
-
-
 ## Acne
-
-
-
-
-
 
 ### 32) Metagenomic study of healthy subject using P. acnes SLST	
 
@@ -118,8 +110,6 @@ Factor experiment.
 
 `Fecal and skin sample collection from hidradenitis suppurativa and healthy subjects` lesion non-lesions but only a few skin samples. 
 
-
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/543491
 
 `Skin microbiome from hidradenitis suppurativa patients`
@@ -127,9 +117,6 @@ Factor experiment.
 Maybe has some metadata like `dermatology disorder`.
 
 ***
-
-
-
 
 
 
@@ -183,18 +170,13 @@ Metadata on NCBI might actually be reconcilable between healthy and atopic derma
 `Skin microbiome associated with atopic dermatitis` 324 samples legion and non legion. Adult vs child (or similar factor). I think has associated metatranscriptom https://www.ncbi.nlm.nih.gov/bioproject/268353 but not public.
 
 
-#### 20) Human Skin Microbiome Metagenome
+### 20) Human Skin Microbiome Metagenome
 
 https://www.ncbi.nlm.nih.gov/bioproject/PRJNA277905
 
 106 samples lack of metadata on EBI/NCBI Bioproject. However SRA sample names have the metadata on control/Atopic Dermatitis and sometimes skin site and I think Lbe hard to use alone I think. although it links to 22 `EMG produced TPA metagenomics assembly of the Human Skin Microbiome Metagenome (human skin metagenome) data set.` Maybe can be used if there's more metadata there. 
 
 Also links to  `23)` `EMG produced TPA metagenomics assembly of the Human Skin Microbiome Metagenome (human skin metagenome) data set.` 94 Samples. Links to 19 and an EBI paper [EBI Metagenomics in 2017: enriching the analysis of microbial communities, from sequence reads to assemblies.](https://www.ebi.ac.uk/metagenomics/publications/29069476)  maybe can get something from there? Maybe of these dataset link to that paper or similar EBI papers. Unfortunately here the metadata is very minimal. Amplicon and assembly probably not useful. https://www.ncbi.nlm.nih.gov/bioproject/496628 
-
-
-
-
-
 
 ### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
 
@@ -374,10 +356,7 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 `Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` Mabye. Has at least 2 factor for skin disease states, and something to do with transplant recipients. Not sure if all smaples are transplant recipients or if that's another factor. 
 
 
-
-
 ***
-
 
 ## Other Survey style experiments
 
@@ -505,12 +484,12 @@ Aging Associated Changes in the Adult Human Skin Microbiome and the Host Factors
 `Deciphering the role of skin surface microbiome on skin health: an integrative multi-omics approach reveals three distinct microbial / metabolic clusters` Has age gender and skin site. Only 16 samples but decent metadata. Amplicon. Survey with age and specific skin location.
 
 
-#### 14) Understanding the microbial basis of body odor in teenagers and kids
+### 14) Understanding the microbial basis of body odor in teenagers and kids
 
 https://www.ncbi.nlm.nih.gov/bioproject/465320 179 samples. Metagenomics samples of multiple skin sites (underarm, neck & head scalp) from teenagers and kids. Has a publication associated with it.   Might be able to infer from lables e.g. `Underarm_kid_1h`, Assemblies not amplicon. Paper associated with it. I believed linked to `15)` EMG produced TPA metagenomics assembly of the PRJEB26427 data set (Understanding the microbial basis of body odor in teenagers and kids) but the assemblies done for a separate EBI paper. No public data on NCBI for 16. Would work as a survery. 
 
 
-#### 25) EMG produced TPA metagenomics assembly of the PRJNA413474 data set (MTR skin microbiome).
+### 25) EMG produced TPA metagenomics assembly of the PRJNA413474 data set (MTR skin microbiome).
 
 https://www.ncbi.nlm.nih.gov/bioproject/PRJNA413474/
 
@@ -535,7 +514,7 @@ Longitudinal. 128 Samples. Infant nose swabs for 2 years. Metadata on NCBI Biopr
 
 Links to `18)` `EMG produced TPA metagenomics fasta_path of the Longitudinal_Nasopharyngeal_Microbiome_Dynamics_in_Infants_from_the_Maela_ARI_Birth_Cohort (PRJEB25223) data set.` 120 samples. Links to EBI paper. Assemblies sparse metadata. 
 
-#### 30) EMG produced TPA metagenomics assembly of the Identification of fungi and ameba from human wound genomic sequencing (human wound) data set
+### 30) EMG produced TPA metagenomics assembly of the Identification of fungi and ameba from human wound genomic sequencing (human wound) data set
 
 13 samples but not actually anthying there. Also links to the EBI 2017 paper. Check that paper but this is not useful.  https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJEB22555 No public data. 
 
