@@ -14,7 +14,9 @@ Some metadata, I'm guessing you've seen this or this is one of the studies you a
 
 14 Samples topic is related to what you want. Has an associated paper, Metadata on MGNIFY isn't great but the paper might have stuff that's useful. Worth checking out. Amplicon. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/782120 `human skin metagenome`
+### https://www.ncbi.nlm.nih.gov/bioproject/782120 
+
+`human skin metagenome`
 
 Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
 One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
@@ -65,7 +67,7 @@ Maybe
 
 Wounds mabye relevant but metadata is unclear to me
 
-
+***
 
 
 
@@ -100,7 +102,7 @@ Factor experiment.
 
 `Metagenomic study of the human skin microbiome associated with acne - Demonstration project for Human Microbiome Project (HMP)` 300 biosamples 209 SRA. I see dbGaP study so maybe related to https://www.ncbi.nlm.nih.gov/bioproject/507062? Might be able to scrape subject affected by acne, sex and skin, `study disease	Acne Vulgaris`. Could work. 
 
-
+***
 
 
 
@@ -113,7 +115,7 @@ Factor experiment.
 
 ## Atopic dermatitis and psoriasis
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/46333
+### https://www.ncbi.nlm.nih.gov/bioproject/46333
 
 Possibly Longitudinal
 
@@ -125,56 +127,58 @@ Says only 1 sample but ther are actually 531 samples. Has an associated paper ma
 
 > Skin swabs were collected from the lesional skin of a large cohort of atopic dermatitis and psoriasis patients and subjected to 16S rRNA sequencing on the Roche 454 platform.
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/779324 
+### https://www.ncbi.nlm.nih.gov/bioproject/779324 
 
 `Skin microbiota in atopic dermatitis` maybe? Lots of samples but less metadata. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/715292 `human skin microbe` 
+### https://www.ncbi.nlm.nih.gov/bioproject/715292 
+
+`human skin microbe` 
 
 > To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
 
 Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/657878
+### https://www.ncbi.nlm.nih.gov/bioproject/657878
 
 `16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study`
 
 2 associated publications a ton of supplemental metadata could be interesting. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/482046
+### https://www.ncbi.nlm.nih.gov/bioproject/482046
 
 `human skin metagenome in Atopic Dermatitis` 29 SRA EXPs which have basic metadata on disease vs control/
 
-#### https://www.ncbi.nlm.nih.gov/biosample/6132259
+### https://www.ncbi.nlm.nih.gov/biosample/6132259
 
 `Antimicrobial function of skin microbiome in atopic dermatitis` only 40 samples but has skin with/without staph infection lesion site and tissue sample site. Maybe. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/323839
+### https://www.ncbi.nlm.nih.gov/bioproject/323839
 
 20 more samples about atopic dermatitis (AD). Maybe if you do this topic. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/268694
+### https://www.ncbi.nlm.nih.gov/bioproject/268694
 
 `Skin microbiome associated with atopic dermatitis` 324 samples legion and non legion. Adult vs child (or similar factor). I think has associated metatranscriptom https://www.ncbi.nlm.nih.gov/bioproject/268353 but not public.
 
-#### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
+### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.	
 
 33 samples, links to 22) above `26)` `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
 
-#### 24) Skin metagenomes 
+### 24) Skin metagenomes 
 
 73 samples. `Skin shotgun metagenomes from psoriasis patients`. Links to a publication can maybe get more metadata from it. Some metadata maybe useful? 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/377450
+### https://www.ncbi.nlm.nih.gov/bioproject/377450
 
 `Skin microbiome in small and large plaque parapsoriasis`  52 samples  Helsinki Finland again Better metadata stuff like `earlier parapsoriasis diagnoses	==07/2013 parapsoriasis` Maybe can do  something with this. 
 
-#### https://www.ncbi.nlm.nih.gov/bioproject/750391 
+### https://www.ncbi.nlm.nih.gov/bioproject/750391 
 
 `The human skin and oral microbiome in healthy individuals with psoriasis risk factor LCE3B/C-del` Maybe metadata is a bit subpar. 
 
 
-
+***
 
 
 
@@ -217,6 +221,7 @@ Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_
 
 `Human Skin Microbiome Data` treatments of skin before and after swimming in the ocean. Maybe could work. 
 
+***
 
 
 
@@ -273,6 +278,7 @@ In theory this is a cool timeseries but the Biosample data isn't great, SRAs are
 
 **INVESTIGATE** Might be a timeseries if we can piece it together. 
 
+***
 
 
 
