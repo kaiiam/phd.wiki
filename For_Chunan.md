@@ -74,11 +74,11 @@ Maybe
 
 Wounds mabye relevant but metadata is unclear to me
 
-### https://www.ncbi.nlm.nih.gov/bioproject/390784
-
-`Microbiome of healthy and leprous skin over multi-drug therapy` disease vs healthy. Metadata's bad in biosample but SRA names are health and Leprosy so Maybe.
 
 ***
+
+
+
 
 
 
@@ -121,7 +121,7 @@ Maybe has some metadata like `dermatology disorder`.
 
 
 
-## Atopic dermatitis and psoriasis and rash
+## Skin Conditions e.g. Atopic dermatitis, psoriasis and rash etc
 
 ### 1) `Gene-Environment Interactions at the Skin Surface` 
 
@@ -132,12 +132,6 @@ Seems good,says it has timepoints, amplicon, lots of samples 2758, part of HMP, 
 looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results.
 
 Also links to `Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
-
-
-
-
-
-
 
 ### 34) 16S rRNA gene profiling of atopic dermatitis and psoriasis patients compared to healthy volunteers
 
@@ -210,6 +204,28 @@ Also links to  `23)` `EMG produced TPA metagenomics assembly of the Human Skin M
 `Perioral skin in healthy subjects vs. perioral dermatitis`
 
 has data on dermitological disorder sex face or hand dominant hand. Could be cool 88 samples. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/270626
+
+300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without abscesses metadata not great but can prob get those control and condition. Could be cool. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/483888
+
+`Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on disease state and skin location. Could be ok.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/308665
+
+More helsinki stuff. 64 samples about skin melanomas decent metadata like `host disease status` So could work as factors.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/649052
+
+`Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` Mabye. Has at least 2 factor for skin disease states, and something to do with transplant recipients. Not sure if all smaples are transplant recipients or if that's another factor. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/390784
+
+`Microbiome of healthy and leprous skin over multi-drug therapy` disease vs healthy. Metadata's bad in biosample but SRA names are health and Leprosy so Maybe.
+
 
 
 ***
@@ -337,25 +353,16 @@ FACTOR experiment.
 
 FACTOR experiment. `Environmental biodiversity, human microbiota and allergy` Helsinki again Decent metadata stuff about allergy tests etc. Cool if this is something of interest. Have other Factor exps to use if not. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/270626
-
-300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without abscesses metadata not great but can prob get those control and condition. Could be cool. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/559803
 
 `Impact of topical emollient therapy with sunflower seed oil on the skin and gut microbiomes of children with severe acute malnutrition in Bangladesh` 1190 samples with treatment famine status and skin or fecal samples. Different topic.  
 
-### https://www.ncbi.nlm.nih.gov/bioproject/483888
-
-`Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on disease state and skin location. Could be ok.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/345497
 
 340 SRA. Relationship between the skin microbial communities from a variety of body regions of intimate cohabiting couples. Lots of metadata surveys, where the skin is from. Worth checking out. Maybe not a typical factor/Longitudinal study but interesting to get stuff like this into the datamodel. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/308665
-
-More helsinki stuff. 64 samples about skin melanomas decent metadata like `host disease status` So could work as factors.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/293586
 
@@ -369,9 +376,6 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 
 `Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` which is microbiomes. Has associated fungal project https://www.ncbi.nlm.nih.gov/bioproject/627798 `Human Facial Skin Mycobiomes in Korea Women with Sensitive and Non-sensitive Skin` Maybe if you want fungus. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/649052
-
-`Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` Mabye. Has at least 2 factor for skin disease states, and something to do with transplant recipients. Not sure if all smaples are transplant recipients or if that's another factor. 
 
 
 ***
