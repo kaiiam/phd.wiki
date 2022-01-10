@@ -350,9 +350,9 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 
 `Taxonomic profiling of skin microbiome and correlation with clinical skin parameters in healthy Koreans.` Can get young vs old and male vs female 102 samples. Perhaps more like a survery but can maybe test young vs old.
 
-### https://www.ncbi.nlm.nih.gov/bioproject/627788 which is microbiomes
+### https://www.ncbi.nlm.nih.gov/bioproject/627788 
 
-`Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` Has associated fungal project https://www.ncbi.nlm.nih.gov/bioproject/627798 `Human Facial Skin Mycobiomes in Korea Women with Sensitive and Non-sensitive Skin` Maybe if you want fungus. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
+`Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` which is microbiomes. Has associated fungal project https://www.ncbi.nlm.nih.gov/bioproject/627798 `Human Facial Skin Mycobiomes in Korea Women with Sensitive and Non-sensitive Skin` Maybe if you want fungus. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/649052
 
