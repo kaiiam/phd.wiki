@@ -123,11 +123,21 @@ Maybe has some metadata like `dermatology disorder`.
 
 ## Atopic dermatitis and psoriasis and rash
 
-### https://www.ncbi.nlm.nih.gov/bioproject/46333
+### 1) `Gene-Environment Interactions at the Skin Surface` 
 
-Possibly Longitudinal
+Longitudinal https://www.ncbi.nlm.nih.gov/bioproject/46333
 
-`Gene-Environment Interactions at the Skin Surface` looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results. 
+Seems good,says it has timepoints, amplicon, lots of samples 2758, part of HMP, MGNIFY has some metadata per sample about the body site and sex. Perhaps worth looking at. Has papers associated can get more metadata from them https://www.ncbi.nlm.nih.gov/bioproject/62343
+
+looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results.
+
+Also links to `Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
+
+
+
+
+
+
 
 ### 34) 16S rRNA gene profiling of atopic dermatitis and psoriasis patients compared to healthy volunteers
 
@@ -206,13 +216,6 @@ has data on dermitological disorder sex face or hand dominant hand. Could be coo
 
 ## Other Longitudinal Style Experiments
 
-### 1) Gene-Environment Interactions at the Skin Surface, says it has timepoints, amplicon
-
-Seems good, lots of samples 2758, part of HMP, MGNIFY has some metadata per sample about the body site and sex. Perhaps worth looking at. Has papers associated can get more metadata from them
-
-https://www.ncbi.nlm.nih.gov/bioproject/62343
-
-`Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
 
 ### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
 
