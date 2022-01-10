@@ -227,6 +227,13 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 
 ## Other Longitudinal Style Experiments
 
+### 3) Topical treatment interventions elicit personalized and site-specific shifts in human skin bacterial communities
+
+https://www.ncbi.nlm.nih.gov/bioproject/395539
+
+Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon. Could be interesting. Has `treatment` field with e.g. `Betadine`, `Alcohol` `Water` `control` etc. Betadine could be represented by CHEBI:`Povidone-iodine`CHEBI:8347. etc. Consider. Be a good example of treatments in a data model. 
+
+> effects of three clinically-relevant antiseptics, alcohol, povidone-iodine (Betadine), and chlorhexidine, on cutaneous bacterial populations
 
 ### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
 
@@ -319,14 +326,6 @@ Might be a timeseries if we can piece it together.
 ***
 
 ## Other Factor Style Experiments
-
-### 3) Topical treatment interventions elicit personalized and site-specific shifts in human skin bacterial communities
-
-https://www.ncbi.nlm.nih.gov/bioproject/395539
-
-Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon. Could be interesting. Has `treatment` field with e.g. `Betadine`, `Alcohol` `Water` `control` etc. Betadine could be represented by CHEBI:`Povidone-iodine`CHEBI:8347. etc. Consider. Be a good example of treatments in a data model. 
-
-> effects of three clinically-relevant antiseptics, alcohol, povidone-iodine (Betadine), and chlorhexidine, on cutaneous bacterial populations
 
 ### 12) Impact of the Mk VI SkinSuit on skin microbiota of terrestrial volunteers and an International Space Station-bound astronaut
 
