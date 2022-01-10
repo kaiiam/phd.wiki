@@ -176,17 +176,14 @@ https://www.ncbi.nlm.nih.gov/bioproject/PRJNA277905
 
 Also links to  `23)` `EMG produced TPA metagenomics assembly of the Human Skin Microbiome Metagenome (human skin metagenome) data set.` 94 Samples. Links to 19 and an EBI paper [EBI Metagenomics in 2017: enriching the analysis of microbial communities, from sequence reads to assemblies.](https://www.ebi.ac.uk/metagenomics/publications/29069476)  maybe can get something from there? Maybe of these dataset link to that paper or similar EBI papers. Unfortunately here the metadata is very minimal. Amplicon and assembly probably not useful. https://www.ncbi.nlm.nih.gov/bioproject/496628 
 
-### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.
 
 
 
-https://www.ncbi.nlm.nih.gov/bioproject/PRJNA281366/ 73 samples on NCBI
 
-33 samples on MGNIFY, links to 22) above `26)` `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
 
-### 24) Skin metagenomes 
 
-73 samples. `Skin shotgun metagenomes from psoriasis patients`. Links to a publication can maybe get more metadata from it. Some metadata maybe useful? 
+
+
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/377450
 
@@ -514,7 +511,15 @@ https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435265/ 101 samples, lack of metada
 
 
 
-## Less/not useful
+## Not useful
+
+### 27) EMG produced TPA metagenomics assembly of the Skin metagenomes (human skin metagenome) data set.
+
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA281366/ 73 samples on NCBI. Unfortunately the you can't find the metadata on the disease states from the NCBI biosamples or SRA names. 
+
+33 samples on MGNIFY, links to 22) above `26)` `Skin shotgun metagenomes from psoriasis patients` These are the assemblies probably of the metagenomes from that other dataset. Unclear if this and the above are decipherable alone. https://www.ncbi.nlm.nih.gov/bioproject/513679 
+
+Same as MGNIFY `24)` Skin metagenomes` with 73 samples. `Skin shotgun metagenomes from psoriasis patients`. Links to a publication can maybe get more metadata from it. Some metadata maybe useful? 
 
 
 ### 34) 16S rRNA gene profiling of atopic dermatitis and psoriasis patients compared to healthy volunteers
