@@ -230,7 +230,9 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 
 ### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
 
-191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA278873/ 
+
+191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI. Maybe a little trick to piece together metadata but has infection phenotype e.g `pustule` outcomes as metadata.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/255629
 
@@ -289,15 +291,15 @@ Puberty associated changes in skin (longitudinal study) 327 samples has associat
 
 ### 9) EMG produced TPA metagenomics assembly of the PRJNA266117 data set (Human skin bacterial metagenome and Virome Metagenome).
 
-https://www.ncbi.nlm.nih.gov/bioproject/PRJNA266117 504 samples. From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. Longitudinal study but I think only or mostly viruses. Links to EBI's `10)` Human skin bacterial metagenome and Virome Metagenome with 503 Samples but not in MGNIFY links to the above study which is just a dulicate of `9)`.
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA266117 504 samples. Metadata not amazing maybe a little tricky to piece together. 
+
+From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. Longitudinal study but I think only or mostly viruses. Links to EBI's `10)` Human skin bacterial metagenome and Virome Metagenome with 503 Samples but not in MGNIFY links to the above study which is just a dulicate of `9)`.
 
 ### 16)  EMG produced TPA metagenomics assembly of PRJNA415710 data set (Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it).	
 
-Longitudinal
+Longitudinal https://www.ncbi.nlm.nih.gov/bioproject/415710. 798 Biosamples. Says it's a longitudinal study dandruf with/without oil treatment 
 
-143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710. 798 Biosamples. Says it's a longitudinal study dandruf with/without oil treatment 
-
-Also links to EBI `17)` `Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it` 142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
+on MFNIGY 143 samples. Links to EBI paper maybe. Also links to EBI `17)` `Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it` 142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
 
 ### 8) Human skin microbiota Metagenome
 
@@ -320,15 +322,21 @@ Might be a timeseries if we can piece it together.
 
 ### 3) Topical treatment interventions elicit personalized and site-specific shifts in human skin bacterial communities
 
-Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon https://www.ncbi.nlm.nih.gov/bioproject/395539 has  it  on NCBI this could be interesting.
+https://www.ncbi.nlm.nih.gov/bioproject/395539
+
+Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon. Could be interesting. Has `treatment` field with e.g. `Betadine` or `control`. Betadine could be represented by CHEBI:`Povidone-iodine`CHEBI:8347. etc. Consider. Be a good example of treatments in a datamodel. 
+
+> effects of three clinically-relevant antiseptics, alcohol, povidone-iodine (Betadine), and chlorhexidine, on cutaneous bacterial populations
 
 ### 12) Impact of the Mk VI SkinSuit on skin microbiota of terrestrial volunteers and an International Space Station-bound astronaut
+
+https://www.ncbi.nlm.nih.gov/bioproject/PRJEB20777
 
 204 samples. Maybe not relevant? Has an associated publication. Basically no metadata on MGNIFY. 
 
 ### 22) Human skin bacterial and fungal microbiotas analyses
 
-96 samples. https://www.ncbi.nlm.nih.gov/bioproject/PRJEB16723/ Can do healthy vs dandruf. 
+96 samples. https://www.ncbi.nlm.nih.gov/bioproject/PRJEB16723/ Can do healthy vs dandruff. 
 
 > [From] skin bacterial and fungal microbiotas from healthy and dandruff subjects, comparing scalp and forehead (lesional and non-lesional skin sites). 
 
@@ -379,11 +387,15 @@ FACTOR experiment. `Environmental biodiversity, human microbiota and allergy` He
 
 ### 2) Moving pictures of the human microbiome
 
-Many samples 1968, has skin oral and fecal, (could subset down to only skin). Amplicon, has some metadata. https://www.ncbi.nlm.nih.gov/bioproject/378368
+https://www.ncbi.nlm.nih.gov/bioproject/378368
+
+Many samples 1968, has skin oral and fecal, (could subset down to only skin). Amplicon, has some metadata. 
 
 ### 4) Flores_forehead_EBI
 
-760 samples all forehead skin, amplicon. Might be timepoints based on the lables but hard to tell. Unpublished and not well doccumented. https://www.ncbi.nlm.nih.gov/bioproject/265952 better on NCBI.
+https://www.ncbi.nlm.nih.gov/bioproject/265952
+
+760 samples all forehead skin, amplicon. Might be timepoints based on the lables but hard to tell. Unpublished and not well documented, Better on NCBI.
 
 related to: `19) Flores_palm_EBI`
 
@@ -391,22 +403,21 @@ related to: `19) Flores_palm_EBI`
 
 ### 5) Body site is a more determinant factor than human population diversity in healthy skin microbiome
 
+https://www.ncbi.nlm.nih.gov/bioproject/314604
+
 Works as a SURVERY
 
-644 samplels amplicon. Has publication which might have more metadata if not skip. 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/314604
-
-645 more skin site examples. Also has ethic group but probably not a useful metadata field. 
+644 samplels amplicon. on EBI Has publication which might have more metadata if not skip. 645 on NCBI. Also has ethic group but probably not a useful metadata field. 
 
 ### 6) Dorrestein_3D_metabolic_map
 
-585 samples, amplicon. Sample lables have free text body sites. Could ontologize and search for these. https://www.ncbi.nlm.nih.gov/bioproject/251922 900 samples in NCBI. Could be used to populate a catolog of UBERON body sites. Lots of metadata but not much more that can be done than that. 
+https://www.ncbi.nlm.nih.gov/bioproject/251922 900 samples in NCBI.
+
+585 samples on MGNIFY. Amplicon. Sample lables have free text body sites. Could ontologize and search for these.  Could be used to populate a catolog of UBERON body sites. Lots of metadata but not much more that can be done than that. 
 
 ### 7) Patterns in the skin microbiota differ in children and teenagers between rural and urban environments
 
-584 samples, metadata not great. 
-
+https://www.ncbi.nlm.nih.gov/bioproject/377454, 584 samples, metadata not great. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/298871
 
@@ -462,7 +473,6 @@ Works as a SURVERY
 
 Many like this from City University of Hong Kong but barley any metadata so probably not worth it even if 200 samples. 
 
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/281460
 
 and https://www.ncbi.nlm.nih.gov/bioproject/281352 maybe more of these, uncontacted indegious people in South America contains skin samples could be interesting to compare to non indeginous modern folk. 66 samples each. Could pair with other studies to make this a factor. 
@@ -483,15 +493,15 @@ Aging Associated Changes in the Adult Human Skin Microbiome and the Host Factors
 
 `Human skin microbiota and related microbial functions depending on the ages` idea is good but metadata is missing for age and more specific skin types. Less useful. 
 
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/707369 
 
 `Deciphering the role of skin surface microbiome on skin health: an integrative multi-omics approach reveals three distinct microbial / metabolic clusters` Has age gender and skin site. Only 16 samples but decent metadata. Amplicon. Survey with age and specific skin location.
 
-
 ### 14) Understanding the microbial basis of body odor in teenagers and kids
 
-https://www.ncbi.nlm.nih.gov/bioproject/465320 179 samples. Metagenomics samples of multiple skin sites (underarm, neck & head scalp) from teenagers and kids. Has a publication associated with it.   Might be able to infer from lables e.g. `Underarm_kid_1h`, Assemblies not amplicon. Paper associated with it. I believed linked to `15)` EMG produced TPA metagenomics assembly of the PRJEB26427 data set (Understanding the microbial basis of body odor in teenagers and kids) but the assemblies done for a separate EBI paper. No public data on NCBI for 16. Would work as a survery. 
+https://www.ncbi.nlm.nih.gov/bioproject/465320 179 samples. 
+
+Metagenomics samples of multiple skin sites (underarm, neck & head scalp) from teenagers and kids. Has a publication associated with it.   Might be able to infer from lables e.g. `Underarm_kid_1h`, Assemblies not amplicon. Paper associated with it. I believed linked to `15)` EMG produced TPA metagenomics assembly of the PRJEB26427 data set (Understanding the microbial basis of body odor in teenagers and kids) but the assemblies done for a separate EBI paper. No public data on NCBI for 16. Would work as a survery. 
 
 
 ### 25) EMG produced TPA metagenomics assembly of the PRJNA413474 data set (MTR skin microbiome).
@@ -503,7 +513,9 @@ https://www.ncbi.nlm.nih.gov/bioproject/PRJNA413474/
 
 ### 21) Isolation and Identification of the Follicular Microbiome: Implications for Acne Research	
 
-https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435265/ 101 samples, lack of metadata be hard to use. I don't think there any indication of samples with or without Acne. Survey at best. Links to `28)` `EMG produced TPA metagenomics assembly of the Isolation and Identification of the Follicular Microbiome: Implications for Acne Research (PRJNA435265) data set.` with 16 samples which I think are the assemblies to the metagenomes in the above project, which lacks metadata. 
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435265/ 101 samples.
+
+Lack of metadata be hard to use. I don't think there any indication of samples with or without Acne. Survey at best. Links to `28)` `EMG produced TPA metagenomics assembly of the Isolation and Identification of the Follicular Microbiome: Implications for Acne Research (PRJNA435265) data set.` with 16 samples which I think are the assemblies to the metagenomes in the above project, which lacks metadata. 
 
 ***
 
