@@ -324,7 +324,7 @@ Might be a timeseries if we can piece it together.
 
 https://www.ncbi.nlm.nih.gov/bioproject/395539
 
-Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon. Could be interesting. Has `treatment` field with e.g. `Betadine` or `control`. Betadine could be represented by CHEBI:`Povidone-iodine`CHEBI:8347. etc. Consider. Be a good example of treatments in a datamodel. 
+Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon. Could be interesting. Has `treatment` field with e.g. `Betadine`, `Alcohol` `Water` `control` etc. Betadine could be represented by CHEBI:`Povidone-iodine`CHEBI:8347. etc. Consider. Be a good example of treatments in a data model. 
 
 > effects of three clinically-relevant antiseptics, alcohol, povidone-iodine (Betadine), and chlorhexidine, on cutaneous bacterial populations
 
