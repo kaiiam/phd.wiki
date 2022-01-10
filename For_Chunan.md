@@ -222,12 +222,7 @@ has data on dermitological disorder sex face or hand dominant hand. Could be coo
 
 ***
 
-
-
-
-
-
-## Factor style experiments (some longitudinal)
+## Other Longitudinal Style Experiments
 
 ### 1) Gene-Environment Interactions at the Skin Surface, says it has timepoints, amplicon
 
@@ -237,6 +232,81 @@ https://www.ncbi.nlm.nih.gov/bioproject/62343
 
 `Gene-Environment Interactions at the Skin Surface - Demonstration project for Human Microbiome Project (HMP)` 4695 biosamples 3434 SRA. In theory has disease states but I don't see any obviously identifiable in the biosamples. Maybe can get the metadata from elsewhere? 
 
+### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
+
+191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/255629
+
+Longitudinal 1625 samples `Longitudinal analysis of microbial interaction between humans and the indoor environment` env skin interplay may or may not be relevant but could be a good dataset if we choose to do something like that. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/614390
+
+`Knight infant time series - 1` massive 1000 sample dataset with lots of metadata maybe look at?
+
+### https://www.ncbi.nlm.nih.gov/bioproject/614389
+
+`MG_baby timeseries` similar to above `Knight infant time series - 1` also about babies and metadata about parents. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/522202
+
+`The Fecal, Oral, and Skin Microbiota of Children with Chagas Disease treated with Benznidazole` Work looking into 255 samples (I guess a 3rd of which skin) Lots of metadata including UBERON terms and treatment type. Basic time series with at least pre and post treatment. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/531864
+
+`Longitudinal assessment of the influence of lifestyle homogenization on the microbiome in a cohort of United States Air Force Cadets` Might be cool but it's mostly dust not skin samples it seems. 
+
+
+### https://www.ncbi.nlm.nih.gov/bioproject/413900
+
+`The impact of skin care products on skin chemistry and microbiome` timeseries with products but may not be able to piece  together from metadata. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/400762
+
+`The Effect of Dog Ownership on the Microbiome of Elderly Humans` 544 samples  lots of metadata!  pretty cool study if topical. Time points after getting a dog. Could be cool as an example of timepoints with a treatment. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/383404
+
+`Topical antimicrobial treatments elicit shifts to resident skin bacterial communities and reduce colonization by Staphylococcus aureus competitors` 608 samples but I think it's mouse and maybe also human. Effects of antibiotics on recolonization by staph. MAYBE. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/377461
+
+Longitudinal study on Babies. 
+
+`The skin microbiome of very low birth weight neonates`  Helsinki Finland again sounds like Alise's lab. Decent metadata but is more about neonatal babies.  https://www.ncbi.nlm.nih.gov/bioproject/377454 is similar also Finland but no metdata about age. Seems like it's septic vs aseptic environments. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/329072
+
+`Puerto Rico and Plantanal` 767  Samples. Lots of metadata longitudinal baby study. Oral Skin and other sites. Perhaps interesting, Questions like the microbiome of any babies that had a C-section.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/757535
+
+`An 8-week single centre, double-blind, randomised controlled, home-use study to evaluate effects on skin bacteria and protection of skin with resilience under tracked city environmental aggressors` 582 samples. Can extract timeseries from biosamples along with UBERON terms for sites. Consider checking out. I think pairs with https://www.ncbi.nlm.nih.gov/bioproject/757525 for fungus. Timeseries.
+
+### https://www.ncbi.nlm.nih.gov/bioproject/307679
+
+`Developmental Ecology of the Human Microbiome - Restoration Study of babies.` 1016 samples About vaginal vs C section births but has lots of metdata may or maynot be able to reconstruct the time series or which mother is with which baby. 
+
+### https://www.ncbi.nlm.nih.gov/bioproject/704382
+
+Puberty associated changes in skin (longitudinal study) 327 samples has associated paper could mine this. 
+
+### 9) EMG produced TPA metagenomics assembly of the PRJNA266117 data set (Human skin bacterial metagenome and Virome Metagenome).
+
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA266117 504 samples. From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. Longitudinal study but I think only or mostly viruses. Links to EBI's `10)` Human skin bacterial metagenome and Virome Metagenome with 503 Samples but not in MGNIFY links to the above study which is just a dulicate of `9)`.
+
+### 16)  EMG produced TPA metagenomics assembly of PRJNA415710 data set (Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it).	
+
+Longitudinal
+
+143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710. 798 Biosamples. Says it's a longitudinal study dandruf with/without oil treatment 
+
+Also links to EBI `17)` `Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it` 142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
+
+***
+
+## Other Factor Style Experiments
+
 ### 3) Topical treatment interventions elicit personalized and site-specific shifts in human skin bacterial communities
 
 Lots of samples 1484, theoretical has different treatment groups but lacks metadata on MGNIFY, amplicon https://www.ncbi.nlm.nih.gov/bioproject/395539 has  it  on NCBI this could be interesting.
@@ -245,21 +315,13 @@ Lots of samples 1484, theoretical has different treatment groups but lacks metad
 
 204 samples. Maybe not relevant? Has an associated publication. Basically no metadata on MGNIFY. 
 
-
-### 13) Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads
-
-191 samples Infected people with a skin bacteria have time points could be relevant. Have a treatment and longitudinal study. No publication but might be able to figure out treatments from the sample labels `Sample 398-3-D1`, `Sample 396-2-Pre` perhaps replicate 2? pre-inoculation, description is `H. ducreyi 35000HP inoculated`  **Maybe** could be useful. https://www.ncbi.nlm.nih.gov/bioproject/278873 Skin microbiome in human volunteers inoculated with H. ducreyi Raw sequence reads Skin with/without H. ducreyi infection Some interesting metadata 191 samples on NCBI.
-
 ### 22) Human skin bacterial and fungal microbiotas analyses
 
-96 samples. 
+96 samples. https://www.ncbi.nlm.nih.gov/bioproject/PRJEB16723/ Can do healthy vs dandruf. 
 
 > [From] skin bacterial and fungal microbiotas from healthy and dandruff subjects, comparing scalp and forehead (lesional and non-lesional skin sites). 
 
-Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_R1_001` no publication. Some metadata. Amplicon. 
-
-
-
+Could be good if you can make sense of the samples, e.g., `LH06-T1-16S_S86_L001_R1_001` no publication. Amplicon. NCBI biosamples has decent metadata.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/735376 
 
@@ -275,60 +337,17 @@ FACTOR experiment.
 
 FACTOR experiment. `Environmental biodiversity, human microbiota and allergy` Helsinki again Decent metadata stuff about allergy tests etc. Cool if this is something of interest. Have other Factor exps to use if not. 
 
-### https://www.ncbi.nlm.nih.gov/bioproject/255629
-
-Longitudinal 1625 samples `Longitudinal analysis of microbial interaction between humans and the indoor environment` env skin interplay may or maynot be relevant but could be a good dataset if we choose to do something like that. 
-
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/270626
 
-300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without absescesses metadata not great but can prob get those control and condition. 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/614390
-
-`Knight infant time series - 1` massive 1000 sample dataset with lots of metadata maybe look at?
-
-### https://www.ncbi.nlm.nih.gov/bioproject/614389
-
-`MG_baby timeseries` similar to above `Knight infant time series - 1` also about babies and metadata about parents. 
+300 samples `The cutaneous microbiome in out-patients presenting acutely with skin abscesses` with/without abscesses metadata not great but can prob get those control and condition. Could be cool. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/559803
 
 `Impact of topical emollient therapy with sunflower seed oil on the skin and gut microbiomes of children with severe acute malnutrition in Bangladesh` 1190 samples with treatment famine status and skin or fecal samples. Different topic.  
 
-### https://www.ncbi.nlm.nih.gov/bioproject/522202
-
-`The Fecal, Oral, and Skin Microbiota of Children with Chagas Disease treated with Benznidazole` Work looking into 255 samples (I guess a 3rd of which skin) Lots of metadata including UBERON terms and treatment type. Maybe a time sereies with at least pre and post treatment. **Investigate**
-
-### https://www.ncbi.nlm.nih.gov/bioproject/531864
-
-`Longitudinal assessment of the influence of lifestyle homogenization on the microbiome in a cohort of United States Air Force Cadets` Might be cool but it's mostly dust not skin samples it seems. 
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/483888
 
-`Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on  disease state and skin location. Could be ok.
-
-### https://www.ncbi.nlm.nih.gov/bioproject/413900
-
-`The impact of skin care products on skin chemistry and microbiome` timeseries with products but may not be able to piece  together from metadata. 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/400762
-
-`The Effect of Dog Ownership on the Microbiome of Elderly Humans` 544 samples  lots of metadata!  pretty cool study if topical. Time points after getting a dog. Could be cool as an example of timepoints with a treatment. 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/383404
-
-`Topical antimicrobial treatments elicit shifts to resident skin bacterial communities and reduce colonization by Staphylococcus aureus competitors` 608 samples but I think it's mouse and maybe also human. Effects of antibiotics on recolonization by staph. MAYBE. 
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/377461
-
-`The skin microbiome of very low birth weight neonates`  Helsinki Finland again sounds like alise's lab. Decent metadata but is more about neonatal babies.  https://www.ncbi.nlm.nih.gov/bioproject/377454 is similar also finland but no metdata about age. Seems like it's septic vs aseptic environments. 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/329072
-
-`Puerto Rico and Plantanal` 767  Samples. Lots of metadata longitudinal baby study. Oral Skin and other sites. Perhaps interesting, Questions like the microbiome of any babies that had a C-section.
+`Bacterial and fungal communities of psoriatic patients` 522 samples has metadata on disease state and skin location. Could be ok.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/345497
 
@@ -338,40 +357,17 @@ Longitudinal 1625 samples `Longitudinal analysis of microbial interaction betwee
 
 More helsinki stuff. 64 samples about skin melanomas decent metadata like `host disease status` So could work as factors.
 
-
-### https://www.ncbi.nlm.nih.gov/bioproject/757535
-
-`An 8-week single centre, double-blind, randomised controlled, home-use study to evaluate effects on skin bacteria and protection of skin with resilience under tracked city environmental aggressors` 582 samples. Can extract timeseries from biosamples along with UBERON terms for sites. Consider checking out. I think pairs with https://www.ncbi.nlm.nih.gov/bioproject/757525 for fungus. Timeseries.
-
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/307679
-
-`Developmental Ecology of the Human Microbiome - Restoration Study of babies.` 1016 samples About vaginal vs C section births but has lots of metdata may or maynot be able to reconstruct the time series or which mother is with which baby. 
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/293586
 
 `Cutaneous Burn Injury Promotes Defects in the Bacterial Microbiome in Autologous Donor Skin: Implications for Skin Grafting Outcomes` Only 25 samples but seems to be burn and not burnt and I think skin grafts. Factor. 
 
-
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/723064
 
-`Taxonomic profiling of skin microbiome and correlation with clinical skin parameters in healthy Koreans.` Can get young vs old and male vs female 102 samples. 
-
-
-
-### https://www.ncbi.nlm.nih.gov/bioproject/704382
-
-Puberty associated changes in skin (longitudinal study) 327 samples has associated paper could mine this. 
-
-
+`Taxonomic profiling of skin microbiome and correlation with clinical skin parameters in healthy Koreans.` Can get young vs old and male vs female 102 samples. Perhaps more like a survery but can maybe test young vs old.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/627788 which is microbiomes
 
 `Human Facial Skin Microbiomes in Korea Women with Sensitive and Non-sensitive Skin` Has associated fungal project https://www.ncbi.nlm.nih.gov/bioproject/627798 `Human Facial Skin Mycobiomes in Korea Women with Sensitive and Non-sensitive Skin` Maybe if you want fungus. Might also be associated with https://www.ncbi.nlm.nih.gov/bioproject/614620 and https://www.ncbi.nlm.nih.gov/bioproject/613934. 
-
-
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/649052
 
@@ -379,36 +375,11 @@ Puberty associated changes in skin (longitudinal study) 327 samples has associat
 
 
 
-### 9) EMG produced TPA metagenomics assembly of the PRJNA266117 data set (Human skin bacterial metagenome and Virome Metagenome).
-
-504 samples, From an EBI paper which might have more metadata to pull. Maybe assemblies not amplicon. Longitudinal study but I think only or mostly viruses. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA266117. Links to EBI's `10)` Human skin bacterial metagenome and Virome Metagenome with 503 Samples but not in MGNIFY links to the above study which is just a dulicate of `9)`.
-
-
-### 16)  EMG produced TPA metagenomics assembly of PRJNA415710 data set (Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it).	
-
-Longitudinal
-
-143 samples. Links to EBI paper maybe. https://www.ncbi.nlm.nih.gov/bioproject/415710. 798 Biosamples. Says it's a longitudinal study dandruf with/without oil treatment 
-
-Also links to EBI `17)` `Elucidating the dandruff and non-dandruff scalp microbiome in Indian women and assessing the effect of coconut oil on it` 142 samples I think related to or same as above) `16` no samples on EBI so probably the same as above or not usable.
-
-
-
 
 ***
 
 
-
-
-
-
-
-
-
-
-
-
-## Survey style experiments
+## Other Survey style experiments
 
 ### 2) Moving pictures of the human microbiome
 
