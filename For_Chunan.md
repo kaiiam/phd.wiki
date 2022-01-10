@@ -23,26 +23,22 @@ https://www.ncbi.nlm.nih.gov/bioproject/PRJEB14948/ 14 Samples topic is related 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/782120 
 
-`human skin metagenome`
+`human skin metagenome` 58 samples 16S.
 
 Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers (Staphylococcus species-targeted sequencing)
-One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant. 58 samples 16S. 
+One of the most prevalence and challenging problems for elderly in Japan is the onset of pressure ulcers (PU) during being cared in hospitals and/or their home. Could be relevant.  
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/609424
 
-`Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers` Could be cool if you can figure out the treaments, not clear from the metadata but age and sex it. 
+`Skin microbiome of Japanese elderly in relation to the onset of pressure ulcers` Could be cool if you can figure out the treaments, not clear from the metadata but age and sex it. Who does and doesn't have ulcers isn't clear unfortunately. So probably no.
 
-###  https://www.ncbi.nlm.nih.gov/bioproject/506988
+### https://www.ncbi.nlm.nih.gov/bioproject/506988
 
-`Metagenomics samples from neuropathic diabetic foot ulcer (DFU) Metagenome` 199  biosamples lots of metadata relevant to  topic.  Check it's  the same as the MGNFIY study. **YES**
+`Metagenomics samples from neuropathic diabetic foot ulcer (DFU) Metagenome` 199  biosamples lots of metadata relevant to  topic.  Check it's  the same as the MGNFIY study. **YES look at this**.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/494939
 
-`Saudi Diabetic foot ulcer microbiome "Investigation of the neuropathic and neuroischemic Diabetic Foot Ulcer Microbiome"`  76SRA  38 biosamples.  ION Torrent WGS but one useful metadata field isolation source  about  the condition.  SRA name also could be  useful e.g. Neuroischaimic ulcer  **Could fit into analysis**.
-
-###  https://www.ncbi.nlm.nih.gov/bioproject/432399
-
-Ulcers  but only 3 samples so probably no.
+`Saudi Diabetic foot ulcer microbiome "Investigation of the neuropathic and neuroischemic Diabetic Foot Ulcer Microbiome"`  76SRA  38 biosamples.  ION Torrent WGS but one useful metadata field isolation source  about  the condition.  SRA name also could be  useful e.g. `Neuroischaimic ulcer`. Could work although it's not amplicon. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/325156
 
@@ -54,11 +50,11 @@ Ulcers  but only 3 samples so probably no.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/561219
 
-`Microbial composition of diabetic skin`
+`Microbial composition of diabetic skin` 24 samples. Has a disease state, and skin location field. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/655369
 
-`Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa` 
+`Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa` 35 samples. Has `patient` field. 
 
 > Eight DEB patients were sampled at three different sites: untreated wound, perilesional skin and normal (uninvolved) skin.
 
@@ -66,13 +62,13 @@ Maybe
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/375819
 
-`Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds` 82 samples chronic wounds maybe interesting. 
+`Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds` 82 samples chronic wounds maybe interesting. host: age, sex and disease fields. Could be cool. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/612439
 
-`Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds`
+`Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds` 60 samples. 
 
-Wounds maybe relevant but metadata is unclear to me
+Wounds maybe relevant but metadata is unclear to me. Looks like it has pre and post debridement and skin vs Wound exudate. 
 
 
 ***
@@ -84,13 +80,10 @@ Wounds maybe relevant but metadata is unclear to me
 
 ## Acne
 
-### 32) Metagenomic study of healthy subject using P. acnes SLST	
-
-https://www.ncbi.nlm.nih.gov/bioproject/252766 8 samples Links to a paper which might be relvant but in MGNIFY there is no data here. Not amazing. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/507575
 
-`Acne microbiome modulation` 241 biosamples. Description  has  enough  metadata that you might be able to piece this together. 
+`Acne microbiome modulation` 241 biosamples. Description  has  enough  metadata that you might be able to piece this together. Maybe.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/507062
 
@@ -108,13 +101,13 @@ Factor experiment.
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/687260
 
-`Fecal and skin sample collection from hidradenitis suppurativa and healthy subjects` lesion non-lesions but only a few skin samples. 
+`Fecal and skin sample collection from hidradenitis suppurativa and healthy subjects` 53 total Samples. But only a subset are skin. Of those there are lesion non-lesions. Sex, age, weight, diagnosis. Could work. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/543491
 
-`Skin microbiome from hidradenitis suppurativa patients`
+`Skin microbiome from hidradenitis suppurativa patients` 83 samples. 
 
-Maybe has some metadata like `dermatology disorder`.
+Has some metadata like `dermatology disorder` with values like `hidradenitis suppurativa` which is a subclass of `inflammatory disease` in MONDO Could work. 
 
 ***
 
@@ -125,9 +118,9 @@ Maybe has some metadata like `dermatology disorder`.
 
 ### 1) `Gene-Environment Interactions at the Skin Surface` 
 
-Longitudinal study https://www.ncbi.nlm.nih.gov/bioproject/46333
+Longitudinal study https://www.ncbi.nlm.nih.gov/bioproject/46333 lots of samples 2758.
 
-Seems good,says it has timepoints, amplicon, lots of samples 2758, part of HMP, MGNIFY has some metadata per sample about the body site and sex. Perhaps worth looking at. Has papers associated can get more metadata from them https://www.ncbi.nlm.nih.gov/bioproject/62343
+Seems good,says it has timepoints, amplicon, part of HMP, MGNIFY has some metadata per sample about the body site and sex. Perhaps worth looking at. Has papers associated can get more metadata from them https://www.ncbi.nlm.nih.gov/bioproject/62343
 
 looks to be part of HMP mentions Atopic dermatitis (AD). 4664 biosamples 3389 SRA. Links to `Non-tumor DNA sample from volar forearm of a human male participant in the dbGaP study "Skin Microbiome in Disease States: Atopic Dermatitis and Immunodeficiency"` so related to other dbGaP samples. seems to have tumor or not and mentions a longiudinal cohort. Big dataset would be cool example if we can sort it out. Might find simpler examples though. Might be related to 1) from the MGNIFY results.
 
@@ -135,21 +128,26 @@ Also links to `Gene-Environment Interactions at the Skin Surface - Demonstration
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/779324 
 
-`Skin microbiota in atopic dermatitis` Lots of samples NCBI has skin condition info healthy vs legion also skin location. This could be cool.
+`Skin microbiota in atopic dermatitis` Lots of samples 652 on NCBI. has skin condition info healthy vs legion also skin location, sampling season, sex, severity level for AD. **This could be cool.**
+
+> Skin swabs of 16 AD patients and 16 healthy controls (HC) from four different skin sites, i.e., antecubital crease, dorsal neck, glabella, and vertex from multiple time points were analyzed by DNA sequencing of the internal transcribed spacer region 1 (ITS1) and 16S rRNA gene for fungi and bacteria, respectively.
+
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/715292 
 
-`human skin microbe` 
+`human skin microbe`  57
 
 > To explore the differences of microbial species and microflora structure on human antecubital fossa between healthy volunteers and patients with atopic dermatitis diseases
 
-Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients. 
+Metadata on NCBI might actually be reconcilable between healthy and atopic dermatitis patients using the `Description` text field. e.g. `    skin microbiota on antecubital fossa in atopic dermatitis patient`. Works but a little less clean. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/657878
 
-`16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study`
+`16S rRNA gene fragments from skin and guts of early infants suffering from atopic dermatitis (AD) and/or food allergy (FA) - a pilot study` 209 SRA samples. 
 
-2 associated publications a ton of supplemental metadata could be interesting. 
+2 associated publications a ton of supplemental metadata could be interesting the `group` file has AD and FA. Could figure out groups from that. Could be ok but have to figure out the metadata.  
+
+
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/482046
 
@@ -179,19 +177,13 @@ Also links to  `23)` `EMG produced TPA metagenomics assembly of the Human Skin M
 
 
 
-
-
-
-
-
-
 ### https://www.ncbi.nlm.nih.gov/bioproject/377450
 
 `Skin microbiome in small and large plaque parapsoriasis`  52 samples  Helsinki Finland again Better metadata stuff like `earlier parapsoriasis diagnoses	==07/2013 parapsoriasis` Maybe can do  something with this. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/750391 
 
-`The human skin and oral microbiome in healthy individuals with psoriasis risk factor LCE3B/C-del` Maybe metadata is a bit subpar. 
+`The human skin and oral microbiome in healthy individuals with psoriasis risk factor LCE3B/C-del` 147 samples. Maybe metadata is a bit subpar. `Description` filed gives the Late Cornified Envelope (LCE) phenotype. So could figure it out but perhaps less relevant? Uses LCE proteins as evidence/risk factor for psoriasis.
 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/636582
@@ -215,11 +207,11 @@ More helsinki stuff. 64 samples about skin melanomas decent metadata like `host 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/649052
 
-`Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` Mabye. Has at least 2 factor for skin disease states, and something to do with transplant recipients. Not sure if all smaples are transplant recipients or if that's another factor. 
+`Changes in the skin microbiome associated with squamous cell carcinoma in transplant recipients` 572 samples. Maybe. Has at least 2 factor for skin disease states, and something to do with transplant recipients. Not sure if all samples are transplant recipients or if that's another factor. 
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/390784
 
-`Microbiome of healthy and leprous skin over multi-drug therapy` disease vs healthy. Metadata's bad in biosample but SRA names are health and Leprosy so Maybe.
+`Microbiome of healthy and leprous skin over multi-drug therapy` 302 SRA samples.  Metadata's bad in biosample but SRA names are health and Leprosy so Maybe could work to do disease vs healthy. 
 
 
 
@@ -578,3 +570,11 @@ would be very cool with antibiotic treatments but I don't see any public data so
 ### https://www.ncbi.nlm.nih.gov/bioproject/668051
 
 `Allergy, living environment, lifestyle as well as skin and gut microbiota in dogs and their owners` sounds like Alise's Lab with a large questionaire, unfortunately useless without the metadata bout the dogs/environments. Unless Alise knows someone who has it.
+
+###  https://www.ncbi.nlm.nih.gov/bioproject/432399
+
+Ulcers  but only 3 samples so probably no.
+
+### 32) Metagenomic study of healthy subject using P. acnes SLST	
+
+https://www.ncbi.nlm.nih.gov/bioproject/252766 8 samples Links to a paper which might be relvant but in MGNIFY there is no data here. Not amazing. 
