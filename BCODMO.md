@@ -43,7 +43,7 @@ EC2 instance: http://ec2-18-234-75-158.compute-1.amazonaws.com/
 
 private SSH key https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
 
-kai-ontology.pem:
+kai-ontology.pem file in `/Users/kai/Desktop/software/kai-ontology.pem`
 
 ```
 -----BEGIN RSA PRIVATE KEY-----
@@ -55,7 +55,7 @@ VxZu8RLwe8zdSM/5XzXgEpazmV933mQ8JuvXLcrV+w6pw2PXvBi5FXrFIKPZMedR
 XjFNL+R9VuceKmw/g1xNhAF1snrUAxMIHiPf5QIDAQABAoIBADSRvSE3IwKT7WIx
 /h1O1gQA/ipul/iDOhaCNWgPTmS3hR5pXsYjZNybrfyMAMinW3DiBOZgtNU30HkX
 mpUMsa/P9BLL8MF2Me1AFG11wAuFIi8E/A1hyAyJLDXRmx1V/3/KE2JUBLWkQjFx
-NsJ5xxVm1+rkcQFOBYX4qvK1IjXp9kmZYXuKceSJn6YuVGVmQ9FrP8J13srXbnnH
+NsJ5xxVm1+rkcQFOBYX4qmZYXuKceSJn6YuVGVmQ9FrP8J13srXbnnH
 oQD6NQgABtDlX4Yt9SruGzWvWWdeK4U2pHk0bCADeXGRWdGhcHqtGo05K4xqbQzK
 Fb3kRJL5oPGUwjmIuE0xYHZTzIZquuRxudLte/tGB4wY922reJEkPtauf/XpVT6I
 KUI/wYECgYEAzkL3rZKKaiZllQsILdfhTz9GxktbB/T/iH7HxZhFMuUBJG61aXb5
