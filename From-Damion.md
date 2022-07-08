@@ -1,7 +1,8 @@
-Looking for the USDA funing to help with https://fdc.nal.usda.gov/
-
 https://github.com/cidgoh/DataHarmonizer
 
+https://cidgoh.ca/, see [projects page](https://cidgoh.ca/projects/)
+
+Looking for the USDA funing to help with https://fdc.nal.usda.gov/
 
 > Our main objective is to enable easier and patterned ontologization of research and agency surveillance datasets, first in infectious disease investigations, and now more broadly in other domains like agriculture, and bioinformatics. So to recap what I mentioned already to you, aside from developing ontologies like foodon and genepio, our first – although very appropriate for clients – tangible effort is the DataHarmonizer DH project, which has ontology in it insofar as it provides a way to associate a column of the spreadsheet, or a categorical value, with an ontology term, now all codified in LinkML.  Agencies still get to use tabular data and nothing more, in their submissions to archives. A next priority for DH is to add some relational database management parts to that so data can be edited within an experimental design study context or other 1-many table relations. (We’re also developing training materials to help clients understand how to best develop the ontology terms they need within an OBOFoundry context). 
 
