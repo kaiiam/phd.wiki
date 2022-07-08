@@ -1,6 +1,10 @@
-https://github.com/cidgoh/DataHarmonizer
+
 
 https://cidgoh.ca/, see [projects page](https://cidgoh.ca/projects/)
+
+https://github.com/cidgoh
+
+https://github.com/cidgoh/DataHarmonizer
 
 Looking for the USDA funing to help with https://fdc.nal.usda.gov/
 
