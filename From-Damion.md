@@ -1,3 +1,13 @@
+# Potential projects
+
+* [DataHarmonizer](https://github.com/cidgoh/DataHarmonizer)
+
+* FOODON improvements more to do here, possibly the CDNO knowledge graph idea I've been discussing with Lilly. 
+
+* Finish UOM
+
+
+# general
 
 
 https://cidgoh.ca/, see [projects page](https://cidgoh.ca/projects/)
