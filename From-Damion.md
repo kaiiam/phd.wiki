@@ -25,3 +25,20 @@ Looking for the USDA funing to help with https://fdc.nal.usda.gov/
 > There is also a big emphasis in the next year on getting a multi-million dollar FAIR datasharing platform proposal going for public health and genomic surveillance projects specifically, and more broadly other kinds of data that need a bit more of a complicated permission system to access, i.e. involving personal data, be it medical or social determinants of health. In getting a grant for that we would hire more programming staff.
 
 > we’d also want to discuss support of things like https://units-of-measurement.org/ and other visions. Part of the discussion, with respect to LinkML, is how to develop an ontology connected linkml schema editor for example, which we’d want to coordinate with the NMDC team too.
+
+
+
+
+# From Graham King 
+
+Australian Reference Genome Atlas   https://www.biocommons.org.au/arga
+(ERGA in europe) https://www.erga-biodiversity.eu/
+Atlas of LIving Australia https://www.ala.org.au/
+Intermine http://intermine.org/im-docs/
+DivSeek Commons https://divseekintl.org/commons-landscape-matrix/
+Wheat information system https://urgi.versailles.inrae.fr/wheatis/  
+
+You may also be interested in this, which evolved from the earlier Ondex system at Rothamsted
+
+https://knetminer.com/
+https://en.wikipedia.org/wiki/KnetMiner
