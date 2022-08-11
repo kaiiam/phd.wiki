@@ -16,6 +16,8 @@ Job at BCODMO
 
 [Master_parameters_16-02-2022](https://docs.google.com/spreadsheets/d/14gqkRql1lDSxvd-LCtyoosPc18ZgwXfDhfG12iiOFPc/edit#gid=126229867) maybe the version of the MPs Jaci is working on?
 
+[RDF Model and Parent Ontology - Draft 2022-01-25](https://docs.google.com/document/d/1MnXzU1chRuVgxbdS-hnNf_MS8788DCqJ_poXyk0Y528/edit)
+
 ## Documentation:
 
 https://app.gitbook.com/@bcodmo/spaces
