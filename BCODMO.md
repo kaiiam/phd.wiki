@@ -1,9 +1,20 @@
 
 Job at BCODMO 
 
+# Current
+
+[Competency Questions for RDF model & Ontology](https://docs.google.com/document/d/166erqyM_4wfTg2RcF6sD36fj_LycItp6Oa5ivXlCYiE/edit)
+
+[My master PMs to assign](https://docs.google.com/spreadsheets/d/1o1JAM_EL--v24zhg-yaOTd9MqophAIWlvIe0RoyKF-M/edit#gid=0)
+
 ###
 
 [Parameters Roadmap & Timeline](https://docs.google.com/spreadsheets/d/10Mp0STw0GlDNiqX6t1-VDqPstxcj19M72qr-OXNUHZU/edit#gid=0)
+
+
+## maybe
+
+[Master_parameters_16-02-2022](https://docs.google.com/spreadsheets/d/14gqkRql1lDSxvd-LCtyoosPc18ZgwXfDhfG12iiOFPc/edit#gid=126229867) maybe the version of the MPs Jaci is working on?
 
 ## Documentation:
 
