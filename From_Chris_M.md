@@ -1,8 +1,11 @@
-### [Biolink Model – A community driven data model for life sciences](https://www.youtube.com/watch?v=RE1hFm8lvJA&t=2s)
+### [Rapid Development of Knowledge Bases using Prompt Engineering and GitHub CoPilot](https://docs.google.com/document/d/10s0dhfIVilzncSiuYqk-Jd7Aj5EnuyL054MwuTgWNYg/edit#) using [GPT-3](https://en.wikipedia.org/wiki/GPT-3) to build ontologies.
 
-### [Chris Mungall and Justin Reese at the Ontology Summit 2022 on COVID-19 Knowledge Graphs](https://www.youtube.com/watch?v=SsOhx7eSMm4)
 
-### [Aligning editor/contributor documentation across OBO](https://docs.google.com/presentation/d/1YyWYSetDML3nhNgMUmcrsw80Xx1Uf1n1dWI-A20PMa8/edit?disco=AAAALa0dh-I&ts=6057ef21&usp=gmail&usp_dm=false)
+#### [Biolink Model – A community driven data model for life sciences](https://www.youtube.com/watch?v=RE1hFm8lvJA&t=2s)
+
+##3# [Chris Mungall and Justin Reese at the Ontology Summit 2022 on COVID-19 Knowledge Graphs](https://www.youtube.com/watch?v=SsOhx7eSMm4)
+
+#### [Aligning editor/contributor documentation across OBO](https://docs.google.com/presentation/d/1YyWYSetDML3nhNgMUmcrsw80Xx1Uf1n1dWI-A20PMa8/edit?disco=AAAALa0dh-I&ts=6057ef21&usp=gmail&usp_dm=false)
 
 ### [Draft of his blogpost](https://docs.google.com/document/d/1nxMDJkU_eyCdBhy7-RMSLSMEHRsk3udrOKNIJPHZTQ4/edit)
 
