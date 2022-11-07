@@ -3,7 +3,7 @@
 
 #### [Biolink Model – A community driven data model for life sciences](https://www.youtube.com/watch?v=RE1hFm8lvJA&t=2s)
 
-##3# [Chris Mungall and Justin Reese at the Ontology Summit 2022 on COVID-19 Knowledge Graphs](https://www.youtube.com/watch?v=SsOhx7eSMm4)
+### [Chris Mungall and Justin Reese at the Ontology Summit 2022 on COVID-19 Knowledge Graphs](https://www.youtube.com/watch?v=SsOhx7eSMm4)
 
 #### [Aligning editor/contributor documentation across OBO](https://docs.google.com/presentation/d/1YyWYSetDML3nhNgMUmcrsw80Xx1Uf1n1dWI-A20PMa8/edit?disco=AAAALa0dh-I&ts=6057ef21&usp=gmail&usp_dm=false)
 
