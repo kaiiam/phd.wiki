@@ -8,6 +8,8 @@ https://drive.google.com/drive/u/0/folders/13Ema8Ev-7fiP-pAvJIFtS9rZIV2rs5es Upd
 
 [COB Data 2022-01-31](https://docs.google.com/document/d/1Cds-u9icTkS4kN7Mcn8P5D01WgIyMIqFz4YzhCYzg0k/edit#heading=h.6m4qopy1rhai) describes the value ontology he proposes.
 
+[Qualitative and Quantitative Values: Data Integration](https://docs.google.com/presentation/d/1r66eAoSE4XZwTlw8MchUNVQUbG1b4N89jUEr5R-v0qw/edit#slide=id.p)
+
 # Units
 
 [Units for OBO doc](https://docs.google.com/document/d/1_YAvYsaPWpwN35laB27k2vDFv_dOGk-o0jYz5uRn9aU/edit#)
